@@ -275,5 +275,445 @@
   "origen_ref": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
   "fuente_url": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
   "fecha_fuente": "2024-12-25"
+ },
+ {
+  "origen": "web",
+  "slug": "ln-vitel-tone-finger-food",
+  "titulo": "Vitel toné en rolls, versión finger food",
+  "tecnica": "sin cocción",
+  "fuente_visible": "La Nación (nota sin firma)",
+  "descripcion": "Tortillas rellenas con rúcula, salsa de vitel toné y peceto en fetas finas, enrolladas y cortadas en bocados fríos.",
+  "categoria": "Gourmet",
+  "porciones": null,
+  "rinde": "rolls de 3 cm de ancho",
+  "tiempo_preparacion_min": null,
+  "tiempo_coccion_min": null,
+  "tiempo_coccion_texto": "sin cocción; 30 minutos de heladera",
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "tortilla de trigo",
+    "nota": "medianas, tipo rapiditas, o de espinaca",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "peceto",
+    "nota": "ya cocido y frío, en fetas muy finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de vitel toné",
+    "nota": "bien espesa, de atún, anchoas, mayonesa y crema",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "atado",
+    "nombre": "rúcula",
+    "nota": "solo las hojas, limpias y bien secas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "alcaparras",
+    "nota": "escurridas y salteadas hasta que queden crocantes (o nueces picadas)",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné las tortillas sobre una tabla y cubrilas con hojas de rúcula secas, dejando libres 2 cm en un extremo; esa capa evita que la salsa moje la masa.",
+   "Con la salsa bien fría y firme, untá una capa abundante sobre la rúcula, acomodá las fetas de peceto en el centro y repartí las alcaparras.",
+   "Enrollá cada tortilla con firmeza, envolvela en film y dejala en la heladera 30 minutos como mínimo.",
+   "Sacá el film y cortá en bocados de 3 cm con un cuchillo bien afilado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "vitel toné",
+   "navidad",
+   "finger food",
+   "sin cocción"
+  ],
+  "origen_ref": "https://www.lanacion.com.ar/recetas/el-truco-de-los-chefs-para-servir-el-vitel-tone-en-version-finger-food-sin-que-se-desarme-nid09122026",
+  "fuente_url": "https://www.lanacion.com.ar/recetas/el-truco-de-los-chefs-para-servir-el-vitel-tone-en-version-finger-food-sin-que-se-desarme-nid09122026",
+  "fecha_fuente": "2026-12-10"
+ },
+ {
+  "origen": "web",
+  "slug": "ln-tarta-sin-harina-de-papa",
+  "titulo": "Tarta sin harina con base de puré de papa",
+  "tecnica": "horno",
+  "fuente_visible": "La Nación (nota sin firma)",
+  "descripcion": "Tarta cuya base es un puré de papa horneado, rellena con espinaca, tomate, cebolla morada y huevo, gratinada con queso cremoso.",
+  "categoria": "Comidas fit",
+  "porciones": null,
+  "tiempo_preparacion_min": null,
+  "tiempo_coccion_min": 20,
+  "tiempo_coccion_texto": "20 minutos (preparación total: 60 minutos)",
+  "tiempo_total_min": 60,
+  "temperatura_c": 200,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 5,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "medianas, cocidas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "ajo",
+    "nota": "a gusto",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimienta",
+    "nota": "a gusto",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso para untar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "atado",
+    "nombre": "espinaca",
+    "nota": "cocida",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla morada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "queso cremoso",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hacé un puré con las papas cocidas y mezclale el aceite de oliva.",
+   "Extendelo en una tartera hasta cubrir toda la superficie y horneá 10 minutos a 200 °C, hasta que la base quede firme.",
+   "Mientras tanto, juntá en un bol el tomate, la espinaca, la cebolla, el queso para untar y los huevos, y sazoná con ajo, sal y pimienta.",
+   "Sacá la base del horno, volcá el relleno y cubrí con el queso cremoso.",
+   "Volvé a hornear hasta que el queso gratine y serví."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tarta",
+   "sin harina",
+   "papa",
+   "espinaca"
+  ],
+  "origen_ref": "https://www.lanacion.com.ar/recetas/como-hacer-la-tarta-sin-harina-que-es-furor-en-las-redes-nid25112026",
+  "fuente_url": "https://www.lanacion.com.ar/recetas/como-hacer-la-tarta-sin-harina-que-es-furor-en-las-redes-nid25112026",
+  "fecha_fuente": "2026-11-25"
+ },
+ {
+  "origen": "web",
+  "slug": "ln-tomates-rellenos-atun-arroz",
+  "titulo": "Tomates rellenos con atún y arroz",
+  "tecnica": "hervido",
+  "fuente_visible": "La Nación (nota sin firma)",
+  "descripcion": "Tomates fríos rellenos con arroz, atún, zanahoria, morrón y arvejas ligados con mayonesa.",
+  "categoria": "Almuerzos rápidos",
+  "porciones": null,
+  "tiempo_preparacion_min": null,
+  "tiempo_coccion_min": 10,
+  "tiempo_coccion_texto": "10 minutos (preparación total: 25 minutos)",
+  "tiempo_total_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "redondos y grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "lata",
+    "nombre": "atún",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "arroz blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "lata",
+    "nombre": "arvejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "mayonesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": "picado, para decorar",
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Hervilo el arroz hasta que esté en su punto y dejalo enfriar.",
+   "Cortá cada tomate un poco más arriba de la mitad y vaciá la pulpa.",
+   "Picá la zanahoria y el morrón en cubos chicos y mezclalos en un bol con el atún, las arvejas y el arroz frío.",
+   "Sumá la mayonesa y mezclá hasta que quede parejo.",
+   "Rellená los tomates hasta el borde, decorá con perejil si querés y guardalos en la heladera hasta servir."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tomates rellenos",
+   "atún",
+   "arroz",
+   "comida fría"
+  ],
+  "origen_ref": "https://www.lanacion.com.ar/recetas/el-clasico-de-navidad-como-hacer-tomates-rellenos-con-atun-y-arroz-nid26112026",
+  "fuente_url": "https://www.lanacion.com.ar/recetas/el-clasico-de-navidad-como-hacer-tomates-rellenos-con-atun-y-arroz-nid26112026",
+  "fecha_fuente": "2026-12-05"
+ },
+ {
+  "origen": "web",
+  "slug": "ln-trufas-saladas-de-jamon-y-nueces",
+  "titulo": "Trufas saladas de jamón y nueces",
+  "tecnica": "sin cocción",
+  "fuente_visible": "La Nación (nota sin firma)",
+  "descripcion": "Bolitas frías de queso crema y jamón cocido, rebozadas en nueces picadas.",
+  "categoria": "Snacks y picadas",
+  "porciones": null,
+  "rinde": "unas 20 trufas",
+  "tiempo_preparacion_min": null,
+  "tiempo_coccion_min": null,
+  "tiempo_coccion_texto": "sin cocción; 30 minutos de heladera",
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "queso crema",
+    "nota": "firme",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "nueces",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Picá el jamón bien chico.",
+   "Mezclalo con el queso crema hasta lograr una pasta pareja y llevala 30 minutos a la heladera.",
+   "Picá las nueces y ponelas en un plato.",
+   "Con la pasta ya fría hacé unas 20 bolitas parejas y pasalas por las nueces hasta cubrirlas.",
+   "Acomodalas en una fuente y mantenelas en la heladera hasta servir."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "trufas saladas",
+   "queso crema",
+   "jamón",
+   "nueces",
+   "sin cocción"
+  ],
+  "origen_ref": "https://www.lanacion.com.ar/recetas/trufas-saladas-de-jamon-y-nueces-la-entrada-fria-y-sin-coccion-ideal-para-la-mesa-de-navidad-nid12122026",
+  "fuente_url": "https://www.lanacion.com.ar/recetas/trufas-saladas-de-jamon-y-nueces-la-entrada-fria-y-sin-coccion-ideal-para-la-mesa-de-navidad-nid12122026",
+  "fecha_fuente": "2026-12-12"
+ },
+ {
+  "origen": "web",
+  "slug": "lmn-bombas-de-papa-rellenas",
+  "titulo": "Bombas de papa rellenas de queso y jamón",
+  "tecnica": "fritura",
+  "fuente_visible": "LM Neuquén · El Comedor (Nico Visne)",
+  "descripcion": "Bolas de puré de papa con un cubo de queso cremoso y jamón en el centro, empanadas dos veces y fritas (o al horno).",
+  "categoria": "Verduras y guarniciones",
+  "porciones": null,
+  "rinde": "12 bombas",
+  "tiempo_preparacion_min": null,
+  "tiempo_coccion_min": 3,
+  "tiempo_coccion_texto": "2 a 3 minutos fritas en aceite a 170 °C; o 20 a 25 minutos al horno a 200 °C",
+  "temperatura_c": 170,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "puré de papas",
+    "nota": "frío, o 4 papas medianas hervidas y aplastadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "queso cremoso",
+    "nota": "en 12 cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": "en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": "y un poco más para empanar",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite",
+    "nota": "para freír",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Si el puré lo hiciste hoy, dejalo al menos 2 horas en la heladera; después agregale la harina (3 cucharadas) con la sal, la pimienta y la nuez moscada y amasalo hasta que se despegue de las manos.",
+   "Prepará tres platos: huevos batidos con una pizca de sal, harina y pan rallado.",
+   "Con una porción de puré como una pelota de golf, hacé un hueco en la palma, metele un cubito de queso enrollado en jamón y cerralo dándole forma de bola.",
+   "Pasá cada bola por harina, huevo y pan rallado, y repetí huevo y pan rallado; llevalas 30 minutos a la heladera.",
+   "Freílas de a tres o cuatro en aceite a unos 170 °C hasta dorar, entre 2 y 3 minutos, y escurrilas sobre papel absorbente.",
+   "Al horno: rocialas con aceite en aerosol y cocinalas 20 a 25 minutos a 200 °C, dándolas vuelta a la mitad."
+  ],
+  "consejo": "Según la fuente, con aceite poco caliente la bomba chupa grasa y revienta sin llegar a dorarse; para probarlo, tirá un cubito de pan: debe burbujear y dorarse en segundos.",
+  "etiquetas": [
+   "papa",
+   "bombas",
+   "queso",
+   "frito"
+  ],
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/papa-la-receta-definitiva-hacer-bombas-rellenas-casa-n1264830",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/papa-la-receta-definitiva-hacer-bombas-rellenas-casa-n1264830",
+  "fecha_fuente": "2026-12-14"
  }
 ]
