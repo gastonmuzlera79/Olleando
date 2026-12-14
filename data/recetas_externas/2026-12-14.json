@@ -1,0 +1,279 @@
+[
+ {
+  "tecnica": "freidora de aire",
+  "origen": "web",
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "slug": "pc-muslos-de-pollo-en-freidora-de-aire",
+  "titulo": "Muslos de pollo en la freidora de aire",
+  "descripcion": "Muslos con piel, frotados con una mezcla de especias, que quedan jugosos por dentro y con la piel crocante.",
+  "categoria": "Carnes",
+  "porciones": 4,
+  "tiempo_preparacion_min": 30,
+  "tiempo_coccion_min": 25,
+  "tiempo_coccion_texto": "20-25 minutos",
+  "temperatura_c": 200,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "muslo de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón dulce",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "cebolla en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "orégano seco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ajo en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": "a gusto",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": "1 a 2 cucharaditas",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá las especias con la sal y la pimienta.",
+   "Untá los muslos con el aceite y cubrilos parejo con esa mezcla.",
+   "Precalentá la freidora unos minutos a 200 °C y acomodá los muslos sin apilarlos, piel hacia arriba.",
+   "Cocinalos a 200 °C durante 20 a 25 minutos; para girarlos, hacelo una única vez a mitad de cocción y terminá con la piel hacia arriba.",
+   "Comprobá que el centro llegue a 74 °C y dejalos reposar un par de minutos antes de servir."
+  ],
+  "consejo": "Según la fuente, para una piel más crocante se puede subir a 205 °C en los últimos 3 a 5 minutos.",
+  "etiquetas": [
+   "pollo",
+   "muslos",
+   "especias"
+  ],
+  "origen_ref": "https://www.paulinacocina.net/muslos-de-pollo-en-freidora-de-aire/43539",
+  "fuente_url": "https://www.paulinacocina.net/muslos-de-pollo-en-freidora-de-aire/43539",
+  "fecha_fuente": "2026-05-07"
+ },
+ {
+  "tecnica": "freidora de aire",
+  "origen": "web",
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "slug": "pc-torrijas-en-freidora-de-aire",
+  "titulo": "Torrijas en la freidora de aire",
+  "descripcion": "Rebanadas gruesas de pan embebidas en leche aromatizada con canela y limón, pasadas por huevo y doradas en la canasta.",
+  "categoria": "Postres",
+  "porciones": null,
+  "rinde": "8-10 torrijas",
+  "tiempo_preparacion_min": 40,
+  "tiempo_coccion_min": 18,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "barra del día anterior, de unos 250-300 g",
+    "opcional": false
+   },
+   {
+    "cantidad": 500,
+    "unidad": "ml",
+    "nombre": "leche entera",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "rama",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "solo la parte amarilla de la cáscara",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "derretida",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "azúcar",
+    "nota": "para rebozar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "canela en polvo",
+    "nota": "para rebozar",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá la leche con el azúcar, la canela y la cáscara de limón sin que hierva y dejala reposar tapada al menos 15 minutos.",
+   "Cortá el pan en rebanadas de 2 a 3 cm, acomodalas en una fuente y bañalas con la leche colada hasta que se empapen, unos 20 minutos.",
+   "Pasá cada rebanada escurrida por el huevo batido, con cuidado para que no se rompa.",
+   "Precalentá la freidora a 180 °C, pincelá la canasta y las torrijas con manteca y cociná unos 8 a 10 minutos de un lado y 5 a 7 del otro.",
+   "Todavía calientes, pasalas por azúcar con canela."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "torrijas",
+   "pan",
+   "canela"
+  ],
+  "origen_ref": "https://www.paulinacocina.net/torrijas-en-freidora-de-aire/43594",
+  "fuente_url": "https://www.paulinacocina.net/torrijas-en-freidora-de-aire/43594",
+  "fecha_fuente": "2026-03-31"
+ },
+ {
+  "tecnica": "freidora de aire",
+  "origen": "web",
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "slug": "pc-bizcocho-de-yogur-en-freidora-de-aire",
+  "titulo": "Bizcocho de yogur en la freidora de aire",
+  "descripcion": "Bizcocho esponjoso de masa líquida con yogur y aceite, horneado en molde de rosca dentro de la freidora.",
+  "categoria": "Desayunos y meriendas",
+  "porciones": 8,
+  "tiempo_preparacion_min": 40,
+  "tiempo_coccion_min": 30,
+  "tiempo_coccion_texto": "25-30 minutos",
+  "temperatura_c": 160,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "ml",
+    "nombre": "aceite",
+    "nota": "vegetal",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "yogur natural",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "de trigo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "esencia de vainilla",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "ralladura de limón o naranja",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Precalentá la freidora a 160 °C durante 5 minutos.",
+   "Batí los huevos con el azúcar hasta que espumen y sumá el aceite, el yogur, la vainilla y la ralladura.",
+   "Tamizá la harina junto al polvo de hornear y la sal, e incorporala de a poco con movimientos suaves hasta que no queden grumos.",
+   "Volcá la mezcla en un molde de rosca de 18 a 20 cm enmantecado y enharinado y cocinalo de 25 a 30 minutos; probalo con un palillo desde los 20.",
+   "Esperá a que entibie para desmoldarlo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "bizcocho",
+   "yogur",
+   "merienda"
+  ],
+  "origen_ref": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
+  "fuente_url": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
+  "fecha_fuente": "2024-12-25"
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "_formato": "cargadas: links procesados y cargados; descartadas: links leídos y no cargados, con motivo",
+ "cargadas": [
+  {
+   "url": "https://www.paulinacocina.net/muslos-de-pollo-en-freidora-de-aire/43539",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.paulinacocina.net/torrijas-en-freidora-de-aire/43594",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  }
+ ],
+ "descartadas": [
+  {
+   "url": "https://www.paulinacocina.net/berenjenas-en-freidora-de-aire/42876",
+   "motivo": "repetida: el recetario ya tiene 'Berenjenas al pimentón dulce' con los mismos ingredientes base"
+  },
+  {
+   "url": "https://www.paulinacocina.net/croquetas-en-freidora-de-aire/37232",
+   "motivo": "no es receta: calienta croquetas congeladas compradas"
+  },
+  {
+   "url": "https://www.paulinacocina.net/torreznos-en-freidora-de-aire/44396",
+   "motivo": "límite de 1 receta por categoría (Carnes ya tiene los muslos); un solo ingrediente; plato de cocina española"
+  },
+  {
+   "url": "https://www.cadena3.com/noticia/recetas/descubri-como-hacer-torreznos-crujientes-en-freidora-de-aire_563279",
+   "motivo": "fuera de ventana de fechas (17/06/2026); no se leyó la receta"
+  }
+ ]
+}
