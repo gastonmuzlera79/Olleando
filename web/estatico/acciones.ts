@@ -19,4 +19,8 @@ export async function ingresar(_estado: unknown, _datos: FormData): Promise<{ me
   return { ok: false, mensaje: "Esta versión no tiene cuentas." };
 }
 
+export async function comentar(_estado: unknown, _datos: FormData): Promise<{ ok: boolean; mensaje: string }> {
+  return { ok: false, mensaje: "Esta versión no tiene comentarios." };
+}
+
 export async function salir() {}
