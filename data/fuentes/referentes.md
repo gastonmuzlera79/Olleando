@@ -62,4 +62,4 @@ Medios que abrí en la primera pasada; leen bien por máquina pero la última no
 - La búsqueda web no devuelve fechas ni país. Solo pude confirmar el país de Paulina Cocina, y por un medio, no por el canal.
 - paulinacocina.net publicó posts hasta el 11/11/2026, pero ninguno de freidora de aire en los últimos 90 días; la última nota de freidora es del 16/06/2026.
 - No encontré canales argentinos dedicados a freidora de aire. Si conocés alguno, pasame el nombre y lo reviso.
-- Hosts agregados al entorno `Olleando` en esta sesión: www.c5n.com, www.elsol.com.ar, www.cronista.com, www.cadena3.com, www.lmneuquen.com, www.lagaceta.com.ar, www.canal26.com, cookpad.com y www.youtube.com.
+- Hosts agregados al entorno `Olleando` en esta sesión: www.c5n.com, www.elsol.com.ar, www.cronista.com, www.cadena3.com, www.lmneuquen.com, www.lagaceta.com.ar, www.canal26.com, cookpad.com y www.youtube.com y www.paulinacocina.net.
