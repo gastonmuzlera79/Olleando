@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { obtenerReceta } from "@/lib/datos";
 import Ilustracion from "@/componentes/Ilustracion";
 import { minutosTexto } from "@/lib/texto";
+import videos from "@/datos/videos.json";
 import { fotoPlato, NOMBRE_TIPO, tipoPlato } from "@/lib/tipoPlato";
 
 export const dynamic = "force-dynamic";
@@ -15,6 +16,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return r ? { title: r.titulo, description: r.descripcion ?? undefined } : { title: "Receta no encontrada" };
 }
 
+// shortcut: los videos viven en datos/videos.json (slug -> id de YouTube); pasarlos a la base si son muchos o los suben usuarios.
+const ID_VIDEO = /^[\w-]{11}$/;
+
 function valor(n: number | null, unidad = "") {
   return n == null ? "—" : `${Math.round(n)}${unidad}`;
 }
@@ -22,6 +26,8 @@ function valor(n: number | null, unidad = "") {
 export default async function FichaReceta({ params }: { params: Params }) {
   const r = await obtenerReceta((await params).slug);
   if (!r) notFound();
+  const idVideo = (videos as Record<string, string>)[r.slug];
+  const buscar = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.titulo} freidora de aire`)}`;
   const datos = [
     r.porciones && `${r.porciones} ${r.porciones === 1 ? "porción" : "porciones"}`,
     minutosTexto(r.minutos),
@@ -105,6 +111,23 @@ export default async function FichaReceta({ params }: { params: Params }) {
               </li>
             ))}
           </ol>
+          {idVideo && ID_VIDEO.test(idVideo) ? (
+            <div className="video">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${idVideo}`}
+                title={`Video: ${r.titulo}`}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          ) : (
+            <p className="chico">
+              <a href={buscar} target="_blank" rel="noopener noreferrer">
+                Ver cómo se hace en YouTube ↗
+              </a>
+            </p>
+          )}
           {r.consejo && (
             <p className="consejo">
               <strong>Consejo: </strong>
