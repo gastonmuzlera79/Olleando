@@ -47,3 +47,5 @@ for v in "$RAIZ"/db/test/verificar_*.sql; do
   echo "== Verificación $(basename "$v")"
   psql_q -f "$v"
 done
+echo "== Consejos de la comunidad"
+DATABASE_URL="$DATABASE_URL" python3 "$RAIZ/tools/probar_consejos.py"
