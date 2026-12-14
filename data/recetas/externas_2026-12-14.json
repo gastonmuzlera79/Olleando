@@ -39,8 +39,8 @@
    {
     "cantidad": 0.5,
     "unidad": "cucharadita",
-    "nombre": "orégano seco",
-    "nota": null,
+    "nombre": "orégano",
+    "nota": "seco",
     "opcional": false
    },
    {
@@ -157,8 +157,8 @@
    {
     "cantidad": null,
     "unidad": null,
-    "nombre": "canela en polvo",
-    "nota": "para rebozar",
+    "nombre": "canela",
+    "nota": "en polvo, para rebozar",
     "opcional": false
    }
   ],
@@ -296,7 +296,7 @@
    {
     "cantidad": 4,
     "unidad": "unidad",
-    "nombre": "tortilla de trigo",
+    "nombre": "tortillas de trigo",
     "nota": "medianas, tipo rapiditas, o de espinaca",
     "opcional": false
    },
@@ -408,7 +408,7 @@
    {
     "cantidad": 2,
     "unidad": "cucharada",
-    "nombre": "queso para untar",
+    "nombre": "queso untable",
     "nota": null,
     "opcional": false
    },
@@ -429,8 +429,8 @@
    {
     "cantidad": 1,
     "unidad": "unidad",
-    "nombre": "cebolla morada",
-    "nota": null,
+    "nombre": "cebolla",
+    "nota": "morada",
     "opcional": false
    },
    {
@@ -629,8 +629,8 @@
    {
     "cantidad": 600,
     "unidad": "g",
-    "nombre": "puré de papas",
-    "nota": "frío, o 4 papas medianas hervidas y aplastadas",
+    "nombre": "papa",
+    "nota": "en puré y frío (o 4 papas medianas hervidas y aplastadas)",
     "opcional": false
    },
    {

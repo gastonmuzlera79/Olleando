@@ -83,6 +83,8 @@ def nutricion_receta(r, cat, idx, nutri):
     claves = ("kcal", "proteinas", "grasas", "carbohidratos")
     if r.get("nutricion"):
         return {k: r["nutricion"].get(k) for k in claves}, "false"
+    if not r.get("porciones"):
+        return {k: None for k in claves}, None  # sin porciones no se puede dividir: no se estima
     suma, peso_ok, peso_total = {k: 0 for k in claves}, 0, 0
     for i in r["ingredientes"]:
         canon = resolver(i["nombre"], idx)
@@ -144,7 +146,7 @@ def main():
                 + ", ".join([lit(str(rid)), lit(r["slug"]), lit(r["titulo"]), lit(r["descripcion"]), lit(r.get("categoria")),
                              lit(r.get("tecnica")), lit(r.get("porciones")), lit(r.get("tiempo_coccion_min")),
                              lit(r.get("temperatura_c")), lit(r["dificultad"]), lit(r.get("consejo")), arr(r.get("etiquetas", [])),
-                             "'publicada'", "'recetario'", lit(r["origen_ref"]), lit(r.get("fuente_visible")),
+                             "'publicada'", lit(r.get("origen", "recetario")), lit(r["origen_ref"]), lit(r.get("fuente_visible")),
                              lit(nut["kcal"]), lit(nut["proteinas"]), lit(nut["grasas"]), lit(nut["carbohidratos"]),
                              estimada or "null"])
                 + ") on conflict (slug) do nothing;")
