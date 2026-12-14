@@ -53,3 +53,23 @@ export async function salir() {
   revalidatePath("/", "layout");
   redirect("/");
 }
+
+/** Publica un comentario en una receta. La base vuelve a controlar permisos, largo y límite diario. */
+export async function comentar(_: unknown, datos: FormData): Promise<{ ok: boolean; mensaje: string }> {
+  if (modoDemo) return { ok: false, mensaje: "La demo no tiene comentarios. Se activan al conectar la base." };
+  const texto = String(datos.get("texto") ?? "").trim();
+  const slug = String(datos.get("slug") ?? "");
+  if (!texto || texto.length > 2000) return { ok: false, mensaje: "El comentario tiene que tener entre 1 y 2000 caracteres." };
+  const sb = await supabaseServidor();
+  const {
+    data: { user },
+  } = await sb.auth.getUser();
+  if (!user) return { ok: false, mensaje: "Ingresá para comentar." };
+  const { data: receta } = await sb.from("recetas").select("id").eq("slug", slug).eq("estado", "publicada").maybeSingle();
+  if (!receta) return { ok: false, mensaje: "No encontramos la receta." };
+  const { error } = await sb.from("comentarios").insert({ receta_id: receta.id, usuario_id: user.id, texto });
+  // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
+  if (error) return { ok: false, mensaje: error.code === "P0001" ? error.message : "No se pudo publicar el comentario. Probá de nuevo." };
+  revalidatePath(`/recetas/${slug}`);
+  return { ok: true, mensaje: "Comentario publicado." };
+}

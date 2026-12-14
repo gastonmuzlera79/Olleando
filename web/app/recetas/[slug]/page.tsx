@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { obtenerReceta } from "@/lib/datos";
+import Comentarios from "@/componentes/Comentarios";
 import Ilustracion from "@/componentes/Ilustracion";
 import { minutosTexto } from "@/lib/texto";
 import videos from "@/datos/videos.json";
@@ -137,6 +138,8 @@ export default async function FichaReceta({ params }: { params: Params }) {
           {r.fuente && <p className="apagado chico">{r.fuente}</p>}
         </section>
       </div>
+
+      <Comentarios slug={r.slug} />
     </article>
   );
 }
