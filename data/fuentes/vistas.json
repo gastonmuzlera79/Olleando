@@ -1,0 +1,83 @@
+{
+ "_formato": "cargadas: links procesados y cargados; descartadas: links leídos y no cargados, con motivo",
+ "cargadas": [
+  {
+   "url": "https://www.paulinacocina.net/muslos-de-pollo-en-freidora-de-aire/43539",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.paulinacocina.net/torrijas-en-freidora-de-aire/43594",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.paulinacocina.net/bizcocho-en-freidora-de-aire/38672",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/el-truco-de-los-chefs-para-servir-el-vitel-tone-en-version-finger-food-sin-que-se-desarme-nid09122026",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/como-hacer-la-tarta-sin-harina-que-es-furor-en-las-redes-nid25112026",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/el-clasico-de-navidad-como-hacer-tomates-rellenos-con-atun-y-arroz-nid26112026",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/trufas-saladas-de-jamon-y-nueces-la-entrada-fria-y-sin-coccion-ideal-para-la-mesa-de-navidad-nid12122026",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/papa-la-receta-definitiva-hacer-bombas-rellenas-casa-n1264830",
+   "archivo": "data/recetas_externas/2026-12-14.json",
+   "corrida": "2026-12-14"
+  }
+ ],
+ "descartadas": [
+  {
+   "url": "https://www.paulinacocina.net/berenjenas-en-freidora-de-aire/42876",
+   "motivo": "repetida: el recetario ya tiene 'Berenjenas al pimentón dulce' con los mismos ingredientes base"
+  },
+  {
+   "url": "https://www.paulinacocina.net/croquetas-en-freidora-de-aire/37232",
+   "motivo": "no es receta: calienta croquetas congeladas compradas"
+  },
+  {
+   "url": "https://www.paulinacocina.net/torreznos-en-freidora-de-aire/44396",
+   "motivo": "límite de 1 receta por categoría (Carnes ya tiene los muslos); un solo ingrediente; plato de cocina española"
+  },
+  {
+   "url": "https://www.cadena3.com/noticia/recetas/descubri-como-hacer-torreznos-crujientes-en-freidora-de-aire_563279",
+   "motivo": "fuera de ventana de fechas (17/06/2026); no se leyó la receta"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/la-receta-que-todos-aman-como-hacer-matambre-arrollado-para-la-navidad-2026-nid03122026",
+   "motivo": "límite de 1 por categoría (Carnes ya tiene los muslos de Paulina); queda de reserva para la próxima corrida. Leída completa"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/como-preparar-un-budin-de-duraznos-humedo-y-cremoso-con-solo-tres-ingredientes-nid12122026",
+   "motivo": "límite de 1 por categoría (Desayunos y meriendas ya tiene el bizcocho); reserva. Leída completa"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/como-preparar-el-clasico-postre-de-mani-para-navidad-y-conquistar-a-todos-en-la-mesa-nid30112026",
+   "motivo": "límite de 1 por categoría (Postres ya tiene las torrijas); reserva"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/lemon-pie-horno-esta-receta-es-deliciosa-y-se-hace-los-ingredientes-que-hay-casa-n1264637",
+   "motivo": "límite de 1 por categoría (Postres); reserva. Ojo: el recetario ya tiene 'Lemon pie rápido' (otros ingredientes)"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/navidad-2026-que-es-y-como-se-hace-el-pan-dulce-relleno-de-cookies-nid26112026",
+   "motivo": "descartada: la nota da cantidades sin unidad ('110 de agua', '110 de azúcar', '110 de manteca') y habría que completarlas"
+  }
+ ]
+}
