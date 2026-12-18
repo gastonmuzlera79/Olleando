@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import {
   aprobarReceta,
+  cambiarConsejo,
   cambiarRol,
   cambiarSuspension,
   cerrarReporte,
@@ -21,6 +22,7 @@ const SECCIONES: { id: string; nombre: string; permiso: Permiso }[] = [
   { id: "metricas", nombre: "Métricas", permiso: "ver_metricas" },
   { id: "moderacion", nombre: "Recetas por revisar", permiso: "moderar_recetas" },
   { id: "reportes", nombre: "Reportes", permiso: "moderar_comentarios" },
+  { id: "consejos", nombre: "Consejos de la comunidad", permiso: "moderar_comentarios" },
   { id: "usuarios", nombre: "Usuarios y roles", permiso: "administrar_usuarios" },
   { id: "configuracion", nombre: "Configuración", permiso: "configurar" },
   { id: "auditoria", nombre: "Auditoría", permiso: "ver_auditoria" },
@@ -77,6 +79,7 @@ export default async function Panel({ searchParams }: { searchParams: Params }) 
       {actual.id === "moderacion" && <Moderacion />}
       {actual.id === "reportes" && <Reportes />}
       {actual.id === "usuarios" && <Usuarios sesion={sesion} />}
+      {actual.id === "consejos" && <Consejos />}
       {actual.id === "configuracion" && <Configuracion />}
       {actual.id === "auditoria" && <Auditoria />}
     </div>
@@ -277,6 +280,66 @@ async function Reportes() {
                   <button className="boton chico secundario" name="estado" value="descartado">
                     Descartar
                   </button>
+                </form>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+async function Consejos() {
+  const sb = await supabaseServidor();
+  const { data } = await sb
+    .from("consejos_comunidad")
+    .select("receta_id,texto,comentarios_usados,generado_en,visible,recetas(slug,titulo)")
+    .order("generado_en", { ascending: false })
+    .limit(100);
+  const filas = (data ?? []) as unknown as {
+    receta_id: string;
+    texto: string;
+    comentarios_usados: number;
+    generado_en: string;
+    visible: boolean;
+    recetas: { slug: string; titulo: string } | null;
+  }[];
+  if (!filas.length) return <p className="apagado">Todavía no se generó ningún consejo.</p>;
+  return (
+    <div className="tabla-envoltura">
+      <table>
+        <thead>
+          <tr>
+            <th>Receta</th>
+            <th>Consejo</th>
+            <th>Generado</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          {filas.map((c) => (
+            <tr key={c.receta_id}>
+              <td>{c.recetas ? <Link href={`/recetas/${c.recetas.slug}`}>{c.recetas.titulo}</Link> : "—"}</td>
+              <td>
+                {c.texto}
+                <span className="apagado chico" style={{ display: "block" }}>
+                  {c.comentarios_usados} comentarios
+                </span>
+              </td>
+              <td className="numeros">{fecha(c.generado_en)}</td>
+              <td>
+                <form action={cambiarConsejo} className="fila" style={{ gap: 6 }}>
+                  <input type="hidden" name="id" value={c.receta_id} />
+                  {c.visible ? (
+                    <button className="boton chico peligro" name="mostrar" value="no">
+                      Ocultar
+                    </button>
+                  ) : (
+                    <button className="boton chico secundario" name="mostrar" value="si">
+                      Mostrar de nuevo
+                    </button>
+                  )}
                 </form>
               </td>
             </tr>

@@ -217,6 +217,37 @@ do $$ begin
 end $$;
 reset role;
 
+-- 15. Un moderador oculta un consejo de la comunidad; un usuario común no puede, ni cambiar su texto
+insert into public.consejos_comunidad (receta_id, texto, comentarios_usados)
+values ('20000000-0000-0000-0000-000000000001', 'Consejo de prueba', 5);
+select pg_temp.como('00000000-0000-0000-0000-00000000000b');
+update public.consejos_comunidad set visible = false;
+reset role;
+do $$ begin
+  if not (select visible from public.consejos_comunidad) then raise exception 'FALLA 15: un usuario ocultó un consejo'; end if;
+end $$;
+select pg_temp.como('00000000-0000-0000-0000-00000000000a');
+do $$ begin
+  begin
+    update public.consejos_comunidad set texto = 'Cambiado';
+    raise exception 'FALLA 15: un moderador pudo cambiar el texto del consejo';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+update public.consejos_comunidad set visible = false;
+reset role;
+select pg_temp.como(null);
+do $$ begin
+  if exists (select 1 from public.consejos_comunidad) then raise exception 'FALLA 15: el visitante ve un consejo oculto'; end if;
+end $$;
+reset role;
+select pg_temp.como('00000000-0000-0000-0000-00000000000a');
+do $$ begin
+  if not exists (select 1 from public.consejos_comunidad) then raise exception 'FALLA 15: el moderador no ve el consejo oculto'; end if;
+  if not exists (select 1 from public.auditoria where tabla = 'consejos_comunidad') then raise exception 'FALLA 15: no se auditó'; end if;
+end $$;
+reset role;
+
 \o
 \pset tuples_only on
 select 'OK: todas las pruebas de permisos pasaron';
