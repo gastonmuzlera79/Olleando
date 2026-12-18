@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { obtenerReceta } from "@/lib/datos";
+import ConsejoComunidad from "@/componentes/ConsejoComunidad";
 import Comentarios from "@/componentes/Comentarios";
 import Ilustracion from "@/componentes/Ilustracion";
 import { minutosTexto } from "@/lib/texto";
@@ -135,6 +136,7 @@ export default async function FichaReceta({ params }: { params: Params }) {
               {r.consejo}
             </p>
           )}
+          <ConsejoComunidad slug={r.slug} />
           {r.fuente && <p className="apagado chico">{r.fuente}</p>}
         </section>
       </div>
