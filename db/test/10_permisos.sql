@@ -248,6 +248,30 @@ do $$ begin
 end $$;
 reset role;
 
+-- 16. Reportes de comentarios: cada uno reporta a su nombre; solo el equipo ve los ajenos
+select pg_temp.como('00000000-0000-0000-0000-00000000000b');
+insert into public.reportes (usuario_id, comentario_id, motivo)
+select '00000000-0000-0000-0000-00000000000b', id, 'spam' from public.comentarios where texto = 'Segundo';
+do $$ begin
+  begin
+    insert into public.reportes (usuario_id, comentario_id, motivo)
+    select '00000000-0000-0000-0000-00000000000a', id, 'a nombre de otro' from public.comentarios where texto = 'Segundo';
+    raise exception 'FALLA 16: un usuario reportó a nombre de otro';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+reset role;
+select pg_temp.como('00000000-0000-0000-0000-00000000000c');
+do $$ begin
+  if exists (select 1 from public.reportes) then raise exception 'FALLA 16: un usuario ve reportes ajenos'; end if;
+end $$;
+reset role;
+select pg_temp.como('00000000-0000-0000-0000-00000000000a');
+do $$ begin
+  if (select count(*) from public.reportes where comentario_id is not null) <> 1 then raise exception 'FALLA 16: el moderador no ve el reporte'; end if;
+end $$;
+reset role;
+
 \o
 \pset tuples_only on
 select 'OK: todas las pruebas de permisos pasaron';
