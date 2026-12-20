@@ -286,6 +286,41 @@ do $$ begin
 end $$;
 reset role;
 
+-- 18. Límite diario de comentarios por IP: lo cuenta la base, la huella no se puede leer ni falsificar con basura
+update public.configuracion set valor = '{"comentarios_ip": 2}' where clave = 'limites_diarios';
+select pg_temp.como('00000000-0000-0000-0000-00000000000b');
+select public.registrar_uso_ip('comentarios', repeat('a', 64));
+select public.registrar_uso_ip('comentarios', repeat('a', 64));
+select public.registrar_uso_ip('comentarios', repeat('b', 64));
+do $$ begin
+  begin
+    perform public.registrar_uso_ip('comentarios', repeat('a', 64));
+    raise exception 'FALLA 18: no frenó el tercer comentario desde la misma IP';
+  exception when sqlstate 'P0001' then
+    if sqlerrm like 'FALLA%' then raise; end if;
+  end;
+  begin
+    perform public.registrar_uso_ip('comentarios', 'no-es-una-huella');
+    raise exception 'FALLA 18: aceptó una huella inválida';
+  exception when sqlstate '22023' then null;
+  end;
+  begin
+    perform count(*) from public.uso_ip;
+    raise exception 'FALLA 18: un usuario pudo leer las huellas';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+reset role;
+select pg_temp.como(null);
+do $$ begin
+  begin
+    perform public.registrar_uso_ip('comentarios', repeat('c', 64));
+    raise exception 'FALLA 18: un visitante pudo registrar uso';
+  exception when insufficient_privilege then null;
+  end;
+end $$;
+reset role;
+
 \o
 \pset tuples_only on
 select 'OK: todas las pruebas de permisos pasaron';
