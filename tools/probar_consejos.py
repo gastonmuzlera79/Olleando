@@ -45,6 +45,10 @@ try:
 
     n = len(vistos)
     assert cc.correr(URL, 5, 1.0, 5.0, falso) == 0 and len(vistos) == n, "sin comentarios nuevos no se regenera"
+    # Un consejo oculto por un moderador no vuelve solo mientras no cambien los comentarios.
+    q(f"update public.consejos_comunidad set visible = false where receta_id = '{R}'")
+    assert cc.correr(URL, 5, 1.0, 5.0, falso) == 0 and len(vistos) == n
+    assert q(f"select visible from public.consejos_comunidad where receta_id = '{R}'") == "f"
     print("Consejos de la comunidad: OK")
 finally:
     q(f"""

@@ -57,7 +57,8 @@ select coalesce(json_agg(t), '[]') from (
 GUARDAR = """
 insert into public.consejos_comunidad (receta_id, texto, comentarios_usados)
 values (:'receta'::uuid, :'texto', :usados::int)
-on conflict (receta_id) do update set texto = excluded.texto, comentarios_usados = excluded.comentarios_usados, generado_en = now();
+on conflict (receta_id) do update set texto = excluded.texto, comentarios_usados = excluded.comentarios_usados, generado_en = now(),
+  visible = true;  -- texto nuevo, de comentarios nuevos: un moderador lo revisa de nuevo
 """
 
 GASTO = """

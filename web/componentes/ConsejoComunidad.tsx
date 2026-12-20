@@ -9,6 +9,7 @@ export default async function ConsejoComunidad({ slug }: { slug: string }) {
     .from("consejos_comunidad")
     .select("texto,comentarios_usados,recetas!inner(slug)")
     .eq("recetas.slug", slug)
+    .eq("visible", true)
     .maybeSingle();
   if (!data) return null;
   return (

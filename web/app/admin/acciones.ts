@@ -39,6 +39,17 @@ export async function cerrarReporte(datos: FormData) {
   listo("reportes");
 }
 
+/** Oculta o vuelve a mostrar el consejo de la comunidad de una receta. */
+export async function cambiarConsejo(datos: FormData) {
+  await exigir("moderar_comentarios");
+  const sb = await supabaseServidor();
+  await sb
+    .from("consejos_comunidad")
+    .update({ visible: datos.get("mostrar") === "si" })
+    .eq("receta_id", String(datos.get("id")));
+  listo("consejos");
+}
+
 export async function cambiarRol(datos: FormData) {
   const s = await exigir("administrar_usuarios");
   const id = String(datos.get("id"));
