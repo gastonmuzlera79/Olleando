@@ -22,6 +22,9 @@ begin
       public.buscar_ingrediente('huevo'), public.buscar_ingrediente('leche'), public.buscar_ingrediente('banana')])) then
     raise exception 'VERIFICACIÓN: "¿Qué cocino?" no devuelve nada con huevo, leche y banana'; end if;
 
+  if (public.config('limites_diarios') ->> 'reportes')::int <> 20 then
+    raise exception 'VERIFICACIÓN: el límite diario de reportes no quedó en 20'; end if;
+
   select count(*) into n_nutri from public.recetas where kcal_porcion is not null;
   raise notice 'Recetas publicadas: %, con nutrición estimada: %', n_rec, n_nutri;
 end $$;
