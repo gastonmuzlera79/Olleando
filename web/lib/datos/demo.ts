@@ -1,11 +1,12 @@
 import datos from "@/datos/demo.json";
+import { armarPlan, type Plan, type Preferencias, type RecetaPlan } from "@/lib/plan";
 import { huella, intercalar, normalizar, POR_PAGINA } from "@/lib/texto";
 import { fotoPlato } from "@/lib/tipoPlato";
 import type { Coincidencia, FiltrosCocina, Ingrediente, Orden, PaginaRecetas, Receta, RecetaResumen } from "@/lib/tipos";
 
 type RecetaDemo = Omit<Receta, "ingredientes" | "temperatura"> & {
   temperatura: number | null;
-  ingredientes: { texto: string; ingrediente: string | null; opcional: boolean }[];
+  ingredientes: { texto: string; ingrediente: string | null; gramos: number | null; opcional: boolean }[];
 };
 
 const ingredientes = datos.ingredientes as Ingrediente[];
@@ -129,4 +130,13 @@ export function metricasDemo() {
     porCategoria: [...porCategoria].sort((a, b) => b[1] - a[1]),
     porFuente: [...porFuente].sort((a, b) => b[1] - a[1]),
   };
+}
+
+const catalogo = new Map(ingredientes.map((i) => [i.nombre, { categoria: i.categoria, basico: i.basico }]));
+/** Mezcladas con la huella de cada slug: el desempate del plan no favorece a las primeras de la lista. */
+const recetasParaPlan = [...recetas].sort((a, b) => huella(a.slug) - huella(b.slug)) as RecetaPlan[];
+
+export function planificar(prefs: Preferencias, despensa: string[]): Plan {
+  const mios = new Set(despensa.map(resolverIngrediente).filter((n): n is string => !!n));
+  return armarPlan({ recetas: recetasParaPlan, catalogo, normalizar }, prefs, mios);
 }

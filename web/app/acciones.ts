@@ -5,7 +5,9 @@ import { redirect } from "next/navigation";
 import { modoDemo, sitioUrl } from "@/lib/config";
 import { queCocino } from "@/lib/datos";
 import { huellaIp } from "@/lib/ip";
+import { planificar } from "@/lib/datos/demo";
 import { idsIngredientes } from "@/lib/datos/supabase";
+import type { Dieta, Plan } from "@/lib/plan";
 import { supabaseServicio } from "@/lib/supabase/servicio";
 import { supabaseServidor } from "@/lib/supabase/servidor";
 import type { Coincidencia, FiltrosCocina } from "@/lib/tipos";
@@ -32,6 +34,31 @@ export async function guardarDespensa(nombres: string[]): Promise<{ ok: boolean;
     if (error) return { ok: false, mensaje: "No se pudo guardar la despensa. Probá de nuevo." };
   }
   return { ok: true, mensaje: `Despensa guardada: ${ids.length} ingredientes.` };
+}
+
+const entero = (v: unknown, min: number, max: number, def: number) => {
+  const n = Math.round(Number(v));
+  return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : def;
+};
+
+/** Arma el menú del período y la lista de compras. Por ahora solo con el recetario de la versión de prueba. */
+export async function armarPlanDeComidas(
+  datos: { personas: number; dias: number; comidas: number; dieta: string; excluir: string[] },
+  despensa: string[],
+): Promise<{ ok: true; plan: Plan } | { ok: false; mensaje: string }> {
+  if (!modoDemo) return { ok: false, mensaje: "El planificador todavía funciona solo con el recetario de la versión de prueba." };
+  const dieta: Dieta = datos.dieta === "vegano" || datos.dieta === "vegetariano" ? datos.dieta : "todo";
+  const plan = planificar(
+    {
+      personas: entero(datos.personas, 1, 12, 2),
+      dias: entero(datos.dias, 1, 31, 7),
+      comidas: entero(datos.comidas, 1, 2, 1) as 1 | 2,
+      dieta,
+      excluir: datos.excluir.map((e) => String(e).trim().slice(0, 40)).filter(Boolean).slice(0, 20),
+    },
+    despensa.map((n) => String(n).slice(0, 80)).slice(0, 300),
+  );
+  return { ok: true, plan };
 }
 
 export async function ingresar(_: unknown, datos: FormData): Promise<{ mensaje: string; ok: boolean }> {

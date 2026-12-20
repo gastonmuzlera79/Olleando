@@ -1,0 +1,128 @@
+/**
+ * Planificador de comidas: elige recetas para un período y arma la lista de compras.
+ *
+ * Sin imports a propósito: así se prueba con `npm test` sin compilar nada. Los datos y la
+ * función `normalizar` los pasa quien lo llama (ver lib/datos/demo.ts).
+ */
+
+export type IngredientePlan = { texto: string; ingrediente: string | null; gramos: number | null; opcional: boolean };
+
+export type RecetaPlan = {
+  slug: string;
+  titulo: string;
+  categoria: string | null;
+  minutos: number | null;
+  porciones: number | null;
+  etiquetas: string[];
+  ingredientes: IngredientePlan[];
+};
+
+export type Dieta = "todo" | "vegetariano" | "vegano";
+
+export type Preferencias = {
+  personas: number;
+  dias: number;
+  /** Comidas principales por día (almuerzo, o almuerzo y cena). */
+  comidas: 1 | 2;
+  dieta: Dieta;
+  /** Alergias o ingredientes que no se comen. Se busca por nombre y también dentro del texto de cada renglón. */
+  excluir: string[];
+};
+
+export type Datos = {
+  /** El orden de esta lista desempata las elecciones: pasala ya mezclada. */
+  recetas: RecetaPlan[];
+  catalogo: Map<string, { categoria: string; basico: boolean }>;
+  normalizar: (t: string) => string;
+};
+
+export type Compra = {
+  ingrediente: string;
+  categoria: string;
+  /** Suma de los renglones con peso calculable; null si ninguno lo tiene. */
+  gramos: number | null;
+  /** true si algún renglón no tenía cantidad calculable: la suma queda corta. */
+  incompleto: boolean;
+  recetas: number;
+};
+
+export type Plan = {
+  dias: { dia: number; comidas: { slug: string; titulo: string; minutos: number | null }[] }[];
+  compras: Compra[];
+  avisos: string[];
+};
+
+/** Categorías del recetario que sirven como plato principal. El resto (postres, snacks, desayunos) no entra. */
+export const PRINCIPALES = ["Almuerzos rápidos", "Carnes", "Comidas fit", "Gourmet"];
+
+const cumpleDieta = (r: RecetaPlan, d: Dieta) =>
+  d === "todo" || r.etiquetas.includes("vegano") || (d === "vegetariano" && r.etiquetas.includes("vegetariano"));
+
+export function armarPlan(datos: Datos, p: Preferencias, despensa: Set<string>): Plan {
+  const { catalogo, normalizar } = datos;
+  const avisos: string[] = [];
+  const excluir = p.excluir.map(normalizar).filter(Boolean);
+  const contieneExcluido = (r: RecetaPlan) =>
+    r.ingredientes.some((i) => {
+      const t = normalizar(`${i.ingrediente ?? ""} ${i.texto}`);
+      return excluir.some((e) => t.includes(e));
+    });
+
+  const pool = datos.recetas.filter(
+    (r) => r.categoria && PRINCIPALES.includes(r.categoria) && cumpleDieta(r, p.dieta) && !contieneExcluido(r),
+  );
+  const huecos = p.dias * p.comidas;
+  if (!pool.length) return { dias: [], compras: [], avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };
+  if (pool.length < huecos) avisos.push(`Con esas condiciones hay ${pool.length} recetas para ${huecos} comidas: algunas se repiten.`);
+
+  // Lo que hay que comprar para una receta: ingredientes obligatorios, no básicos y que no están en la despensa.
+  // Los renglones sin ingrediente del catálogo son casi todos mezclas de condimentos ("sal y pimienta"): no se cuentan.
+  const necesarios = (r: RecetaPlan) =>
+    r.ingredientes.flatMap((i) =>
+      i.opcional || !i.ingrediente || catalogo.get(i.ingrediente)?.basico || despensa.has(i.ingrediente)
+        ? []
+        : [{ ...i, ingrediente: i.ingrediente }],
+    );
+
+  const usos = new Map<string, number>();
+  const aComprar = new Set<string>();
+  const elegidas: RecetaPlan[] = [];
+  for (let h = 0; h < huecos; h++) {
+    // Primero variedad (la que menos se usó); después la que suma menos ingredientes nuevos a la compra.
+    let mejor: { r: RecetaPlan; usada: number; nuevos: number } | null = null;
+    for (const r of pool) {
+      const usada = usos.get(r.slug) ?? 0;
+      const nuevos = new Set(necesarios(r).map((i) => i.ingrediente).filter((c) => !aComprar.has(c))).size;
+      if (!mejor || usada < mejor.usada || (usada === mejor.usada && nuevos < mejor.nuevos)) mejor = { r, usada, nuevos };
+    }
+    const r = mejor!.r;
+    usos.set(r.slug, (usos.get(r.slug) ?? 0) + 1);
+    necesarios(r).forEach((i) => aComprar.add(i.ingrediente));
+    elegidas.push(r);
+  }
+
+  const suma = new Map<string, Compra>();
+  for (const r of elegidas) {
+    const factor = p.personas / (r.porciones || p.personas);
+    const vistos = new Set<string>();
+    for (const i of necesarios(r)) {
+      const c =
+        suma.get(i.ingrediente) ??
+        { ingrediente: i.ingrediente, categoria: catalogo.get(i.ingrediente)?.categoria ?? "otros", gramos: null, incompleto: false, recetas: 0 };
+      if (i.gramos == null) c.incompleto = true;
+      else c.gramos = (c.gramos ?? 0) + i.gramos * factor;
+      if (!vistos.has(i.ingrediente)) c.recetas++;
+      vistos.add(i.ingrediente);
+      suma.set(i.ingrediente, c);
+    }
+  }
+  const compras = [...suma.values()]
+    .map((c) => ({ ...c, gramos: c.gramos == null ? null : Math.round(c.gramos) }))
+    .sort((a, b) => a.categoria.localeCompare(b.categoria, "es") || a.ingrediente.localeCompare(b.ingrediente, "es"));
+
+  const dias = Array.from({ length: p.dias }, (_, d) => ({
+    dia: d + 1,
+    comidas: elegidas.slice(d * p.comidas, (d + 1) * p.comidas).map(({ slug, titulo, minutos }) => ({ slug, titulo, minutos })),
+  }));
+  return { dias, compras, avisos };
+}

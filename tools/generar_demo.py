@@ -11,9 +11,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalogo import cargar_catalogo, indice_nombres, resolver  # noqa: E402
-from generar_seed import nutricion_receta, texto_ingrediente  # noqa: E402
+from generar_seed import gramos, nutricion_receta, texto_ingrediente  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+
+def gramos_redondeados(i, cat, idx):
+    """Gramos aproximados de un renglón de receta, o None si no se pueden calcular (lo usa la lista de compras)."""
+    nombre = resolver(i["nombre"], idx)
+    g = gramos(i, cat[nombre]) if nombre else None
+    return None if g is None else round(g)
 
 
 def main():
@@ -44,7 +51,7 @@ def main():
                 "fuente": r.get("fuente_visible"),
                 "ingredientes": [
                     {"texto": texto_ingrediente(i), "ingrediente": resolver(i["nombre"], idx),
-                     "opcional": bool(i.get("opcional"))}
+                     "gramos": gramos_redondeados(i, cat, idx), "opcional": bool(i.get("opcional"))}
                     for i in r["ingredientes"]
                 ],
                 "pasos": r["pasos"],
