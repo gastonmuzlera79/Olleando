@@ -10,8 +10,9 @@ const receta = (slug: string, etiquetas: string[], ingredientes: RecetaPlan["ing
 const datos = (recetas: RecetaPlan[]): Datos => ({
   recetas,
   normalizar,
+  preciosDe: { fecha: "2026-12-19", fuente: "prueba", zona: "todo el país" },
   catalogo: new Map([
-    ["pollo", { categoria: "carnes", basico: false }],
+    ["pollo", { categoria: "carnes", basico: false, precioKg: 5000 }],
     ["arroz", { categoria: "almacén", basico: false }],
     ["huevo", { categoria: "huevos", basico: false }],
     ["sal", { categoria: "almacén", basico: true }],
@@ -89,4 +90,14 @@ test("si la despensa cubre lo calculable, un renglón sin cantidad no deja el in
   const r = receta("a", [], [ing("pollo", 400), ing("pollo", null)]);
   assert.deepEqual(armarPlan(datos([r]), base, new Map([["pollo", 5000]])).compras, []);
   assert.deepEqual(armarPlan(datos([r]), base, new Map([["pollo", 100]])).compras.map((c) => [c.gramos, c.incompleto]), [[300, true]]);
+});
+
+test("el costo sale del precio por kilo; lo que no tiene precio queda afuera del total y se cuenta", () => {
+  const r = receta("a", [], [ing("pollo", 400), ing("huevo", 100)], 2); // el huevo no tiene precio en este catálogo
+  const p = armarPlan(datos([r]), base, new Map());
+  assert.equal(p.compras.find((c) => c.ingrediente === "pollo")?.precio, 2000);
+  assert.equal(p.compras.find((c) => c.ingrediente === "huevo")?.precio, null);
+  assert.equal(p.total, 2000);
+  assert.equal(p.sinPrecio, 1);
+  assert.equal(p.preciosDe?.fecha, "2026-12-19");
 });

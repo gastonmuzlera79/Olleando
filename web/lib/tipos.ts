@@ -5,6 +5,8 @@ export type Ingrediente = {
   categoria: string;
   basico: boolean;
   sinonimos: string[];
+  /** Precio de referencia por kilo (o litro), de Precios Claros. Solo en la versión de prueba; falta si no hay dato. */
+  precioKg?: number;
 };
 
 export type Nutricion = {

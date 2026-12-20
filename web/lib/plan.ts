@@ -32,7 +32,9 @@ export type Preferencias = {
 export type Datos = {
   /** El orden de esta lista desempata las elecciones: pasala ya mezclada. */
   recetas: RecetaPlan[];
-  catalogo: Map<string, { categoria: string; basico: boolean }>;
+  catalogo: Map<string, { categoria: string; basico: boolean; precioKg?: number }>;
+  /** De dónde salen los precios del catálogo; se devuelve en el plan para mostrarlo. */
+  preciosDe?: { fecha: string; fuente: string; zona: string };
   normalizar: (t: string) => string;
 };
 
@@ -44,11 +46,17 @@ export type Compra = {
   /** true si algún renglón no tenía cantidad calculable: la suma queda corta. */
   incompleto: boolean;
   recetas: number;
+  /** Costo estimado de `gramos` al precio de referencia; null si falta el precio o la cantidad. */
+  precio: number | null;
 };
 
 export type Plan = {
   dias: { dia: number; comidas: { slug: string; titulo: string; minutos: number | null }[] }[];
   compras: Compra[];
+  /** Suma de los renglones que tienen precio. Es parcial si `sinPrecio` > 0. */
+  total: number;
+  sinPrecio: number;
+  preciosDe: Datos["preciosDe"] | null;
   avisos: string[];
 };
 
@@ -76,7 +84,7 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
     (r) => r.categoria && PRINCIPALES.includes(r.categoria) && cumpleDieta(r, p.dieta) && !contieneExcluido(r),
   );
   const huecos = p.dias * p.comidas;
-  if (!pool.length) return { dias: [], compras: [], avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };
+  if (!pool.length) return { dias: [], compras: [], total: 0, sinPrecio: 0, preciosDe: null, avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };
   if (pool.length < huecos) avisos.push(`Con esas condiciones hay ${pool.length} recetas para ${huecos} comidas: algunas se repiten.`);
 
   // Ingredientes obligatorios de una receta, sin los básicos. Los renglones sin ingrediente del catálogo son
@@ -113,7 +121,7 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
       if (despensa.get(i.ingrediente) === null) continue; // lo tiene, sin cantidad: alcanza
       const c =
         suma.get(i.ingrediente) ??
-        { ingrediente: i.ingrediente, categoria: catalogo.get(i.ingrediente)?.categoria ?? "otros", gramos: null, incompleto: false, recetas: 0 };
+        { ingrediente: i.ingrediente, categoria: catalogo.get(i.ingrediente)?.categoria ?? "otros", gramos: null, incompleto: false, recetas: 0, precio: null };
       if (i.gramos == null) c.incompleto = true;
       else c.gramos = (c.gramos ?? 0) + i.gramos * factor;
       if (!vistos.has(i.ingrediente)) c.recetas++;
@@ -129,12 +137,16 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
       return { ...c, gramos: falta == null ? null : Math.round(falta), cubierto: falta === 0 };
     })
     .filter((c) => !c.cubierto && (c.gramos !== 0 || c.incompleto))
-    .map(({ cubierto: _, ...c }) => c)
+    .map(({ cubierto: _, ...c }) => {
+      const kg = catalogo.get(c.ingrediente)?.precioKg;
+      return { ...c, precio: c.gramos != null && kg ? Math.round((c.gramos / 1000) * kg) : null };
+    })
     .sort((a, b) => a.categoria.localeCompare(b.categoria, "es") || a.ingrediente.localeCompare(b.ingrediente, "es"));
 
   const dias = Array.from({ length: p.dias }, (_, d) => ({
     dia: d + 1,
     comidas: elegidas.slice(d * p.comidas, (d + 1) * p.comidas).map(({ slug, titulo, minutos }) => ({ slug, titulo, minutos })),
   }));
-  return { dias, compras, avisos };
+  const total = compras.reduce((t, c) => t + (c.precio ?? 0), 0);
+  return { dias, compras, total, sinPrecio: compras.filter((c) => c.precio == null).length, preciosDe: datos.preciosDe ?? null, avisos };
 }

@@ -28,8 +28,10 @@ def main():
     idx = indice_nombres(cat)
     nutri = json.loads((RAIZ / "data/catalogo/nutricion.json").read_text(encoding="utf-8"))
 
+    precios = json.loads((RAIZ / "data/catalogo/precios.json").read_text(encoding="utf-8"))
     ingredientes = [
-        {"nombre": n, "categoria": f[0], "basico": bool(f[1]), "sinonimos": f[2]}
+        {"nombre": n, "categoria": f[0], "basico": bool(f[1]), "sinonimos": f[2],
+         **({"precioKg": precios["precios"][n]["kg"]} if n in precios["precios"] else {})}
         for n, f in sorted(cat.items())
     ]
     recetas = []
@@ -60,7 +62,8 @@ def main():
             })
     salida = RAIZ / "web/datos/demo.json"
     salida.parent.mkdir(parents=True, exist_ok=True)
-    salida.write_text(json.dumps({"ingredientes": ingredientes, "recetas": recetas}, ensure_ascii=False,
+    salida.write_text(json.dumps({"ingredientes": ingredientes, "recetas": recetas,
+                                  "precios": {k: precios["_meta"][k] for k in ("fecha", "fuente", "zona")}}, ensure_ascii=False,
                                  separators=(",", ":")), encoding="utf-8")
     print(f"{len(recetas)} recetas y {len(ingredientes)} ingredientes en {salida.relative_to(RAIZ)}")
 

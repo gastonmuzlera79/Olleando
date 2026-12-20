@@ -132,7 +132,7 @@ export function metricasDemo() {
   };
 }
 
-const catalogo = new Map(ingredientes.map((i) => [i.nombre, { categoria: i.categoria, basico: i.basico }]));
+const catalogo = new Map(ingredientes.map((i) => [i.nombre, { categoria: i.categoria, basico: i.basico, precioKg: i.precioKg }]));
 /** Mezcladas con la huella de cada slug: el desempate del plan no favorece a las primeras de la lista. */
 const recetasParaPlan = [...recetas].sort((a, b) => huella(a.slug) - huella(b.slug)) as RecetaPlan[];
 
@@ -142,5 +142,5 @@ export function planificar(prefs: Preferencias, despensa: { nombre: string; gram
     const n = resolverIngrediente(d.nombre);
     if (n) mios.set(n, d.gramos);
   }
-  return armarPlan({ recetas: recetasParaPlan, catalogo, normalizar }, prefs, mios);
+  return armarPlan({ recetas: recetasParaPlan, catalogo, normalizar, preciosDe: datos.precios }, prefs, mios);
 }

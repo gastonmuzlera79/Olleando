@@ -20,6 +20,8 @@ function despensaLocal(): { nombre: string; gramos: number | null }[] {
   }
 }
 
+const pesos = (n: number) => new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 }).format(n);
+
 function cantidad(g: number | null, incompleto: boolean) {
   if (g == null) return "cantidad a ojo";
   const t = g >= 1000 ? `${(g / 1000).toLocaleString("es-AR", { maximumFractionDigits: 1 })} kg` : `${Math.max(10, Math.round(g / 10) * 10)} g`;
@@ -32,6 +34,7 @@ export default function Plan() {
   const [comidas, setComidas] = useState("1");
   const [dieta, setDieta] = useState("todo");
   const [excluir, setExcluir] = useState("");
+  const [presupuesto, setPresupuesto] = useState("");
   const [plan, setPlan] = useState<PlanArmado | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [armando, empezar] = useTransition();
@@ -106,6 +109,10 @@ export default function Plan() {
             alergia o celiaquía, esto no reemplaza la consulta con tu médico.
           </p>
         </div>
+        <div className="pila" style={{ gap: 6, maxWidth: 320 }}>
+          <label htmlFor="presupuesto">Presupuesto para la compra, en pesos (opcional)</label>
+          <input id="presupuesto" className="campo" type="number" min={0} step={1000} value={presupuesto} onChange={(e) => setPresupuesto(e.target.value)} />
+        </div>
         <div>
           <button className="boton" type="submit" disabled={armando}>
             {armando ? "Armando…" : "Armar mi plan"}
@@ -147,6 +154,7 @@ export default function Plan() {
                 aproximadas y están calculadas para las personas que indicaste. Sal, aceite, pimienta y las mezclas de
                 condimentos no se cuentan: se da por hecho que los tenés.
               </p>
+              {plan.total > 0 && <Costo plan={plan} presupuesto={Number(presupuesto) || 0} />}
               {porCategoria.size === 0 && <p>No te falta nada: con tu despensa alcanza.</p>}
               {[...porCategoria].map(([categoria, items]) => (
                 <div key={categoria} className="panel pila" style={{ gap: 6 }}>
@@ -154,7 +162,10 @@ export default function Plan() {
                   <ul style={{ margin: 0, paddingLeft: 18 }}>
                     {items.map((c) => (
                       <li key={c.ingrediente}>
-                        {c.ingrediente} <span className="apagado">· {cantidad(c.gramos, c.incompleto)} · {c.recetas} {c.recetas === 1 ? "receta" : "recetas"}</span>
+                        {c.ingrediente} <span className="apagado">
+                          · {cantidad(c.gramos, c.incompleto)}
+                          {c.precio != null && <> · {c.incompleto ? "más de " : ""}{pesos(c.precio)}</>} · {c.recetas} {c.recetas === 1 ? "receta" : "recetas"}
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -163,6 +174,33 @@ export default function Plan() {
             </section>
           )}
         </>
+      )}
+    </div>
+  );
+}
+
+function Costo({ plan, presupuesto }: { plan: PlanArmado; presupuesto: number }) {
+  const de = plan.preciosDe;
+  const pasado = presupuesto > 0 && plan.total > presupuesto;
+  return (
+    <div className="panel pila" style={{ gap: 6 }} role="status">
+      <strong>
+        Costo estimado: {pesos(plan.total)}
+        {plan.sinPrecio > 0 && ` (sin contar ${plan.sinPrecio} ${plan.sinPrecio === 1 ? "ingrediente sin precio" : "ingredientes sin precio"})`}
+      </strong>
+      {presupuesto > 0 && (
+        <p style={pasado ? { color: "var(--falta)" } : undefined}>
+          {pasado
+            ? `Te pasás ${pesos(plan.total - presupuesto)} de tu presupuesto de ${pesos(presupuesto)}. El menú no se ajusta solo al presupuesto: probá con menos días o con otra dieta.`
+            : `Entra en tu presupuesto de ${pesos(presupuesto)}.`}
+        </p>
+      )}
+      {de && (
+        <p className="apagado chico">
+          Precios de referencia de {new Date(`${de.fecha}T12:00:00`).toLocaleDateString("es-AR")} ({de.zona}), de{" "}
+          <a href="https://www.preciosclaros.gob.ar" target="_blank" rel="noreferrer">Precios Claros</a>. Son estimados de las opciones más
+          económicas, no de un supermercado en particular: se calculan por kilo, sin redondear al tamaño del envase, y los precios cambian.
+        </p>
       )}
     </div>
   );

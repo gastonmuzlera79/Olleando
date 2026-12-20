@@ -1,0 +1,1765 @@
+{
+ "_meta": {
+  "fecha": "2026-12-19",
+  "fuente": "https://datos.produccion.gob.ar/dataset/sepa-precios",
+  "ingredientes_con_precio": 219,
+  "ingredientes_del_catalogo": 258,
+  "moneda": "ARS por kg (el litro se toma como kilo)",
+  "renglones_leidos": 15132296,
+  "zona": "todo el país"
+ },
+ "precios": {
+  "aceite": {
+   "cadenas": 15,
+   "kg": 4781,
+   "mediana": 31180,
+   "p25": 5056,
+   "p75": 56000,
+   "productos": 591
+  },
+  "aceite de coco": {
+   "cadenas": 10,
+   "kg": 41335,
+   "mediana": 75458,
+   "p25": 43162,
+   "p75": 153971,
+   "productos": 38
+  },
+  "aceite de oliva": {
+   "cadenas": 11,
+   "kg": 29600,
+   "mediana": 41750,
+   "p25": 30608,
+   "p75": 50150,
+   "productos": 138
+  },
+  "aceite en aerosol": {
+   "cadenas": 6,
+   "kg": 32000,
+   "mediana": 40675,
+   "p25": 33146,
+   "p75": 51167,
+   "productos": 12
+  },
+  "aceitunas": {
+   "cadenas": 13,
+   "kg": 10474,
+   "mediana": 17639,
+   "p25": 11333,
+   "p75": 24793,
+   "productos": 400
+  },
+  "acelga": {
+   "cadenas": 11,
+   "kg": 7596,
+   "mediana": 9598,
+   "p25": 7698,
+   "p75": 11215,
+   "productos": 41
+  },
+  "agua": {
+   "cadenas": 17,
+   "kg": 1118,
+   "mediana": 2133,
+   "p25": 1251,
+   "p75": 4900,
+   "productos": 1144
+  },
+  "ajo": {
+   "cadenas": 18,
+   "kg": 16000,
+   "mediana": 46134,
+   "p25": 23950,
+   "p75": 333000,
+   "productos": 60
+  },
+  "ajo en polvo": {
+   "cadenas": 8,
+   "kg": 59000,
+   "mediana": 109884,
+   "p25": 65333,
+   "p75": 351111,
+   "productos": 15
+  },
+  "ají molido": {
+   "cadenas": 12,
+   "kg": 30985,
+   "mediana": 50000,
+   "p25": 38010,
+   "p75": 144080,
+   "productos": 84
+  },
+  "ají picante": {
+   "cadenas": 5,
+   "kg": 4999,
+   "mediana": 5999,
+   "p25": 4999,
+   "p75": 14990,
+   "productos": 11
+  },
+  "albahaca": {
+   "cadenas": 13,
+   "kg": 40903,
+   "mediana": 65817,
+   "p25": 43961,
+   "p75": 253132,
+   "productos": 48
+  },
+  "alcaparras": {
+   "cadenas": 11,
+   "kg": 53976,
+   "mediana": 94389,
+   "p25": 55708,
+   "p75": 600000,
+   "productos": 20
+  },
+  "alcauciles": {
+   "cadenas": 9,
+   "kg": 8990,
+   "mediana": 40290,
+   "p25": 8990,
+   "p75": 40995,
+   "productos": 9
+  },
+  "alitas de pollo": {
+   "cadenas": 9,
+   "kg": 5400,
+   "mediana": 24498,
+   "p25": 5400,
+   "p75": 631533,
+   "productos": 9
+  },
+  "almendras": {
+   "cadenas": 13,
+   "kg": 64007,
+   "mediana": 131042,
+   "p25": 73000,
+   "p75": 529000,
+   "productos": 110
+  },
+  "ananá": {
+   "cadenas": 17,
+   "kg": 4067,
+   "mediana": 8267,
+   "p25": 4682,
+   "p75": 10925,
+   "productos": 76
+  },
+  "apio": {
+   "cadenas": 13,
+   "kg": 3299,
+   "mediana": 11798,
+   "p25": 3622,
+   "p75": 62419,
+   "productos": 24
+  },
+  "arroz": {
+   "cadenas": 19,
+   "kg": 2300,
+   "mediana": 3395,
+   "p25": 2458,
+   "p75": 7624,
+   "productos": 610
+  },
+  "arvejas": {
+   "cadenas": 13,
+   "kg": 2967,
+   "mediana": 4800,
+   "p25": 2998,
+   "p75": 8974,
+   "productos": 135
+  },
+  "arándanos": {
+   "cadenas": 11,
+   "kg": 25650,
+   "mediana": 105000,
+   "p25": 27333,
+   "p75": 388194,
+   "productos": 35
+  },
+  "atún al natural": {
+   "cadenas": 12,
+   "kg": 15250,
+   "mediana": 24759,
+   "p25": 17750,
+   "p75": 30588,
+   "productos": 128
+  },
+  "avellanas": {
+   "cadenas": 7,
+   "kg": 59993,
+   "mediana": 158778,
+   "p25": 64990,
+   "p75": 569000,
+   "productos": 27
+  },
+  "avena": {
+   "cadenas": 13,
+   "kg": 6000,
+   "mediana": 10530,
+   "p25": 6295,
+   "p75": 21250,
+   "productos": 201
+  },
+  "azúcar": {
+   "cadenas": 15,
+   "kg": 1399,
+   "mediana": 1600,
+   "p25": 1470,
+   "p75": 6160,
+   "productos": 81
+  },
+  "azúcar impalpable": {
+   "cadenas": 12,
+   "kg": 5960,
+   "mediana": 9667,
+   "p25": 6000,
+   "p75": 27500,
+   "productos": 23
+  },
+  "azúcar mascabo": {
+   "cadenas": 6,
+   "kg": 3688,
+   "mediana": 13350,
+   "p25": 5583,
+   "p75": 22762,
+   "productos": 12
+  },
+  "banana": {
+   "cadenas": 11,
+   "kg": 2499,
+   "mediana": 4040,
+   "p25": 2786,
+   "p75": 5924,
+   "productos": 38
+  },
+  "batata": {
+   "cadenas": 13,
+   "kg": 3499,
+   "mediana": 4599,
+   "p25": 3499,
+   "p75": 5490,
+   "productos": 39
+  },
+  "berenjena": {
+   "cadenas": 15,
+   "kg": 3799,
+   "mediana": 4744,
+   "p25": 3994,
+   "p75": 6490,
+   "productos": 43
+  },
+  "bicarbonato de sodio": {
+   "cadenas": 15,
+   "kg": 14500,
+   "mediana": 24400,
+   "p25": 15400,
+   "p75": 35850,
+   "productos": 57
+  },
+  "bife ancho": {
+   "cadenas": 13,
+   "kg": 19099,
+   "mediana": 24558,
+   "p25": 19199,
+   "p75": 31900,
+   "productos": 44
+  },
+  "bife de chorizo": {
+   "cadenas": 11,
+   "kg": 24500,
+   "mediana": 27999,
+   "p25": 24500,
+   "p75": 31400,
+   "productos": 31
+  },
+  "bizcochuelo": {
+   "cadenas": 9,
+   "kg": 7559,
+   "mediana": 12600,
+   "p25": 8241,
+   "p75": 18441,
+   "productos": 164
+  },
+  "bondiola de cerdo": {
+   "cadenas": 15,
+   "kg": 30760,
+   "mediana": 66990,
+   "p25": 35190,
+   "p75": 101583,
+   "productos": 115
+  },
+  "brócoli": {
+   "cadenas": 16,
+   "kg": 5999,
+   "mediana": 13617,
+   "p25": 5999,
+   "p75": 14835,
+   "productos": 41
+  },
+  "cacao amargo": {
+   "cadenas": 10,
+   "kg": 17819,
+   "mediana": 36265,
+   "p25": 19946,
+   "p75": 76389,
+   "productos": 84
+  },
+  "café": {
+   "cadenas": 18,
+   "kg": 52500,
+   "mediana": 95878,
+   "p25": 57594,
+   "p75": 273402,
+   "productos": 1156
+  },
+  "calabaza": {
+   "cadenas": 14,
+   "kg": 2499,
+   "mediana": 3727,
+   "p25": 2615,
+   "p75": 14398,
+   "productos": 36
+  },
+  "calamar": {
+   "cadenas": 7,
+   "kg": 26990,
+   "mediana": 47250,
+   "p25": 32810,
+   "p75": 77042,
+   "productos": 18
+  },
+  "caldo": {
+   "cadenas": 12,
+   "kg": 19211,
+   "mediana": 32895,
+   "p25": 19737,
+   "p75": 161588,
+   "productos": 213
+  },
+  "canela": {
+   "cadenas": 15,
+   "kg": 63567,
+   "mediana": 101560,
+   "p25": 66667,
+   "p75": 218650,
+   "productos": 55
+  },
+  "cangrejo": {
+   "cadenas": 6,
+   "kg": 24999,
+   "mediana": 114868,
+   "p25": 17499,
+   "p75": 256960,
+   "productos": 8
+  },
+  "caramelo líquido": {
+   "cadenas": 17,
+   "kg": 23000,
+   "mediana": 39353,
+   "p25": 24562,
+   "p75": 230469,
+   "productos": 378
+  },
+  "carne de cerdo": {
+   "cadenas": 5,
+   "kg": 14000,
+   "mediana": 14000,
+   "p25": 11700,
+   "p75": 15250,
+   "productos": 6
+  },
+  "carne picada": {
+   "cadenas": 13,
+   "kg": 10999,
+   "mediana": 15699,
+   "p25": 12490,
+   "p75": 19485,
+   "productos": 61
+  },
+  "carne vacuna": {
+   "cadenas": 15,
+   "kg": 15900,
+   "mediana": 19650,
+   "p25": 16500,
+   "p75": 25000,
+   "productos": 398
+  },
+  "carré de cerdo": {
+   "cadenas": 8,
+   "kg": 7800,
+   "mediana": 9999,
+   "p25": 7964,
+   "p75": 10722,
+   "productos": 20
+  },
+  "cebolla": {
+   "cadenas": 16,
+   "kg": 1799,
+   "mediana": 4490,
+   "p25": 2340,
+   "p75": 15332,
+   "productos": 77
+  },
+  "cebolla de verdeo": {
+   "cadenas": 11,
+   "kg": 13327,
+   "mediana": 113267,
+   "p25": 19663,
+   "p75": 124783,
+   "productos": 21
+  },
+  "cerveza negra": {
+   "cadenas": 12,
+   "kg": 5735,
+   "mediana": 7831,
+   "p25": 5999,
+   "p75": 10571,
+   "productos": 999
+  },
+  "champiñones": {
+   "cadenas": 9,
+   "kg": 13900,
+   "mediana": 28495,
+   "p25": 15132,
+   "p75": 42415,
+   "productos": 42
+  },
+  "chauchas": {
+   "cadenas": 14,
+   "kg": 4499,
+   "mediana": 5490,
+   "p25": 4499,
+   "p75": 10737,
+   "productos": 26
+  },
+  "chimichurri seco": {
+   "cadenas": 12,
+   "kg": 8972,
+   "mediana": 18479,
+   "p25": 9784,
+   "p75": 50681,
+   "productos": 56
+  },
+  "chips de chocolate amargo": {
+   "cadenas": 4,
+   "kg": 84960,
+   "mediana": 123571,
+   "p25": 87111,
+   "p75": 1801020,
+   "productos": 17
+  },
+  "choclo": {
+   "cadenas": 15,
+   "kg": 3729,
+   "mediana": 8155,
+   "p25": 4074,
+   "p75": 11415,
+   "productos": 90
+  },
+  "chocolate blanco": {
+   "cadenas": 5,
+   "kg": 56554,
+   "mediana": 78000,
+   "p25": 62381,
+   "p75": 103928,
+   "productos": 25
+  },
+  "chorizo": {
+   "cadenas": 16,
+   "kg": 13250,
+   "mediana": 23911,
+   "p25": 14248,
+   "p75": 49938,
+   "productos": 192
+  },
+  "ciboulette": {
+   "cadenas": 7,
+   "kg": 156633,
+   "mediana": 156633,
+   "p25": 149146,
+   "p75": 447667,
+   "productos": 8
+  },
+  "cilantro": {
+   "cadenas": 4,
+   "kg": 128571,
+   "mediana": 128571,
+   "p25": 116773,
+   "p75": 258924,
+   "productos": 5
+  },
+  "clavo de olor": {
+   "cadenas": 6,
+   "kg": 225000,
+   "mediana": 8112500,
+   "p25": 169750,
+   "p75": 17000000,
+   "productos": 6
+  },
+  "coco rallado": {
+   "cadenas": 18,
+   "kg": 26219,
+   "mediana": 47000,
+   "p25": 31980,
+   "p75": 86760,
+   "productos": 51
+  },
+  "coliflor": {
+   "cadenas": 10,
+   "kg": 3999,
+   "mediana": 4599,
+   "p25": 3999,
+   "p75": 4990,
+   "productos": 15
+  },
+  "comino": {
+   "cadenas": 15,
+   "kg": 45233,
+   "mediana": 64000,
+   "p25": 49980,
+   "p75": 101160,
+   "productos": 59
+  },
+  "copos de maíz": {
+   "cadenas": 13,
+   "kg": 10590,
+   "mediana": 15262,
+   "p25": 10883,
+   "p75": 40143,
+   "productos": 94
+  },
+  "cordero": {
+   "cadenas": 8,
+   "kg": 17899,
+   "mediana": 17950,
+   "p25": 17899,
+   "p75": 19675,
+   "productos": 20
+  },
+  "crema de leche": {
+   "cadenas": 17,
+   "kg": 33571,
+   "mediana": 82500,
+   "p25": 39200,
+   "p75": 303944,
+   "productos": 2318
+  },
+  "curry": {
+   "cadenas": 9,
+   "kg": 54733,
+   "mediana": 171209,
+   "p25": 55956,
+   "p75": 322778,
+   "productos": 22
+  },
+  "cúrcuma": {
+   "cadenas": 5,
+   "kg": 24040,
+   "mediana": 58672,
+   "p25": 26610,
+   "p75": 560000,
+   "productos": 14
+  },
+  "dulce de batata": {
+   "cadenas": 11,
+   "kg": 4599,
+   "mediana": 9786,
+   "p25": 5575,
+   "p75": 13560,
+   "productos": 173
+  },
+  "dulce de leche": {
+   "cadenas": 15,
+   "kg": 8300,
+   "mediana": 13077,
+   "p25": 9312,
+   "p75": 26094,
+   "productos": 298
+  },
+  "dulce de membrillo": {
+   "cadenas": 14,
+   "kg": 6399,
+   "mediana": 10571,
+   "p25": 6878,
+   "p75": 15200,
+   "productos": 107
+  },
+  "durazno": {
+   "cadenas": 17,
+   "kg": 3890,
+   "mediana": 5691,
+   "p25": 4262,
+   "p75": 8199,
+   "productos": 89
+  },
+  "edulcorante": {
+   "cadenas": 15,
+   "kg": 17750,
+   "mediana": 53904,
+   "p25": 20375,
+   "p75": 136750,
+   "productos": 253
+  },
+  "entraña": {
+   "cadenas": 7,
+   "kg": 20000,
+   "mediana": 23990,
+   "p25": 20000,
+   "p75": 34699,
+   "productos": 11
+  },
+  "esencia de vainilla": {
+   "cadenas": 9,
+   "kg": 17246,
+   "mediana": 107025,
+   "p25": 20571,
+   "p75": 216175,
+   "productos": 34
+  },
+  "especias": {
+   "cadenas": 14,
+   "kg": 50576,
+   "mediana": 69240,
+   "p25": 52553,
+   "p75": 218400,
+   "productos": 200
+  },
+  "espinaca": {
+   "cadenas": 11,
+   "kg": 9897,
+   "mediana": 12040,
+   "p25": 10168,
+   "p75": 23646,
+   "productos": 56
+  },
+  "espárragos": {
+   "cadenas": 10,
+   "kg": 38833,
+   "mediana": 249375,
+   "p25": 38833,
+   "p75": 624938,
+   "productos": 11
+  },
+  "fideos": {
+   "cadenas": 15,
+   "kg": 4400,
+   "mediana": 8780,
+   "p25": 4874,
+   "p75": 19996,
+   "productos": 1709
+  },
+  "fideos de arroz": {
+   "cadenas": 5,
+   "kg": 12580,
+   "mediana": 13800,
+   "p25": 12440,
+   "p75": 13900,
+   "productos": 9
+  },
+  "frutas": {
+   "cadenas": 6,
+   "kg": 2000,
+   "mediana": 10750,
+   "p25": 2000,
+   "p75": 24594,
+   "productos": 10
+  },
+  "frutilla": {
+   "cadenas": 15,
+   "kg": 8159,
+   "mediana": 270750,
+   "p25": 8990,
+   "p75": 415833,
+   "productos": 79
+  },
+  "frutos rojos": {
+   "cadenas": 11,
+   "kg": 54327,
+   "mediana": 358889,
+   "p25": 56667,
+   "p75": 377767,
+   "productos": 56
+  },
+  "frutos secos": {
+   "cadenas": 3,
+   "kg": 66805,
+   "mediana": 1990000000,
+   "p25": 37714,
+   "p75": 2290000000,
+   "productos": 7
+  },
+  "fécula de mandioca": {
+   "cadenas": 9,
+   "kg": 3500,
+   "mediana": 9000,
+   "p25": 3500,
+   "p75": 13160,
+   "productos": 19
+  },
+  "fécula de maíz": {
+   "cadenas": 12,
+   "kg": 5600,
+   "mediana": 8463,
+   "p25": 5828,
+   "p75": 13000,
+   "productos": 52
+  },
+  "galletitas de chocolate": {
+   "cadenas": 4,
+   "kg": 10625,
+   "mediana": 12800,
+   "p25": 11940,
+   "p75": 14118,
+   "productos": 19
+  },
+  "galletitas de vainilla": {
+   "cadenas": 6,
+   "kg": 9915,
+   "mediana": 11915,
+   "p25": 10253,
+   "p75": 18633,
+   "productos": 97
+  },
+  "galletitas integrales": {
+   "cadenas": 13,
+   "kg": 8828,
+   "mediana": 16111,
+   "p25": 9821,
+   "p75": 24857,
+   "productos": 1219
+  },
+  "garbanzos": {
+   "cadenas": 12,
+   "kg": 3995,
+   "mediana": 6042,
+   "p25": 4406,
+   "p75": 10526,
+   "productos": 96
+  },
+  "gelatina sin sabor": {
+   "cadenas": 13,
+   "kg": 33750,
+   "mediana": 66514,
+   "p25": 41400,
+   "p75": 262240,
+   "productos": 146
+  },
+  "harina": {
+   "cadenas": 14,
+   "kg": 1150,
+   "mediana": 1692,
+   "p25": 1200,
+   "p75": 3790,
+   "productos": 268
+  },
+  "harina de almendras": {
+   "cadenas": 3,
+   "kg": 248750,
+   "mediana": 248750,
+   "p25": 248750,
+   "p75": 262475,
+   "productos": 5
+  },
+  "harina de arroz": {
+   "cadenas": 7,
+   "kg": 4700,
+   "mediana": 8469,
+   "p25": 5408,
+   "p75": 14138,
+   "productos": 12
+  },
+  "harina de garbanzo": {
+   "cadenas": 5,
+   "kg": 10662,
+   "mediana": 11309,
+   "p25": 10662,
+   "p75": 20529,
+   "productos": 9
+  },
+  "harina integral": {
+   "cadenas": 11,
+   "kg": 1878,
+   "mediana": 2374,
+   "p25": 1900,
+   "p75": 3252,
+   "productos": 34
+  },
+  "harina leudante": {
+   "cadenas": 10,
+   "kg": 1650,
+   "mediana": 1870,
+   "p25": 1700,
+   "p75": 2044,
+   "productos": 36
+  },
+  "helado": {
+   "cadenas": 14,
+   "kg": 14354,
+   "mediana": 35160,
+   "p25": 16612,
+   "p75": 69422,
+   "productos": 485
+  },
+  "hongos secos": {
+   "cadenas": 6,
+   "kg": 131980,
+   "mediana": 150990,
+   "p25": 130080,
+   "p75": 1398790,
+   "productos": 9
+  },
+  "huevo": {
+   "cadenas": 18,
+   "kg": 6242,
+   "mediana": 8333,
+   "p25": 7250,
+   "p75": 10954,
+   "productos": 316
+  },
+  "hummus": {
+   "cadenas": 10,
+   "kg": 17174,
+   "mediana": 22174,
+   "p25": 19435,
+   "p75": 75425,
+   "productos": 121
+  },
+  "jamón cocido": {
+   "cadenas": 14,
+   "kg": 22748,
+   "mediana": 35667,
+   "p25": 27501,
+   "p75": 47580,
+   "productos": 181
+  },
+  "jamón crudo": {
+   "cadenas": 12,
+   "kg": 59990,
+   "mediana": 93745,
+   "p25": 67150,
+   "p75": 128833,
+   "productos": 88
+  },
+  "jengibre": {
+   "cadenas": 12,
+   "kg": 8994,
+   "mediana": 50779,
+   "p25": 9742,
+   "p75": 201324,
+   "productos": 26
+  },
+  "jugo de limón": {
+   "cadenas": 14,
+   "kg": 5106,
+   "mediana": 6283,
+   "p25": 5225,
+   "p75": 9541,
+   "productos": 68
+  },
+  "jugo de naranja": {
+   "cadenas": 7,
+   "kg": 4000,
+   "mediana": 6150,
+   "p25": 4694,
+   "p75": 6825,
+   "productos": 70
+  },
+  "kiwi": {
+   "cadenas": 11,
+   "kg": 9999,
+   "mediana": 11247,
+   "p25": 9999,
+   "p75": 15249,
+   "productos": 26
+  },
+  "laurel": {
+   "cadenas": 12,
+   "kg": 93000,
+   "mediana": 227700,
+   "p25": 102000,
+   "p75": 343200,
+   "productos": 31
+  },
+  "leche": {
+   "cadenas": 16,
+   "kg": 2150,
+   "mediana": 2980,
+   "p25": 2225,
+   "p75": 6390,
+   "productos": 775
+  },
+  "leche condensada": {
+   "cadenas": 8,
+   "kg": 15313,
+   "mediana": 28137,
+   "p25": 15972,
+   "p75": 37174,
+   "productos": 15
+  },
+  "leche vegetal": {
+   "cadenas": 9,
+   "kg": 5445,
+   "mediana": 6819,
+   "p25": 5550,
+   "p75": 7827,
+   "productos": 40
+  },
+  "lechuga": {
+   "cadenas": 15,
+   "kg": 3299,
+   "mediana": 4999,
+   "p25": 3399,
+   "p75": 11501,
+   "productos": 94
+  },
+  "lentejas": {
+   "cadenas": 13,
+   "kg": 4536,
+   "mediana": 7750,
+   "p25": 4975,
+   "p75": 13196,
+   "productos": 121
+  },
+  "levadura seca": {
+   "cadenas": 13,
+   "kg": 13800,
+   "mediana": 54800,
+   "p25": 14025,
+   "p75": 118000,
+   "productos": 80
+  },
+  "licor": {
+   "cadenas": 14,
+   "kg": 11276,
+   "mediana": 15270,
+   "p25": 11664,
+   "p75": 46070,
+   "productos": 280
+  },
+  "limón": {
+   "cadenas": 11,
+   "kg": 2799,
+   "mediana": 3555,
+   "p25": 2799,
+   "p75": 7062,
+   "productos": 28
+  },
+  "lomo": {
+   "cadenas": 15,
+   "kg": 30000,
+   "mediana": 38900,
+   "p25": 31190,
+   "p75": 56324,
+   "productos": 102
+  },
+  "mango": {
+   "cadenas": 11,
+   "kg": 4999,
+   "mediana": 13950,
+   "p25": 4999,
+   "p75": 18182,
+   "productos": 20
+  },
+  "manteca": {
+   "cadenas": 13,
+   "kg": 23250,
+   "mediana": 28750,
+   "p25": 24469,
+   "p75": 117500,
+   "productos": 218
+  },
+  "manzana": {
+   "cadenas": 12,
+   "kg": 3800,
+   "mediana": 4900,
+   "p25": 3899,
+   "p75": 5599,
+   "productos": 87
+  },
+  "maní": {
+   "cadenas": 17,
+   "kg": 12829,
+   "mediana": 28889,
+   "p25": 13810,
+   "p75": 102622,
+   "productos": 447
+  },
+  "maracuyá": {
+   "cadenas": 5,
+   "kg": 5999,
+   "mediana": 5999,
+   "p25": 5999,
+   "p75": 9900,
+   "productos": 5
+  },
+  "mariscos": {
+   "cadenas": 7,
+   "kg": 24999,
+   "mediana": 39999,
+   "p25": 29990,
+   "p75": 74400,
+   "productos": 43
+  },
+  "masa de pizza": {
+   "cadenas": 10,
+   "kg": 6640,
+   "mediana": 11960,
+   "p25": 7067,
+   "p75": 25556,
+   "productos": 36
+  },
+  "matambre vacuno": {
+   "cadenas": 11,
+   "kg": 15767,
+   "mediana": 17900,
+   "p25": 16282,
+   "p75": 19999,
+   "productos": 30
+  },
+  "mate cocido": {
+   "cadenas": 13,
+   "kg": 5000,
+   "mediana": 7000,
+   "p25": 5250,
+   "p75": 12020,
+   "productos": 966
+  },
+  "mayonesa": {
+   "cadenas": 19,
+   "kg": 4693,
+   "mediana": 7143,
+   "p25": 5438,
+   "p75": 12880,
+   "productos": 344
+  },
+  "maíz pisingallo": {
+   "cadenas": 14,
+   "kg": 7812,
+   "mediana": 33631,
+   "p25": 13326,
+   "p75": 64268,
+   "productos": 106
+  },
+  "melón": {
+   "cadenas": 9,
+   "kg": 2999,
+   "mediana": 4244,
+   "p25": 2999,
+   "p75": 5084,
+   "productos": 36
+  },
+  "merluza": {
+   "cadenas": 9,
+   "kg": 13276,
+   "mediana": 26900,
+   "p25": 14999,
+   "p75": 32431,
+   "productos": 35
+  },
+  "mermelada": {
+   "cadenas": 15,
+   "kg": 7594,
+   "mediana": 12695,
+   "p25": 8422,
+   "p75": 20862,
+   "productos": 610
+  },
+  "miel": {
+   "cadenas": 13,
+   "kg": 18243,
+   "mediana": 22688,
+   "p25": 18600,
+   "p75": 39000,
+   "productos": 190
+  },
+  "milanesa de pollo": {
+   "cadenas": 4,
+   "kg": 13500,
+   "mediana": 16825,
+   "p25": 13500,
+   "p75": 20200,
+   "productos": 6
+  },
+  "morrón": {
+   "cadenas": 18,
+   "kg": 6999,
+   "mediana": 10130,
+   "p25": 7124,
+   "p75": 24900,
+   "productos": 84
+  },
+  "mostaza": {
+   "cadenas": 16,
+   "kg": 5512,
+   "mediana": 18838,
+   "p25": 6925,
+   "p75": 28750,
+   "productos": 154
+  },
+  "mozzarella": {
+   "cadenas": 9,
+   "kg": 21889,
+   "mediana": 43762,
+   "p25": 26129,
+   "p75": 200301,
+   "productos": 65
+  },
+  "naranja": {
+   "cadenas": 14,
+   "kg": 1600,
+   "mediana": 1999,
+   "p25": 1750,
+   "p75": 3049,
+   "productos": 53
+  },
+  "nueces": {
+   "cadenas": 12,
+   "kg": 13098,
+   "mediana": 85996,
+   "p25": 28387,
+   "p75": 163322,
+   "productos": 56
+  },
+  "nuez moscada": {
+   "cadenas": 12,
+   "kg": 106300,
+   "mediana": 132609,
+   "p25": 112000,
+   "p75": 416000,
+   "productos": 51
+  },
+  "orégano": {
+   "cadenas": 15,
+   "kg": 57226,
+   "mediana": 77826,
+   "p25": 60000,
+   "p75": 239900,
+   "productos": 109
+  },
+  "palta": {
+   "cadenas": 10,
+   "kg": 5995,
+   "mediana": 7995,
+   "p25": 6748,
+   "p75": 9450,
+   "productos": 23
+  },
+  "pan": {
+   "cadenas": 16,
+   "kg": 8198,
+   "mediana": 12407,
+   "p25": 8750,
+   "p75": 20500,
+   "productos": 692
+  },
+  "pan de pancho": {
+   "cadenas": 10,
+   "kg": 10712,
+   "mediana": 28980,
+   "p25": 12064,
+   "p75": 62585,
+   "productos": 76
+  },
+  "pan integral": {
+   "cadenas": 7,
+   "kg": 9617,
+   "mediana": 11551,
+   "p25": 10094,
+   "p75": 15771,
+   "productos": 27
+  },
+  "pan rallado": {
+   "cadenas": 12,
+   "kg": 3300,
+   "mediana": 4178,
+   "p25": 3400,
+   "p75": 7756,
+   "productos": 319
+  },
+  "pan árabe": {
+   "cadenas": 8,
+   "kg": 11500,
+   "mediana": 14417,
+   "p25": 11500,
+   "p75": 60800,
+   "productos": 11
+  },
+  "panceta": {
+   "cadenas": 12,
+   "kg": 32340,
+   "mediana": 45000,
+   "p25": 33010,
+   "p75": 61999,
+   "productos": 63
+  },
+  "papa": {
+   "cadenas": 15,
+   "kg": 2790,
+   "mediana": 14200,
+   "p25": 3290,
+   "p75": 32000,
+   "productos": 139
+  },
+  "pasas": {
+   "cadenas": 12,
+   "kg": 44309,
+   "mediana": 101696,
+   "p25": 52500,
+   "p75": 283500,
+   "productos": 79
+  },
+  "pasta de maní": {
+   "cadenas": 11,
+   "kg": 12838,
+   "mediana": 16806,
+   "p25": 13112,
+   "p75": 33528,
+   "productos": 81
+  },
+  "pavo": {
+   "cadenas": 6,
+   "kg": 73790,
+   "mediana": 221673,
+   "p25": 70865,
+   "p75": 379278,
+   "productos": 6
+  },
+  "pechuga de pollo": {
+   "cadenas": 18,
+   "kg": 11990,
+   "mediana": 20881,
+   "p25": 14772,
+   "p75": 31222,
+   "productos": 102
+  },
+  "pepino": {
+   "cadenas": 13,
+   "kg": 1999,
+   "mediana": 3599,
+   "p25": 1999,
+   "p75": 19900,
+   "productos": 23
+  },
+  "pera": {
+   "cadenas": 17,
+   "kg": 3490,
+   "mediana": 4823,
+   "p25": 3499,
+   "p75": 19607,
+   "productos": 63
+  },
+  "perejil": {
+   "cadenas": 13,
+   "kg": 24667,
+   "mediana": 67600,
+   "p25": 36633,
+   "p75": 82000,
+   "productos": 31
+  },
+  "pesto": {
+   "cadenas": 12,
+   "kg": 49967,
+   "mediana": 99994,
+   "p25": 51000,
+   "p75": 269750,
+   "productos": 32
+  },
+  "pimentón": {
+   "cadenas": 13,
+   "kg": 40000,
+   "mediana": 71739,
+   "p25": 43333,
+   "p75": 229400,
+   "productos": 123
+  },
+  "pimienta": {
+   "cadenas": 15,
+   "kg": 75800,
+   "mediana": 103900,
+   "p25": 82000,
+   "p75": 257440,
+   "productos": 208
+  },
+  "pistachos": {
+   "cadenas": 6,
+   "kg": 59149,
+   "mediana": 123750,
+   "p25": 69299,
+   "p75": 188889,
+   "productos": 19
+  },
+  "polenta": {
+   "cadenas": 13,
+   "kg": 2200,
+   "mediana": 3743,
+   "p25": 2300,
+   "p75": 5302,
+   "productos": 78
+  },
+  "pollo": {
+   "cadenas": 12,
+   "kg": 4190,
+   "mediana": 7080,
+   "p25": 4392,
+   "p75": 10288,
+   "productos": 68
+  },
+  "porotos colorados": {
+   "cadenas": 10,
+   "kg": 5290,
+   "mediana": 6000,
+   "p25": 5372,
+   "p75": 14360,
+   "productos": 34
+  },
+  "porotos negros": {
+   "cadenas": 16,
+   "kg": 4998,
+   "mediana": 6323,
+   "p25": 5021,
+   "p75": 10995,
+   "productos": 196
+  },
+  "portobello": {
+   "cadenas": 8,
+   "kg": 25999,
+   "mediana": 37748,
+   "p25": 25999,
+   "p75": 52268,
+   "productos": 10
+  },
+  "proteína en polvo": {
+   "cadenas": 3,
+   "kg": 79712,
+   "mediana": 133714,
+   "p25": 79803,
+   "p75": 133714,
+   "productos": 15
+  },
+  "provoleta": {
+   "cadenas": 9,
+   "kg": 29898,
+   "mediana": 54175,
+   "p25": 35717,
+   "p75": 101895,
+   "productos": 41
+  },
+  "queso azul": {
+   "cadenas": 10,
+   "kg": 29672,
+   "mediana": 44690,
+   "p25": 33389,
+   "p75": 114500,
+   "productos": 120
+  },
+  "queso brie": {
+   "cadenas": 9,
+   "kg": 71524,
+   "mediana": 100950,
+   "p25": 73533,
+   "p75": 697600,
+   "productos": 74
+  },
+  "queso cheddar": {
+   "cadenas": 10,
+   "kg": 28989,
+   "mediana": 77390,
+   "p25": 32327,
+   "p75": 245404,
+   "productos": 44
+  },
+  "queso de cabra": {
+   "cadenas": 5,
+   "kg": 89999,
+   "mediana": 152417,
+   "p25": 91831,
+   "p75": 154917,
+   "productos": 40
+  },
+  "queso feta": {
+   "cadenas": 4,
+   "kg": 95667,
+   "mediana": 135311,
+   "p25": 95667,
+   "p75": 138622,
+   "productos": 12
+  },
+  "queso fresco": {
+   "cadenas": 11,
+   "kg": 11999,
+   "mediana": 16990,
+   "p25": 13149,
+   "p75": 21985,
+   "productos": 132
+  },
+  "queso magro": {
+   "cadenas": 8,
+   "kg": 26790,
+   "mediana": 34389,
+   "p25": 28273,
+   "p75": 34389,
+   "productos": 28
+  },
+  "queso port salut": {
+   "cadenas": 9,
+   "kg": 16790,
+   "mediana": 18990,
+   "p25": 16990,
+   "p75": 20839,
+   "productos": 57
+  },
+  "queso rallado": {
+   "cadenas": 12,
+   "kg": 41897,
+   "mediana": 57143,
+   "p25": 46350,
+   "p75": 275352,
+   "productos": 181
+  },
+  "queso untable": {
+   "cadenas": 11,
+   "kg": 16343,
+   "mediana": 23611,
+   "p25": 16852,
+   "p75": 60942,
+   "productos": 365
+  },
+  "quinoa": {
+   "cadenas": 7,
+   "kg": 34958,
+   "mediana": 36389,
+   "p25": 34958,
+   "p75": 102000,
+   "productos": 11
+  },
+  "ravioles": {
+   "cadenas": 15,
+   "kg": 5500,
+   "mediana": 7980,
+   "p25": 5900,
+   "p75": 11596,
+   "productos": 455
+  },
+  "remolacha": {
+   "cadenas": 14,
+   "kg": 2299,
+   "mediana": 4165,
+   "p25": 2299,
+   "p75": 15998,
+   "productos": 24
+  },
+  "repollo": {
+   "cadenas": 11,
+   "kg": 1999,
+   "mediana": 2597,
+   "p25": 1999,
+   "p75": 2832,
+   "productos": 26
+  },
+  "ricota": {
+   "cadenas": 11,
+   "kg": 9980,
+   "mediana": 14628,
+   "p25": 10280,
+   "p75": 19531,
+   "productos": 58
+  },
+  "romero": {
+   "cadenas": 13,
+   "kg": 24990,
+   "mediana": 96399,
+   "p25": 24990,
+   "p75": 399918,
+   "productos": 39
+  },
+  "rúcula": {
+   "cadenas": 7,
+   "kg": 34990,
+   "mediana": 49990,
+   "p25": 34990,
+   "p75": 314500,
+   "productos": 45
+  },
+  "sal": {
+   "cadenas": 17,
+   "kg": 2935,
+   "mediana": 5560,
+   "p25": 3000,
+   "p75": 15180,
+   "productos": 444
+  },
+  "salame": {
+   "cadenas": 11,
+   "kg": 32982,
+   "mediana": 46960,
+   "p25": 38590,
+   "p75": 66159,
+   "productos": 250
+  },
+  "salchicha": {
+   "cadenas": 15,
+   "kg": 12715,
+   "mediana": 16633,
+   "p25": 13237,
+   "p75": 40556,
+   "productos": 271
+  },
+  "salmón": {
+   "cadenas": 5,
+   "kg": 24990,
+   "mediana": 83000,
+   "p25": 24990,
+   "p75": 115035,
+   "productos": 23
+  },
+  "salsa barbacoa": {
+   "cadenas": 12,
+   "kg": 8636,
+   "mediana": 15600,
+   "p25": 9110,
+   "p75": 30400,
+   "productos": 72
+  },
+  "salsa criolla": {
+   "cadenas": 6,
+   "kg": 25327,
+   "mediana": 25327,
+   "p25": 13600,
+   "p75": 45333,
+   "productos": 7
+  },
+  "salsa de chocolate": {
+   "cadenas": 5,
+   "kg": 17255,
+   "mediana": 36662,
+   "p25": 18204,
+   "p75": 59677,
+   "productos": 14
+  },
+  "salsa de soja": {
+   "cadenas": 15,
+   "kg": 13408,
+   "mediana": 23687,
+   "p25": 14300,
+   "p75": 40139,
+   "productos": 80
+  },
+  "salsa de tomate": {
+   "cadenas": 13,
+   "kg": 2403,
+   "mediana": 2885,
+   "p25": 2463,
+   "p75": 4628,
+   "productos": 99
+  },
+  "salsa inglesa": {
+   "cadenas": 11,
+   "kg": 15250,
+   "mediana": 22284,
+   "p25": 16250,
+   "p75": 81759,
+   "productos": 20
+  },
+  "salsa picante": {
+   "cadenas": 9,
+   "kg": 61019,
+   "mediana": 156373,
+   "p25": 79307,
+   "p75": 2907431,
+   "productos": 32
+  },
+  "semillas": {
+   "cadenas": 12,
+   "kg": 12167,
+   "mediana": 21000,
+   "p25": 12796,
+   "p75": 48112,
+   "productos": 99
+  },
+  "semillas de chía": {
+   "cadenas": 10,
+   "kg": 19993,
+   "mediana": 62384,
+   "p25": 24498,
+   "p75": 157258,
+   "productos": 22
+  },
+  "semillas de lino": {
+   "cadenas": 9,
+   "kg": 9993,
+   "mediana": 14900,
+   "p25": 9993,
+   "p75": 35184,
+   "productos": 11
+  },
+  "semillas de sésamo": {
+   "cadenas": 8,
+   "kg": 11595,
+   "mediana": 36318,
+   "p25": 12898,
+   "p75": 60599,
+   "productos": 14
+  },
+  "soja texturizada": {
+   "cadenas": 7,
+   "kg": 5143,
+   "mediana": 13061,
+   "p25": 5000,
+   "p75": 13461,
+   "productos": 7
+  },
+  "sorrentinos": {
+   "cadenas": 8,
+   "kg": 7800,
+   "mediana": 15607,
+   "p25": 7898,
+   "p75": 30600,
+   "productos": 32
+  },
+  "tapas de empanada": {
+   "cadenas": 5,
+   "kg": 5369,
+   "mediana": 5620,
+   "p25": 5199,
+   "p75": 6567,
+   "productos": 10
+  },
+  "tira de asado": {
+   "cadenas": 10,
+   "kg": 12990,
+   "mediana": 17299,
+   "p25": 13399,
+   "p75": 18699,
+   "productos": 93
+  },
+  "tomate": {
+   "cadenas": 18,
+   "kg": 4244,
+   "mediana": 6999,
+   "p25": 4600,
+   "p75": 20325,
+   "productos": 189
+  },
+  "tomillo": {
+   "cadenas": 12,
+   "kg": 54900,
+   "mediana": 114988,
+   "p25": 64683,
+   "p75": 279600,
+   "productos": 24
+  },
+  "tortillas de trigo": {
+   "cadenas": 13,
+   "kg": 14661,
+   "mediana": 17415,
+   "p25": 14773,
+   "p75": 28393,
+   "productos": 80
+  },
+  "trucha": {
+   "cadenas": 6,
+   "kg": 61515,
+   "mediana": 116389,
+   "p25": 61515,
+   "p75": 159167,
+   "productos": 11
+  },
+  "uvas": {
+   "cadenas": 10,
+   "kg": 11999,
+   "mediana": 12990,
+   "p25": 11999,
+   "p75": 14999,
+   "productos": 40
+  },
+  "vacío": {
+   "cadenas": 14,
+   "kg": 18749,
+   "mediana": 20850,
+   "p25": 18999,
+   "p75": 27016,
+   "productos": 46
+  },
+  "vainillas": {
+   "cadenas": 10,
+   "kg": 13986,
+   "mediana": 16250,
+   "p25": 14346,
+   "p75": 20743,
+   "productos": 65
+  },
+  "vinagre": {
+   "cadenas": 16,
+   "kg": 2645,
+   "mediana": 5200,
+   "p25": 2900,
+   "p75": 18000,
+   "productos": 531
+  },
+  "vino blanco": {
+   "cadenas": 10,
+   "kg": 8069,
+   "mediana": 11911,
+   "p25": 8933,
+   "p75": 18356,
+   "productos": 430
+  },
+  "vino tinto": {
+   "cadenas": 12,
+   "kg": 8800,
+   "mediana": 14718,
+   "p25": 9420,
+   "p75": 25422,
+   "productos": 2284
+  },
+  "yogur": {
+   "cadenas": 12,
+   "kg": 5774,
+   "mediana": 15545,
+   "p25": 6667,
+   "p75": 62576,
+   "productos": 1526
+  },
+  "zanahoria": {
+   "cadenas": 16,
+   "kg": 1699,
+   "mediana": 4618,
+   "p25": 1699,
+   "p75": 21924,
+   "productos": 49
+  },
+  "zapallito": {
+   "cadenas": 12,
+   "kg": 1699,
+   "mediana": 2290,
+   "p25": 1799,
+   "p75": 4345,
+   "productos": 29
+  },
+  "zapallo": {
+   "cadenas": 12,
+   "kg": 2499,
+   "mediana": 2665,
+   "p25": 2499,
+   "p75": 3492,
+   "productos": 34
+  },
+  "zucchini": {
+   "cadenas": 5,
+   "kg": 1990,
+   "mediana": 1990,
+   "p25": 1840,
+   "p75": 2992,
+   "productos": 5
+  },
+  "ñoquis": {
+   "cadenas": 16,
+   "kg": 4800,
+   "mediana": 8000,
+   "p25": 5375,
+   "p75": 11960,
+   "productos": 115
+  }
+ }
+}
