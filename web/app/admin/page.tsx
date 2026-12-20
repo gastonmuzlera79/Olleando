@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import {
   aprobarReceta,
+  cambiarComentario,
   cambiarConsejo,
   cambiarRol,
   cambiarSuspension,
@@ -22,6 +23,7 @@ const SECCIONES: { id: string; nombre: string; permiso: Permiso }[] = [
   { id: "metricas", nombre: "Métricas", permiso: "ver_metricas" },
   { id: "moderacion", nombre: "Recetas por revisar", permiso: "moderar_recetas" },
   { id: "reportes", nombre: "Reportes", permiso: "moderar_comentarios" },
+  { id: "comentarios", nombre: "Comentarios", permiso: "moderar_comentarios" },
   { id: "consejos", nombre: "Consejos de la comunidad", permiso: "moderar_comentarios" },
   { id: "usuarios", nombre: "Usuarios y roles", permiso: "administrar_usuarios" },
   { id: "configuracion", nombre: "Configuración", permiso: "configurar" },
@@ -79,6 +81,7 @@ export default async function Panel({ searchParams }: { searchParams: Params }) 
       {actual.id === "moderacion" && <Moderacion />}
       {actual.id === "reportes" && <Reportes />}
       {actual.id === "usuarios" && <Usuarios sesion={sesion} />}
+      {actual.id === "comentarios" && <Comentarios />}
       {actual.id === "consejos" && <Consejos />}
       {actual.id === "configuracion" && <Configuracion />}
       {actual.id === "auditoria" && <Auditoria />}
@@ -280,6 +283,66 @@ async function Reportes() {
                   <button className="boton chico secundario" name="estado" value="descartado">
                     Descartar
                   </button>
+                </form>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+async function Comentarios() {
+  const sb = await supabaseServidor();
+  const { data } = await sb
+    .from("comentarios")
+    .select("id,texto,creado_en,visible,perfiles(nombre_visible,nombre_usuario),recetas(slug,titulo)")
+    .order("creado_en", { ascending: false })
+    .limit(100);
+  const filas = (data ?? []) as unknown as {
+    id: string;
+    texto: string;
+    creado_en: string;
+    visible: boolean;
+    perfiles: { nombre_visible: string | null; nombre_usuario: string } | null;
+    recetas: { slug: string; titulo: string } | null;
+  }[];
+  if (!filas.length) return <p className="apagado">Todavía no hay comentarios.</p>;
+  return (
+    <div className="tabla-envoltura">
+      <table>
+        <thead>
+          <tr>
+            <th>Receta</th>
+            <th>Comentario</th>
+            <th>Fecha</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          {filas.map((c) => (
+            <tr key={c.id}>
+              <td>{c.recetas ? <Link href={`/recetas/${c.recetas.slug}`}>{c.recetas.titulo}</Link> : "—"}</td>
+              <td>
+                <span className="apagado chico" style={{ display: "block" }}>
+                  {c.perfiles?.nombre_visible || c.perfiles?.nombre_usuario || "Anónimo"}
+                </span>
+                <span style={{ whiteSpace: "pre-wrap" }}>{c.texto}</span>
+              </td>
+              <td className="numeros">{fecha(c.creado_en)}</td>
+              <td>
+                <form action={cambiarComentario}>
+                  <input type="hidden" name="id" value={c.id} />
+                  {c.visible ? (
+                    <button className="boton chico peligro" name="mostrar" value="no">
+                      Ocultar
+                    </button>
+                  ) : (
+                    <button className="boton chico secundario" name="mostrar" value="si">
+                      Mostrar de nuevo
+                    </button>
+                  )}
                 </form>
               </td>
             </tr>
