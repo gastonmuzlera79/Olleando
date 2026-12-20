@@ -39,6 +39,17 @@ export async function cerrarReporte(datos: FormData) {
   listo("reportes");
 }
 
+/** Oculta o vuelve a mostrar un comentario. La base impide que su autor lo muestre de nuevo. */
+export async function cambiarComentario(datos: FormData) {
+  await exigir("moderar_comentarios");
+  const sb = await supabaseServidor();
+  await sb
+    .from("comentarios")
+    .update({ visible: datos.get("mostrar") === "si" })
+    .eq("id", String(datos.get("id")));
+  listo("comentarios");
+}
+
 /** Oculta o vuelve a mostrar el consejo de la comunidad de una receta. */
 export async function cambiarConsejo(datos: FormData) {
   await exigir("moderar_comentarios");
