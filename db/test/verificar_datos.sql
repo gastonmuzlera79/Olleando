@@ -28,6 +28,9 @@ begin
   if (public.config('limites_diarios') ->> 'comentarios_ip')::int <> 100 then
     raise exception 'VERIFICACIÓN: el límite diario de comentarios por IP no quedó en 100'; end if;
 
+  if (public.config('limites_diarios') ->> 'reportes_ip')::int <> 100 then
+    raise exception 'VERIFICACIÓN: el límite diario de reportes por IP no quedó en 100'; end if;
+
   select count(*) into n_nutri from public.recetas where kcal_porcion is not null;
   raise notice 'Recetas publicadas: %, con nutrición estimada: %', n_rec, n_nutri;
 end $$;

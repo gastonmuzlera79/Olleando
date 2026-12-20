@@ -55,6 +55,16 @@ export async function salir() {
   redirect("/");
 }
 
+/** Cuenta esta acción contra el límite diario de la IP. Devuelve el mensaje a mostrar si no hay cupo, o null. */
+async function limitePorIp(sb: Awaited<ReturnType<typeof supabaseServidor>>, clave: "comentarios" | "reportes") {
+  const huella = await huellaIp();
+  if (!huella) return null;
+  const { error } = await sb.rpc("registrar_uso_ip", { p_clave: clave, p_ip_hash: huella });
+  if (!error) return null;
+  // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
+  return error.code === "P0001" ? error.message : "No se pudo completar la acción. Probá de nuevo.";
+}
+
 /** Publica un comentario en una receta. La base vuelve a controlar permisos, largo y límite diario. */
 export async function comentar(_: unknown, datos: FormData): Promise<{ ok: boolean; mensaje: string }> {
   if (modoDemo) return { ok: false, mensaje: "La demo no tiene comentarios. Se activan al conectar la base." };
@@ -68,11 +78,8 @@ export async function comentar(_: unknown, datos: FormData): Promise<{ ok: boole
   if (!user) return { ok: false, mensaje: "Ingresá para comentar." };
   const { data: receta } = await sb.from("recetas").select("id").eq("slug", slug).eq("estado", "publicada").maybeSingle();
   if (!receta) return { ok: false, mensaje: "No encontramos la receta." };
-  const huella = await huellaIp();
-  if (huella) {
-    const { error: errorIp } = await sb.rpc("registrar_uso_ip", { p_clave: "comentarios", p_ip_hash: huella });
-    if (errorIp) return { ok: false, mensaje: errorIp.code === "P0001" ? errorIp.message : "No se pudo publicar el comentario. Probá de nuevo." };
-  }
+  const sinCupo = await limitePorIp(sb, "comentarios");
+  if (sinCupo) return { ok: false, mensaje: sinCupo };
   const { error } = await sb.from("comentarios").insert({ receta_id: receta.id, usuario_id: user.id, texto });
   // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
   if (error) return { ok: false, mensaje: error.code === "P0001" ? error.message : "No se pudo publicar el comentario. Probá de nuevo." };
@@ -99,6 +106,8 @@ export async function reportarComentario(_: unknown, datos: FormData): Promise<{
     .eq("estado", "abierto")
     .maybeSingle();
   if (previo) return { ok: true, mensaje: "Ya reportaste este comentario. Lo va a revisar el equipo." };
+  const sinCupo = await limitePorIp(sb, "reportes");
+  if (sinCupo) return { ok: false, mensaje: sinCupo };
   const { error } = await sb.from("reportes").insert({ usuario_id: user.id, comentario_id: comentario, motivo });
   // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
   if (error) return { ok: false, mensaje: error.code === "P0001" ? error.message : "No se pudo enviar el reporte. Probá de nuevo." };

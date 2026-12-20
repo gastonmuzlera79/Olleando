@@ -321,6 +321,26 @@ do $$ begin
 end $$;
 reset role;
 
+-- 19. Límite diario de reportes por IP: cuenta aparte del de comentarios
+update public.configuracion set valor = '{"reportes_ip": 1}' where clave = 'limites_diarios';
+select pg_temp.como('00000000-0000-0000-0000-00000000000b');
+select public.registrar_uso_ip('reportes', repeat('d', 64));
+select public.registrar_uso_ip('comentarios', repeat('d', 64));
+do $$ begin
+  begin
+    perform public.registrar_uso_ip('reportes', repeat('d', 64));
+    raise exception 'FALLA 19: no frenó el segundo reporte desde la misma IP';
+  exception when sqlstate 'P0001' then
+    if sqlerrm like 'FALLA%' then raise; end if;
+  end;
+  begin
+    perform public.registrar_uso_ip('otra-cosa', repeat('d', 64));
+    raise exception 'FALLA 19: aceptó una clave desconocida';
+  exception when sqlstate '22023' then null;
+  end;
+end $$;
+reset role;
+
 \o
 \pset tuples_only on
 select 'OK: todas las pruebas de permisos pasaron';
