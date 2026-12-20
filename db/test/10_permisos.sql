@@ -272,6 +272,20 @@ do $$ begin
 end $$;
 reset role;
 
+-- 17. Límite diario de reportes
+update public.configuracion set valor = '{"reportes": 1}' where clave = 'limites_diarios';
+select pg_temp.como('00000000-0000-0000-0000-00000000000b');
+do $$ begin
+  begin
+    insert into public.reportes (usuario_id, comentario_id, motivo)
+    select '00000000-0000-0000-0000-00000000000b', id, 'otro' from public.comentarios where texto = 'Segundo';
+    raise exception 'FALLA 17: no frenó el segundo reporte del día';
+  exception when sqlstate 'P0001' then
+    if sqlerrm like 'FALLA%' then raise; end if;
+  end;
+end $$;
+reset role;
+
 \o
 \pset tuples_only on
 select 'OK: todas las pruebas de permisos pasaron';

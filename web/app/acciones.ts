@@ -94,6 +94,7 @@ export async function reportarComentario(_: unknown, datos: FormData): Promise<{
     .maybeSingle();
   if (previo) return { ok: true, mensaje: "Ya reportaste este comentario. Lo va a revisar el equipo." };
   const { error } = await sb.from("reportes").insert({ usuario_id: user.id, comentario_id: comentario, motivo });
-  if (error) return { ok: false, mensaje: "No se pudo enviar el reporte. Probá de nuevo." };
+  // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
+  if (error) return { ok: false, mensaje: error.code === "P0001" ? error.message : "No se pudo enviar el reporte. Probá de nuevo." };
   return { ok: true, mensaje: "Gracias. El equipo lo va a revisar." };
 }
