@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { modoDemo, sitioUrl } from "@/lib/config";
 import { queCocino } from "@/lib/datos";
+import { huellaIp } from "@/lib/ip";
 import { idsIngredientes } from "@/lib/datos/supabase";
 import { supabaseServidor } from "@/lib/supabase/servidor";
 import type { Coincidencia, FiltrosCocina } from "@/lib/tipos";
@@ -67,6 +68,11 @@ export async function comentar(_: unknown, datos: FormData): Promise<{ ok: boole
   if (!user) return { ok: false, mensaje: "Ingresá para comentar." };
   const { data: receta } = await sb.from("recetas").select("id").eq("slug", slug).eq("estado", "publicada").maybeSingle();
   if (!receta) return { ok: false, mensaje: "No encontramos la receta." };
+  const huella = await huellaIp();
+  if (huella) {
+    const { error: errorIp } = await sb.rpc("registrar_uso_ip", { p_clave: "comentarios", p_ip_hash: huella });
+    if (errorIp) return { ok: false, mensaje: errorIp.code === "P0001" ? errorIp.message : "No se pudo publicar el comentario. Probá de nuevo." };
+  }
   const { error } = await sb.from("comentarios").insert({ receta_id: receta.id, usuario_id: user.id, texto });
   // P0001: el límite diario, cuyo mensaje ya está redactado para mostrarse.
   if (error) return { ok: false, mensaje: error.code === "P0001" ? error.message : "No se pudo publicar el comentario. Probá de nuevo." };

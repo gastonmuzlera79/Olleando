@@ -26,6 +26,7 @@ La base de datos de usuarios de Olleando está inscripta en el Registro Nacional
 | Recetas, fotos, comentarios, puntajes y colecciones | Mostrarlos según lo que elijas (privado o publicado) | No |
 | Archivos y enlaces que cargás (PDF, fotos, páginas, videos) | Extraer recetas | No |
 | Registro de uso: búsquedas, recetas vistas, errores | Mejorar el recetario, detectar fallas y medir el uso. Lo vemos de forma agregada | Se genera al usar el servicio |
+| Dirección IP, guardada solo como una huella irreversible (no se puede volver a la IP) | Limitar la cantidad de comentarios por día desde una misma conexión y frenar el abuso | Se genera al comentar |
 | Datos de la membresía: estado, fechas, montos e identificador de Mercado Pago | Cobrar, emitir comprobantes y dar de baja | Sí, si sos socio |
 
 No pedimos datos sensibles. No subas fotos con personas ni documentos con información personal.
@@ -63,6 +64,7 @@ Algunos proveedores tratan los datos en países que, según la autoridad argenti
 - Datos de la cuenta, despensa y contenido privado: mientras tengas la cuenta. Al cerrarla los borramos dentro de los 30 días, salvo las copias de respaldo, que se eliminan dentro de los 90 días.
 - Recetas y comentarios publicados: si cerrás la cuenta, los borramos o, si elegís dejarlos, los dejamos sin tu nombre.
 - Registro de uso: hasta 12 meses; después solo lo guardamos en forma agregada, sin datos que te identifiquen.
+- Huella de la dirección IP: 2 días.
 - Pagos y comprobantes: el plazo que exijan las normas impositivas y contables.
 
 ## 6. Tus derechos
