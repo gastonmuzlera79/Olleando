@@ -2,7 +2,7 @@
 
 Fecha: 24/11/2026. Hecho con búsquedas web, sin acceso a reseñas originales de App Store o Google Play. Lo que no pude confirmar está marcado.
 
-## Qué problema ataca Bocado
+## Qué problema ataca Olleando
 
 La pregunta diaria "¿qué cocino hoy con lo que tengo?", y de ahí la semana y la compra. Las apps actuales se reparten ese problema: unas son buscadores de recetas, otras planifican menús, y casi ninguna parte de la despensa real.
 
@@ -28,14 +28,14 @@ Fuentes: [Fortune](https://fortune.com/article/best-meal-planning-apps/), [Eat T
 3. **Planes genéricos** que repiten recetas o ignoran restricciones.
 4. **Recetario pensado para otro país.** Cantidades, cortes de carne y marcas que acá no existen. Esto es una inferencia mía; no encontré reseñas argentinas que lo digan.
 
-## Hueco que Bocado puede ocupar
+## Hueco que Olleando puede ocupar
 
 - Partir de lo que ya hay en la heladera, no de un catálogo.
 - Recetas y supermercados argentinos (cortes, marcas, precios en pesos).
 - Plan que reutiliza ingredientes entre días para comprar menos.
 - Gratis para lo básico: sugerir, planificar y lista de compras sin límite.
 
-## Lo que sumar a Bocado, por prioridad
+## Lo que sumar a Olleando, por prioridad
 
 **Primero (MVP, ya hay base en el código)**
 1. Sugerencias desde la despensa con lo que falta.

@@ -2,7 +2,7 @@
 
 ## Qué es
 
-Bocado responde "¿qué cocino hoy?" a partir de los ingredientes que la persona ya tiene. Después arma una semana de comidas y la lista de lo que falta comprar.
+Olleando responde "¿qué cocino hoy?" a partir de los ingredientes que la persona ya tiene. Después arma una semana de comidas y la lista de lo que falta comprar.
 
 Supuesto de partida: el nombre y el rubro (cocina) son una decisión mía, no un pedido explícito. Si la idea es otra, hay que rehacer este documento.
 
