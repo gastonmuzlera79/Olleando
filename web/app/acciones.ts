@@ -44,7 +44,7 @@ const entero = (v: unknown, min: number, max: number, def: number) => {
 /** Arma el menú del período y la lista de compras. Por ahora solo con el recetario de la versión de prueba. */
 export async function armarPlanDeComidas(
   datos: { personas: number; dias: number; comidas: number; dieta: string; excluir: string[] },
-  despensa: string[],
+  despensa: { nombre: string; gramos: number | null }[],
 ): Promise<{ ok: true; plan: Plan } | { ok: false; mensaje: string }> {
   if (!modoDemo) return { ok: false, mensaje: "El planificador todavía funciona solo con el recetario de la versión de prueba." };
   const dieta: Dieta = datos.dieta === "vegano" || datos.dieta === "vegetariano" ? datos.dieta : "todo";
@@ -56,7 +56,10 @@ export async function armarPlanDeComidas(
       dieta,
       excluir: datos.excluir.map((e) => String(e).trim().slice(0, 40)).filter(Boolean).slice(0, 20),
     },
-    despensa.map((n) => String(n).slice(0, 80)).slice(0, 300),
+    despensa.slice(0, 300).map((d) => ({
+      nombre: String(d.nombre).slice(0, 80),
+      gramos: d.gramos != null && Number.isFinite(Number(d.gramos)) && Number(d.gramos) >= 0 ? Math.min(Number(d.gramos), 1e6) : null,
+    })),
   );
   return { ok: true, plan };
 }

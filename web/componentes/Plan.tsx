@@ -3,15 +3,18 @@
 import Link from "next/link";
 import { useState, useTransition } from "react";
 import { armarPlanDeComidas } from "@/app/acciones";
+import { CLAVE_CANTIDADES, CLAVE_DESPENSA } from "@/lib/despensaLocal";
 import type { Plan as PlanArmado } from "@/lib/plan";
 import { minutosTexto } from "@/lib/texto";
 
-const CLAVE_LOCAL = "olleando.despensa";
-
-function despensaLocal(): string[] {
+function despensaLocal(): { nombre: string; gramos: number | null }[] {
   try {
-    const g = JSON.parse(localStorage.getItem(CLAVE_LOCAL) ?? "[]");
-    return Array.isArray(g) ? g.filter((x): x is string => typeof x === "string") : [];
+    const nombres = JSON.parse(localStorage.getItem(CLAVE_DESPENSA) ?? "[]");
+    const cant = JSON.parse(localStorage.getItem(CLAVE_CANTIDADES) ?? "{}");
+    if (!Array.isArray(nombres)) return [];
+    return nombres
+      .filter((x): x is string => typeof x === "string")
+      .map((nombre) => ({ nombre, gramos: typeof cant?.[nombre] === "number" ? cant[nombre] : null }));
   } catch {
     return [];
   }

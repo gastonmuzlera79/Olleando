@@ -136,7 +136,11 @@ const catalogo = new Map(ingredientes.map((i) => [i.nombre, { categoria: i.categ
 /** Mezcladas con la huella de cada slug: el desempate del plan no favorece a las primeras de la lista. */
 const recetasParaPlan = [...recetas].sort((a, b) => huella(a.slug) - huella(b.slug)) as RecetaPlan[];
 
-export function planificar(prefs: Preferencias, despensa: string[]): Plan {
-  const mios = new Set(despensa.map(resolverIngrediente).filter((n): n is string => !!n));
+export function planificar(prefs: Preferencias, despensa: { nombre: string; gramos: number | null }[]): Plan {
+  const mios = new Map<string, number | null>();
+  for (const d of despensa) {
+    const n = resolverIngrediente(d.nombre);
+    if (n) mios.set(n, d.gramos);
+  }
   return armarPlan({ recetas: recetasParaPlan, catalogo, normalizar }, prefs, mios);
 }

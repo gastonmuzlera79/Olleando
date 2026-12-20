@@ -7,11 +7,11 @@ import Ilustracion from "@/componentes/Ilustracion";
 import { fotoPlato } from "@/lib/tipoPlato";
 import { conBase } from "@/lib/rutas";
 import Cargando from "@/componentes/Cargando";
+import { CLAVE_CANTIDADES, CLAVE_DESPENSA } from "@/lib/despensaLocal";
 import { FRASES_BUSQUEDA } from "@/lib/frases";
 import { minutosTexto, normalizar, slugCategoria } from "@/lib/texto";
 import type { Coincidencia, Ingrediente } from "@/lib/tipos";
 
-const CLAVE_LOCAL = "olleando.despensa";
 const RAPIDOS = ["huevo", "papa", "cebolla", "tomate", "pollo", "queso rallado", "arroz", "zanahoria", "harina", "leche"];
 const COMUNES = new Set(RAPIDOS);
 
@@ -25,6 +25,7 @@ type Props = {
 
 export default function QueCocino({ ingredientes, categorias, inicial, demo, conCuenta }: Props) {
   const [elegidos, setElegidos] = useState<string[]>(inicial);
+  const [cantidades, setCantidades] = useState<Record<string, number>>({});
   const [texto, setTexto] = useState("");
   const [activo, setActivo] = useState(0);
   const [maxMinutos, setMaxMinutos] = useState("");
@@ -39,8 +40,10 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
   useEffect(() => {
     if (!demo || inicial.length) return;
     try {
-      const guardada = JSON.parse(localStorage.getItem(CLAVE_LOCAL) ?? "[]");
+      const guardada = JSON.parse(localStorage.getItem(CLAVE_DESPENSA) ?? "[]");
       if (Array.isArray(guardada) && guardada.length) setElegidos(guardada.filter((x) => typeof x === "string"));
+      const cant = JSON.parse(localStorage.getItem(CLAVE_CANTIDADES) ?? "{}");
+      if (cant && typeof cant === "object") setCantidades(cant);
     } catch {
       /* sin almacenamiento disponible: se empieza vacío */
     }
@@ -93,6 +96,12 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
 
   function quitar(nombre: string) {
     setElegidos((e) => e.filter((x) => x !== nombre));
+    setCantidades(({ [nombre]: _quitada, ...resto }) => resto);
+  }
+
+  function cambiarCantidad(nombre: string, valor: string) {
+    const g = Number(valor);
+    setCantidades(({ [nombre]: _anterior, ...resto }) => (valor !== "" && Number.isFinite(g) && g >= 0 ? { ...resto, [nombre]: g } : resto));
   }
 
   function alTeclear(ev: React.KeyboardEvent<HTMLInputElement>) {
@@ -131,7 +140,8 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
   function guardar() {
     if (demo) {
       try {
-        localStorage.setItem(CLAVE_LOCAL, JSON.stringify(elegidos));
+        localStorage.setItem(CLAVE_DESPENSA, JSON.stringify(elegidos));
+        localStorage.setItem(CLAVE_CANTIDADES, JSON.stringify(cantidades));
         setMensaje({ texto: "Despensa guardada en este navegador." });
       } catch {
         setMensaje({ texto: "Este navegador no deja guardar datos. La despensa se pierde al cerrar la página.", error: true });
@@ -155,12 +165,30 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
             {elegidos.map((n) => (
               <li key={n} className="chip">
                 {n}
+                {demo && (
+                  <input
+                    type="number"
+                    min={0}
+                    inputMode="numeric"
+                    className="campo"
+                    style={{ width: 76, minHeight: 28, padding: "2px 8px", fontSize: "0.85rem" }}
+                    placeholder="g"
+                    value={cantidades[n] ?? ""}
+                    onChange={(e) => cambiarCantidad(n, e.target.value)}
+                    aria-label={`Gramos de ${n} que tenés (opcional)`}
+                  />
+                )}
                 <button type="button" onClick={() => quitar(n)} aria-label={`Quitar ${n}`}>
                   ×
                 </button>
               </li>
             ))}
           </ul>
+        )}
+        {demo && elegidos.length > 0 && (
+          <p className="apagado chico">
+            Si querés, anotá cuántos gramos tenés de cada cosa (1 kg = 1000). Sin cantidad, el planificador da por hecho que te alcanza.
+          </p>
         )}
         <div className="buscador">
           <label htmlFor="ingrediente">Agregá un ingrediente</label>

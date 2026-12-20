@@ -58,7 +58,11 @@ export const PRINCIPALES = ["Almuerzos rápidos", "Carnes", "Comidas fit", "Gour
 const cumpleDieta = (r: RecetaPlan, d: Dieta) =>
   d === "todo" || r.etiquetas.includes("vegano") || (d === "vegetariano" && r.etiquetas.includes("vegetariano"));
 
-export function armarPlan(datos: Datos, p: Preferencias, despensa: Set<string>): Plan {
+/**
+ * `despensa` va de ingrediente a gramos que hay en casa. Con `null` se sabe que lo tenés pero no cuánto:
+ * se da por hecho que alcanza. Con un número, se resta de lo que pide el plan.
+ */
+export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, number | null>): Plan {
   const { catalogo, normalizar } = datos;
   const avisos: string[] = [];
   const excluir = p.excluir.map(normalizar).filter(Boolean);
@@ -75,14 +79,14 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Set<string>):
   if (!pool.length) return { dias: [], compras: [], avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };
   if (pool.length < huecos) avisos.push(`Con esas condiciones hay ${pool.length} recetas para ${huecos} comidas: algunas se repiten.`);
 
-  // Lo que hay que comprar para una receta: ingredientes obligatorios, no básicos y que no están en la despensa.
-  // Los renglones sin ingrediente del catálogo son casi todos mezclas de condimentos ("sal y pimienta"): no se cuentan.
-  const necesarios = (r: RecetaPlan) =>
+  // Ingredientes obligatorios de una receta, sin los básicos. Los renglones sin ingrediente del catálogo son
+  // casi todos mezclas de condimentos ("sal y pimienta"): no se cuentan.
+  const requeridos = (r: RecetaPlan) =>
     r.ingredientes.flatMap((i) =>
-      i.opcional || !i.ingrediente || catalogo.get(i.ingrediente)?.basico || despensa.has(i.ingrediente)
-        ? []
-        : [{ ...i, ingrediente: i.ingrediente }],
+      i.opcional || !i.ingrediente || catalogo.get(i.ingrediente)?.basico ? [] : [{ ...i, ingrediente: i.ingrediente }],
     );
+  // Para elegir recetas alcanza con saber si el ingrediente está en la despensa; la cantidad se ajusta al final.
+  const necesarios = (r: RecetaPlan) => requeridos(r).filter((i) => !despensa.has(i.ingrediente));
 
   const usos = new Map<string, number>();
   const aComprar = new Set<string>();
@@ -105,7 +109,8 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Set<string>):
   for (const r of elegidas) {
     const factor = p.personas / (r.porciones || p.personas);
     const vistos = new Set<string>();
-    for (const i of necesarios(r)) {
+    for (const i of requeridos(r)) {
+      if (despensa.get(i.ingrediente) === null) continue; // lo tiene, sin cantidad: alcanza
       const c =
         suma.get(i.ingrediente) ??
         { ingrediente: i.ingrediente, categoria: catalogo.get(i.ingrediente)?.categoria ?? "otros", gramos: null, incompleto: false, recetas: 0 };
@@ -117,7 +122,14 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Set<string>):
     }
   }
   const compras = [...suma.values()]
-    .map((c) => ({ ...c, gramos: c.gramos == null ? null : Math.round(c.gramos) }))
+    .map((c) => {
+      const tengo = despensa.get(c.ingrediente) ?? 0;
+      const falta = c.gramos == null ? null : Math.max(0, c.gramos - tengo);
+      // Si lo que se puede calcular ya está cubierto, el renglón sin cantidad no justifica comprar más.
+      return { ...c, gramos: falta == null ? null : Math.round(falta), cubierto: falta === 0 };
+    })
+    .filter((c) => !c.cubierto && (c.gramos !== 0 || c.incompleto))
+    .map(({ cubierto: _, ...c }) => c)
     .sort((a, b) => a.categoria.localeCompare(b.categoria, "es") || a.ingrediente.localeCompare(b.ingrediente, "es"));
 
   const dias = Array.from({ length: p.dias }, (_, d) => ({

@@ -20,34 +20,34 @@ const datos = (recetas: RecetaPlan[]): Datos => ({
 const base: Preferencias = { personas: 2, dias: 1, comidas: 1, dieta: "todo", excluir: [] };
 
 test("los básicos y lo que ya tenés no entran en la lista", () => {
-  const p = armarPlan(datos([receta("a", [], [ing("pollo", 400), ing("sal", 5), ing("arroz", 200)])]), base, new Set(["arroz"]));
+  const p = armarPlan(datos([receta("a", [], [ing("pollo", 400), ing("sal", 5), ing("arroz", 200)])]), base, new Map([["arroz", null]]));
   assert.deepEqual(p.compras.map((c) => c.ingrediente), ["pollo"]);
 });
 
 test("las cantidades se escalan por personas y porciones, y se suman", () => {
   const r = receta("a", [], [ing("pollo", 400)], 4); // 4 porciones, 2 personas: la mitad
-  const p = armarPlan(datos([r]), { ...base, dias: 2 }, new Set());
+  const p = armarPlan(datos([r]), { ...base, dias: 2 }, new Map());
   assert.equal(p.compras[0].gramos, 400); // 200 + 200
   assert.equal(p.compras[0].recetas, 2);
 });
 
 test("la dieta vegana deja solo recetas veganas", () => {
-  const p = armarPlan(datos([receta("a", [], [ing("pollo", 1)]), receta("b", ["vegano"], [ing("arroz", 1)])]), { ...base, dieta: "vegano" }, new Set());
+  const p = armarPlan(datos([receta("a", [], [ing("pollo", 1)]), receta("b", ["vegano"], [ing("arroz", 1)])]), { ...base, dieta: "vegano" }, new Map());
   assert.deepEqual(p.dias[0].comidas.map((c) => c.slug), ["b"]);
 });
 
 test("un ingrediente excluido descarta la receta aunque solo aparezca en el texto", () => {
   const sutil = receta("a", [], [{ texto: "1 Huevo batido", ingrediente: null, gramos: null, opcional: true }]);
-  const p = armarPlan(datos([sutil, receta("b", [], [ing("arroz", 1)])]), { ...base, excluir: ["huevo"] }, new Set());
+  const p = armarPlan(datos([sutil, receta("b", [], [ing("arroz", 1)])]), { ...base, excluir: ["huevo"] }, new Map());
   assert.deepEqual(p.dias[0].comidas.map((c) => c.slug), ["b"]);
 });
 
 test("no repite recetas mientras haya otras; si no alcanzan, avisa", () => {
   const rs = [receta("a", [], [ing("pollo", 1)]), receta("b", [], [ing("arroz", 1)])];
-  const dos = armarPlan(datos(rs), { ...base, dias: 2 }, new Set());
+  const dos = armarPlan(datos(rs), { ...base, dias: 2 }, new Map());
   assert.deepEqual(dos.dias.flatMap((d) => d.comidas.map((c) => c.slug)).sort(), ["a", "b"]);
   assert.equal(dos.avisos.length, 0);
-  assert.equal(armarPlan(datos(rs), { ...base, dias: 3 }, new Set()).avisos.length, 1);
+  assert.equal(armarPlan(datos(rs), { ...base, dias: 3 }, new Map()).avisos.length, 1);
 });
 
 test("prefiere la receta que reutiliza lo ya comprado", () => {
@@ -56,17 +56,37 @@ test("prefiere la receta que reutiliza lo ya comprado", () => {
     receta("b", [], [ing("arroz", 1), ing("huevo", 1)]),
     receta("c", [], [ing("pollo", 1), ing("arroz", 1)]),
   ];
-  const p = armarPlan(datos(rs), { ...base, dias: 2 }, new Set());
+  const p = armarPlan(datos(rs), { ...base, dias: 2 }, new Map());
   assert.deepEqual(p.dias.flatMap((d) => d.comidas.map((c) => c.slug)), ["a", "c"]);
 });
 
 test("sin recetas posibles devuelve un aviso y ningún día", () => {
-  const p = armarPlan(datos([receta("a", [], [ing("pollo", 1)])]), { ...base, dieta: "vegano" }, new Set());
+  const p = armarPlan(datos([receta("a", [], [ing("pollo", 1)])]), { ...base, dieta: "vegano" }, new Map());
   assert.equal(p.dias.length, 0);
   assert.equal(p.avisos.length, 1);
 });
 
 test("las mezclas de condimentos sin ingrediente del catálogo no entran en la lista", () => {
   const r = receta("a", [], [ing("pollo", 400), { texto: "sal y pimienta", ingrediente: null, gramos: null, opcional: false }]);
-  assert.deepEqual(armarPlan(datos([r]), base, new Set()).compras.map((c) => c.ingrediente), ["pollo"]);
+  assert.deepEqual(armarPlan(datos([r]), base, new Map()).compras.map((c) => c.ingrediente), ["pollo"]);
+});
+
+test("la cantidad de la despensa se resta de lo que pide el plan", () => {
+  const r = receta("a", [], [ing("pollo", 400)], 2);
+  const faltan = (tengo: number | null) => armarPlan(datos([r]), base, new Map([["pollo", tengo]])).compras.map((c) => [c.ingrediente, c.gramos]);
+  assert.deepEqual(faltan(150), [["pollo", 250]]);
+  assert.deepEqual(faltan(400), []); // alcanza justo
+  assert.deepEqual(faltan(null), []); // lo tiene, sin cantidad: alcanza
+});
+
+test("si el renglón no tiene cantidad calculable, la despensa no lo saca de la lista", () => {
+  const r = receta("a", [], [ing("pollo", null)]);
+  const p = armarPlan(datos([r]), base, new Map([["pollo", 500]]));
+  assert.deepEqual(p.compras.map((c) => [c.ingrediente, c.gramos, c.incompleto]), [["pollo", null, true]]);
+});
+
+test("si la despensa cubre lo calculable, un renglón sin cantidad no deja el ingrediente en la lista", () => {
+  const r = receta("a", [], [ing("pollo", 400), ing("pollo", null)]);
+  assert.deepEqual(armarPlan(datos([r]), base, new Map([["pollo", 5000]])).compras, []);
+  assert.deepEqual(armarPlan(datos([r]), base, new Map([["pollo", 100]])).compras.map((c) => [c.gramos, c.incompleto]), [[300, true]]);
 });
