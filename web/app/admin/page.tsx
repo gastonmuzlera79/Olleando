@@ -243,7 +243,7 @@ async function Reportes() {
   const sb = await supabaseServidor();
   const { data } = await sb
     .from("reportes")
-    .select("id,motivo,creado_en,recetas(slug,titulo),comentario_id")
+    .select("id,motivo,creado_en,recetas(slug,titulo),comentario_id,comentarios(id,texto,visible)")
     .eq("estado", "abierto")
     .order("creado_en")
     .limit(50);
@@ -253,6 +253,7 @@ async function Reportes() {
     creado_en: string;
     recetas: { slug: string; titulo: string } | null;
     comentario_id: string | null;
+    comentarios: { id: string; texto: string; visible: boolean } | null;
   }[];
   if (!filas.length) return <p className="apagado">No hay reportes abiertos.</p>;
   return (
@@ -271,6 +272,21 @@ async function Reportes() {
             <tr key={r.id}>
               <td>
                 {r.recetas ? <Link href={`/recetas/${r.recetas.slug}`}>{r.recetas.titulo}</Link> : "Comentario"}
+                {r.comentarios && (
+                  <div style={{ whiteSpace: "pre-wrap" }}>
+                    “{r.comentarios.texto}”
+                    {r.comentarios.visible ? (
+                      <form action={cambiarComentario} style={{ marginTop: 6 }}>
+                        <input type="hidden" name="id" value={r.comentarios.id} />
+                        <button className="boton chico peligro" name="mostrar" value="no">
+                          Ocultar comentario
+                        </button>
+                      </form>
+                    ) : (
+                      <span className="apagado chico"> (ya está oculto)</span>
+                    )}
+                  </div>
+                )}
               </td>
               <td>{r.motivo}</td>
               <td className="numeros">{fecha(r.creado_en)}</td>

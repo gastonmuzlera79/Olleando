@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ReportarComentario from "@/componentes/ReportarComentario";
 import FormularioComentario from "@/componentes/FormularioComentario";
 import { modoDemo } from "@/lib/config";
 import { sesionActual } from "@/lib/sesion";
@@ -52,6 +53,7 @@ export default async function Comentarios({ slug }: { slug: string }) {
                 {c.perfiles?.nombre_visible || c.perfiles?.nombre_usuario || "Anónimo"} · {fecha(c.creado_en)}
               </p>
               <p style={{ whiteSpace: "pre-wrap", margin: 0 }}>{c.texto}</p>
+              {sesion && !sesion.suspendido && <ReportarComentario id={c.id} />}
             </li>
           ))}
         </ul>

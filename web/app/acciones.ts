@@ -73,3 +73,27 @@ export async function comentar(_: unknown, datos: FormData): Promise<{ ok: boole
   revalidatePath(`/recetas/${slug}`);
   return { ok: true, mensaje: "Comentario publicado." };
 }
+
+/** Reporta un comentario. Un mismo usuario no puede tener dos reportes abiertos sobre el mismo comentario. */
+export async function reportarComentario(_: unknown, datos: FormData): Promise<{ ok: boolean; mensaje: string }> {
+  if (modoDemo) return { ok: false, mensaje: "La demo no tiene cuentas." };
+  const motivo = String(datos.get("motivo") ?? "").trim();
+  const comentario = String(datos.get("comentario") ?? "");
+  if (motivo.length < 3 || motivo.length > 300) return { ok: false, mensaje: "Contanos el motivo en pocas palabras (entre 3 y 300 caracteres)." };
+  const sb = await supabaseServidor();
+  const {
+    data: { user },
+  } = await sb.auth.getUser();
+  if (!user) return { ok: false, mensaje: "Ingresá para reportar." };
+  const { data: previo } = await sb
+    .from("reportes")
+    .select("id")
+    .eq("usuario_id", user.id)
+    .eq("comentario_id", comentario)
+    .eq("estado", "abierto")
+    .maybeSingle();
+  if (previo) return { ok: true, mensaje: "Ya reportaste este comentario. Lo va a revisar el equipo." };
+  const { error } = await sb.from("reportes").insert({ usuario_id: user.id, comentario_id: comentario, motivo });
+  if (error) return { ok: false, mensaje: "No se pudo enviar el reporte. Probá de nuevo." };
+  return { ok: true, mensaje: "Gracias. El equipo lo va a revisar." };
+}
