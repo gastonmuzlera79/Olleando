@@ -138,7 +138,9 @@ def cmd_leer(url):
     CACHE.mkdir(parents=True, exist_ok=True)
     archivo_cache(url).write_text("\n".join(n["lineas"]), encoding="utf-8")
     texto = n["lineas"]
-    desde = next((i for i, l in enumerate(texto) if re.fullmatch(r"(?i)ingredientes:?", l.strip()) or l.lower().startswith("ingredientes")), 0)
+    desde = next((i for i, l in enumerate(texto) if re.fullmatch(r"(?i)ingredientes( \([^)]*\))?:?", l.strip())), None)
+    if desde is None:
+        desde = next((i for i, l in enumerate(texto) if l.lower().startswith("ingredientes")), 0)
     print(f"{n['titulo']}\nfecha: {n['fecha'] or 'no encontrada'}\n{url}\n")
     print("\n".join(texto[max(0, desde - 6): desde + 70])[:7000])
     print(f"\n(texto completo guardado en {archivo_cache(url).relative_to(RAIZ)})", file=sys.stderr)

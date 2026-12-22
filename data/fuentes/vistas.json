@@ -40,6 +40,56 @@
    "url": "https://www.lmneuquen.com/el-comedor/papa-la-receta-definitiva-hacer-bombas-rellenas-casa-n1264830",
    "archivo": "data/recetas_externas/2026-12-14.json",
    "corrida": "2026-12-14"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/receta-deliciosa-pollo-al-horno-papas-crocantes-n1260548",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/muffins-banana-avena-y-nuez-harina-ni-azucar-agregada-n1261449",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/milanesas-zucchini-crocantes-y-deliciosas-la-receta-definitiva-el-truco-que-salvan-imperdibles-n1261136",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/milhojas-papa-una-receta-deliciosa-capas-finas-crema-y-queso-gratinado-n1261454",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/tarta-choclo-masa-casera-y-relleno-cremoso-n1261452",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/pizza-casera-como-lograr-una-masa-aireada-base-crocante-el-horno-casa-n1263468",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/receta-estacion-habas-salteadas-panceta-y-huevo-n1260546",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/tarta-alcauciles-y-queso-masa-casera-una-receta-primavera-facil-cremosa-y-dorada-n1260543",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/noquis-calabaza-caseros-receta-facil-que-queden-livianos-y-no-se-desarmen-al-hervir-n1260553",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-salsa-alfredo-casera-15-minutos-queda-bien-cremosa-y-grumos-n1623722",
+   "archivo": "data/recetas/externas_2026-12-22.json",
+   "corrida": "2026-12-22"
   }
  ],
  "descartadas": [

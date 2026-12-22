@@ -2667,5 +2667,26 @@
   "",
   null,
   null
+ ],
+ "habas": [
+  "verduras",
+  0,
+  [
+   "haba",
+   "habas frescas"
+  ],
+  "broadbeans|immature seeds|raw",
+  null,
+  null
+ ],
+ "salvia": [
+  "condimentos y especias",
+  1,
+  [
+   "salvia fresca"
+  ],
+  "spices|sage|ground",
+  null,
+  null
  ]
 }
