@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, useTransition } from "react";
 import { armarPlanDeComidas } from "@/app/acciones";
 import { CLAVE_CANTIDADES, CLAVE_DESPENSA } from "@/lib/despensaLocal";
-import type { Plan as PlanArmado } from "@/lib/plan";
+import { EQUIPOS, type Plan as PlanArmado } from "@/lib/plan";
 import { minutosTexto } from "@/lib/texto";
 
 function despensaLocal(): { nombre: string; gramos: number | null }[] {
@@ -34,6 +34,7 @@ export default function Plan() {
   const [comidas, setComidas] = useState("1");
   const [dieta, setDieta] = useState("todo");
   const [excluir, setExcluir] = useState("");
+  const [equipos, setEquipos] = useState<string[]>(EQUIPOS);
   const [presupuesto, setPresupuesto] = useState("");
   const [plan, setPlan] = useState<PlanArmado | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -51,6 +52,7 @@ export default function Plan() {
             comidas: Number(comidas),
             dieta,
             excluir: excluir.split(",").map((e) => e.trim()).filter(Boolean),
+            tecnicas: equipos,
           },
           despensaLocal(),
         );
@@ -109,6 +111,22 @@ export default function Plan() {
             alergia o celiaquía, esto no reemplaza la consulta con tu médico.
           </p>
         </div>
+        <fieldset className="pila" style={{ gap: 6, border: 0, padding: 0, margin: 0 }}>
+          <legend>Con qué cocinás</legend>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "6px 16px" }}>
+            {EQUIPOS.map((e) => (
+              <label key={e} style={{ display: "flex", gap: 6, alignItems: "center" }}>
+                <input
+                  type="checkbox"
+                  checked={equipos.includes(e)}
+                  onChange={(ev) => setEquipos(ev.target.checked ? [...equipos, e] : equipos.filter((x) => x !== e))}
+                />
+                {e[0].toUpperCase() + e.slice(1)}
+              </label>
+            ))}
+          </div>
+          <p className="apagado chico">Las recetas sin cocción entran siempre. Hoy casi todo el recetario es de freidora de aire: si la desmarcás, hay pocas opciones.</p>
+        </fieldset>
         <div className="pila" style={{ gap: 6, maxWidth: 320 }}>
           <label htmlFor="presupuesto">Presupuesto para la compra, en pesos (opcional)</label>
           <input id="presupuesto" className="campo" type="number" min={0} step={1000} value={presupuesto} onChange={(e) => setPresupuesto(e.target.value)} />

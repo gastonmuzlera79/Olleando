@@ -101,3 +101,12 @@ test("el costo sale del precio por kilo; lo que no tiene precio queda afuera del
   assert.equal(p.sinPrecio, 1);
   assert.equal(p.preciosDe?.fecha, "2026-12-19");
 });
+
+test("solo entran recetas que se pueden hacer con el equipo elegido, y las sin cocción siempre", () => {
+  const r = (slug: string, tecnica: string) => ({ ...receta(slug, [], [ing("pollo", 100)]), tecnica });
+  const rs = [r("freidora", "freidora de aire"), r("horno", "horno"), r("fria", "sin cocción")];
+  const hechas = (tecnicas: string[]) =>
+    armarPlan(datos(rs), { ...base, dias: 3, tecnicas }, new Map()).dias.flatMap((d) => d.comidas.map((c) => c.slug));
+  assert.deepEqual([...new Set(hechas(["horno"]))].sort(), ["fria", "horno"]);
+  assert.deepEqual([...new Set(hechas([]))], ["fria"]);
+});

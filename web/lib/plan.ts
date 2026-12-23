@@ -14,6 +14,8 @@ export type RecetaPlan = {
   minutos: number | null;
   porciones: number | null;
   etiquetas: string[];
+  /** Cómo se cocina: "horno", "sartén", "freidora de aire", "sin cocción", etc. */
+  tecnica?: string | null;
   ingredientes: IngredientePlan[];
 };
 
@@ -27,6 +29,8 @@ export type Preferencias = {
   dieta: Dieta;
   /** Alergias o ingredientes que no se comen. Se busca por nombre y también dentro del texto de cada renglón. */
   excluir: string[];
+  /** Equipos con los que se cocina. Sin definir, vale todo. Las recetas "sin cocción" entran siempre. */
+  tecnicas?: string[];
 };
 
 export type Datos = {
@@ -66,6 +70,12 @@ export const PRINCIPALES = ["Almuerzos rápidos", "Carnes", "Comidas fit", "Gour
 const cumpleDieta = (r: RecetaPlan, d: Dieta) =>
   d === "todo" || r.etiquetas.includes("vegano") || (d === "vegetariano" && r.etiquetas.includes("vegetariano"));
 
+/** Equipos entre los que la persona elige en la encuesta. "sin cocción" no se elige: no necesita equipo. */
+export const EQUIPOS = ["freidora de aire", "horno", "sartén", "olla", "parrilla", "microondas"];
+
+const sePuedeHacer = (r: RecetaPlan, tecnicas?: string[]) =>
+  !tecnicas || !r.tecnica || r.tecnica === "sin cocción" || tecnicas.includes(r.tecnica);
+
 /**
  * `despensa` va de ingrediente a gramos que hay en casa. Con `null` se sabe que lo tenés pero no cuánto:
  * se da por hecho que alcanza. Con un número, se resta de lo que pide el plan.
@@ -81,7 +91,7 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
     });
 
   const pool = datos.recetas.filter(
-    (r) => r.categoria && PRINCIPALES.includes(r.categoria) && cumpleDieta(r, p.dieta) && !contieneExcluido(r),
+    (r) => r.categoria && PRINCIPALES.includes(r.categoria) && cumpleDieta(r, p.dieta) && sePuedeHacer(r, p.tecnicas) && !contieneExcluido(r),
   );
   const huecos = p.dias * p.comidas;
   if (!pool.length) return { dias: [], compras: [], total: 0, sinPrecio: 0, preciosDe: null, avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };

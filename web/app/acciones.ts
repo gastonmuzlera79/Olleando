@@ -7,7 +7,7 @@ import { queCocino } from "@/lib/datos";
 import { huellaIp } from "@/lib/ip";
 import { planificar } from "@/lib/datos/demo";
 import { idsIngredientes } from "@/lib/datos/supabase";
-import type { Dieta, Plan } from "@/lib/plan";
+import { EQUIPOS, type Dieta, type Plan } from "@/lib/plan";
 import { supabaseServicio } from "@/lib/supabase/servicio";
 import { supabaseServidor } from "@/lib/supabase/servidor";
 import type { Coincidencia, FiltrosCocina } from "@/lib/tipos";
@@ -43,7 +43,7 @@ const entero = (v: unknown, min: number, max: number, def: number) => {
 
 /** Arma el menú del período y la lista de compras. Por ahora solo con el recetario de la versión de prueba. */
 export async function armarPlanDeComidas(
-  datos: { personas: number; dias: number; comidas: number; dieta: string; excluir: string[] },
+  datos: { personas: number; dias: number; comidas: number; dieta: string; excluir: string[]; tecnicas: string[] },
   despensa: { nombre: string; gramos: number | null }[],
 ): Promise<{ ok: true; plan: Plan } | { ok: false; mensaje: string }> {
   if (!modoDemo) return { ok: false, mensaje: "El planificador todavía funciona solo con el recetario de la versión de prueba." };
@@ -55,6 +55,7 @@ export async function armarPlanDeComidas(
       comidas: entero(datos.comidas, 1, 2, 1) as 1 | 2,
       dieta,
       excluir: datos.excluir.map((e) => String(e).trim().slice(0, 40)).filter(Boolean).slice(0, 20),
+      tecnicas: EQUIPOS.filter((e) => datos.tecnicas.includes(e)),
     },
     despensa.slice(0, 300).map((d) => ({
       nombre: String(d.nombre).slice(0, 80),
