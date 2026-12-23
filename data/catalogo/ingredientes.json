@@ -2710,5 +2710,27 @@
   "sausage|blood",
   null,
   null
+ ],
+ "harina de maíz precocida": [
+  "harinas y cereales",
+  1,
+  [
+   "harina pan",
+   "harina para arepas"
+  ],
+  "cornmeal|masa harina|corn flour",
+  null,
+  null
+ ],
+ "gochujang": [
+  "salsas y aderezos",
+  0,
+  [
+   "pasta de ají coreano",
+   "salsa gochujang"
+  ],
+  "sauce|chili",
+  null,
+  null
  ]
 }

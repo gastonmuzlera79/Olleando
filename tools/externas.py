@@ -172,8 +172,8 @@ def cmd_agregar(archivo):
         e = validar(r, archivo)
         if not url:
             e.append(f"{nombre}: falta fuente_url")
-        if not r.get("fecha_fuente"):
-            e.append(f"{nombre}: falta fecha_fuente (la fecha de publicación de la nota)")
+        if not r.get("fecha_fuente") and r.get("origen") != "video":
+            e.append(f"{nombre}: falta fecha_fuente (la fecha de publicación de la nota; los posts de video pueden no traerla)")
         if not r.get("fuente_visible"):
             e.append(f"{nombre}: falta fuente_visible (cómo se muestra la fuente)")
         if r.get("tecnica") not in TECNICAS:

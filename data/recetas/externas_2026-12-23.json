@@ -1862,5 +1862,904 @@
   "tiempo_coccion_texto": "50 minutos la pieza entera; 10 a 20 según el método",
   "origen": "web",
   "origen_ref": "https://www.paulinacocina.net/lomo-adobado/44759"
+ },
+ {
+  "slug": "ig-tacos-de-pollo-rellenos",
+  "titulo": "Tacos de pollo rellenos de queso y tomate",
+  "descripcion": "Discos de pollo picado que se doblan como tacos con queso, tomate y albahaca, cubiertos con polenta y horneados.",
+  "categoria": "Comidas fit",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "pollo",
+    "nota": "pata muslo deshuesada",
+    "opcional": false
+   },
+   {
+    "cantidad": 180,
+    "unidad": "g",
+    "nombre": "queso fresco",
+    "nota": "queso blanco light",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "grande, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "albahaca",
+    "nota": "fresca",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "polenta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Procesá la pechuga con el pata muslo hasta que quede como carne picada.",
+   "Sobre papel manteca aceitado, formá discos finos con esa carne.",
+   "En el centro de cada disco poné queso blanco, tomate en cubos, albahaca y mozzarella, y salpimentá.",
+   "Doblá cada disco como un taco ayudándote con el papel, espolvoreá con polenta y rociá con un poco de aceite.",
+   "Metelos en el horno bien caliente y sacalos cuando el pollo esté cocido por dentro y tostado por fuera."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "relleno",
+   "alto en proteína"
+  ],
+  "fuente_visible": "Instagram · @gsoffritti",
+  "fuente_url": "https://www.instagram.com/p/Dct94r5OJei/",
+  "origen_ref": "https://www.instagram.com/p/Dct94r5OJei/"
+ },
+ {
+  "slug": "ig-tarta-de-cebollas-caramelizadas-y-queso-azul",
+  "titulo": "Tarta de cebollas caramelizadas con cerveza y queso azul",
+  "descripcion": "Tarta con masa casera de manteca y relleno de cebolla caramelizada con cerveza, crema y dos quesos.",
+  "categoria": "Gourmet",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": 200,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "para la masa",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": "fría",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 125,
+    "unidad": "ml",
+    "nombre": "agua",
+    "nota": "helada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cerveza rubia",
+    "nota": "una lata",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": "o miel",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "ml",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso azul",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Armá la masa con la harina, la manteca fría, la sal y el agua helada, forrá la tartera y dejala 20 minutos en el freezer.",
+   "Precocinala 10 minutos a 200 °C.",
+   "Cocinalas cebollas con sal, la cerveza y el azúcar hasta que se caramelicen. Mezclalas con los huevos, la crema y los dos quesos.",
+   "Rellená la tarta y horneala 25 minutos a 200 °C."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tarta",
+   "cebolla",
+   "cerveza",
+   "queso azul"
+  ],
+  "fuente_visible": "Instagram · @made_in_casa",
+  "fuente_url": "https://www.instagram.com/p/DU_rSiAjo6c/",
+  "origen_ref": "https://www.instagram.com/p/DU_rSiAjo6c/"
+ },
+ {
+  "slug": "ig-tarta-de-cebolla-y-hongos",
+  "titulo": "Tarta de cebolla y hongos",
+  "descripcion": "Tapa de tarta rellena con cebolla, champiñones, jamón y queso ligados con huevo y crema.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": 180,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "champiñones",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "ml",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": "o queso cremoso",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tapa de tarta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la cebolla y los hongos picados con el jamón y el queso.",
+   "Batí los huevos con la crema, el pimentón, la nuez moscada, sal y pimienta, y unilos al relleno.",
+   "Forrá un molde con la tapa de tarta y volcá el relleno.",
+   "Horneá a 180 °C hasta que la superficie esté bien dorada."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tarta",
+   "hongos",
+   "cebolla"
+  ],
+  "fuente_visible": "Instagram · @recetasdepilu",
+  "fuente_url": "https://www.instagram.com/p/DPj-j0kkf9H/",
+  "origen_ref": "https://www.instagram.com/p/DPj-j0kkf9H/"
+ },
+ {
+  "slug": "ig-mac-and-cheese-de-pollo-bbq",
+  "titulo": "Mac and cheese con pollo BBQ y miel",
+  "descripcion": "Macarrones en salsa de queso con pollo glaseado con miel y salsa barbacoa.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "origen": "video",
+  "porciones": 4,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 700,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 40,
+    "unidad": "g",
+    "nombre": "salsa barbacoa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 225,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "macarrones",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "ml",
+    "nombre": "leche",
+    "nota": "descremada",
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "ml",
+    "nombre": "salsa picante",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 120,
+    "unidad": "g",
+    "nombre": "queso untable",
+    "nota": "tipo queso crema light",
+    "opcional": false
+   },
+   {
+    "cantidad": 40,
+    "unidad": "g",
+    "nombre": "queso cheddar",
+    "nota": "light",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Condimentá el pollo con el ajo, la pimienta, el pimentón y la sal, y dorálo en el aceite a fuego medio-alto, de 3 a 4 minutos de cada lado.",
+   "Apagá el fuego y recién entonces sumá la miel y la salsa barbacoa.",
+   "Para la salsa, calentá a fuego bajo la leche con la salsa picante, el queso crema y el cheddar, batiendo hasta que espese.",
+   "Cociná los macarrones, mezclalos con la salsa y servilos con el pollo cortado y perejil."
+  ],
+  "consejo": "Según el post, cada porción aporta alrededor de 511 kcal, con 50 g de proteínas, y aguanta el freezer.",
+  "etiquetas": [
+   "pollo",
+   "pasta",
+   "alto en proteína"
+  ],
+  "fuente_visible": "Instagram · @jalalsamfit",
+  "fuente_url": "https://www.instagram.com/p/CrOhm1HIh8n/",
+  "origen_ref": "https://www.instagram.com/p/CrOhm1HIh8n/"
+ },
+ {
+  "slug": "ig-arepa-reina-pepiada",
+  "titulo": "Arepa reina pepiada",
+  "descripcion": "Arepas de harina de maíz precocida rellenas con pollo desmenuzado y palta.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "sartén",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "palta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "mayonesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "harina de maíz precocida",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": "para el relleno",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hervi la pechuga y desmenuzala.",
+   "Pisá la palta con el jugo de limón, sal, la cebolla y la mayonesa, y mezclala con el pollo.",
+   "Para las arepas, amasá el agua con la harina y la sal, dejá reposar 5 minutos y formá los discos.",
+   "Cocinalos en una plancha a fuego medio-bajo por los dos lados, abrilos al medio y rellenalos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "palta",
+   "arepa",
+   "sin gluten"
+  ],
+  "fuente_visible": "Instagram · @delicomida",
+  "fuente_url": "https://www.instagram.com/p/Cax63-NJdpF/",
+  "origen_ref": "https://www.instagram.com/p/Cax63-NJdpF/"
+ },
+ {
+  "slug": "ig-pollo-crocante-coreano",
+  "titulo": "Pollo crocante coreano con glaseado",
+  "descripcion": "Cubos de pechuga rebozados con maicena, cocidos al horno y bañados en un glaseado agridulce de gochujang, con arroz.",
+  "categoria": "Comidas fit",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": 4,
+  "tiempo_coccion_min": 16,
+  "temperatura_c": 220,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 800,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 20,
+    "unidad": "ml",
+    "nombre": "salsa de soja",
+    "nota": "para el pollo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 40,
+    "unidad": "g",
+    "nombre": "fécula de maíz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "ml",
+    "nombre": "salsa de soja",
+    "nota": "para el glaseado",
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "ml",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "salsa de tomate",
+    "nota": "ketchup",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "gochujang",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": "de arroz",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "edulcorante",
+    "nota": "stevia",
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "arroz",
+    "nota": "glutinoso",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": "de arroz, para el arroz",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "cebolla de verdeo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "semillas de sésamo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la pechuga en cubos y mezclala con pimienta, la soja y el huevo; después rebozá con la maicena.",
+   "Horneá los cubos a 220 °C entre 15 y 18 minutos. En freidora de aire van a 200 °C, entre 10 y 12.",
+   "Poné todos los ingredientes del glaseado en una cacerola y reducí hasta que espese. Bañá el pollo con esa salsa.",
+   "Cociná el arroz, dejalo enfriar 10 minutos y condimentalo con el vinagre, el endulzante y sal.",
+   "Serví el pollo sobre el arroz con verdeo y sésamo."
+  ],
+  "consejo": "Según el post, cada porción aporta alrededor de 495 kcal, con 50 g de proteínas, y se conserva 5 días en la heladera.",
+  "etiquetas": [
+   "pollo",
+   "coreano",
+   "alto en proteína"
+  ],
+  "fuente_visible": "Instagram · @panaceapalm",
+  "fuente_url": "https://www.instagram.com/p/C5TivvHtcge/",
+  "origen_ref": "https://www.instagram.com/p/C5TivvHtcge/"
+ },
+ {
+  "slug": "ig-croquetas-de-pollo-altas-en-proteina",
+  "titulo": "Croquetas de pollo con mucha proteína",
+  "descripcion": "Croquetas de pechuga procesada con cebolla, papa y huevo, cocidas en horno o freidora de aire.",
+  "categoria": "Comidas fit",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "1 o 2",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "grande",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Procesá todos los ingredientes juntos.",
+   "Formá las croquetas y cocinalas en el horno o en la freidora de aire."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "croquetas",
+   "alto en proteína"
+  ],
+  "fuente_visible": "Instagram · @habitofitness_",
+  "fuente_url": "https://www.instagram.com/p/DQzsPHhDl_j/",
+  "origen_ref": "https://www.instagram.com/p/DQzsPHhDl_j/"
+ },
+ {
+  "slug": "ig-croquetas-de-pollo-y-papa",
+  "titulo": "Croquetas de pollo y papa",
+  "descripcion": "Croquetas de pechuga, papa y cebolla con harina, que se pueden freezar.",
+  "categoria": "Comidas fit",
+  "tecnica": "horno",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "harina",
+    "nota": "integral o de legumbres",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "especias",
+    "nota": "condimentos a gusto",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá todo en trozos y procesalo. Si podés, guardá la masa en la heladera algunas horas antes de formar.",
+   "Formá las croquetas y cocinalas por completo, en horno o freidora de aire. Se pueden freezar."
+  ],
+  "consejo": "Cocinalas hasta el centro. El post advierte que no son para menores de 5 años porque la carne de pollo cruda puede traer salmonella o E. coli.",
+  "etiquetas": [
+   "pollo",
+   "croquetas",
+   "papa"
+  ],
+  "fuente_visible": "Instagram · @nutri.roema",
+  "fuente_url": "https://www.instagram.com/p/C2qZCTeM6-W/",
+  "origen_ref": "https://www.instagram.com/p/C2qZCTeM6-W/"
+ },
+ {
+  "slug": "ig-pasta-con-pesto-de-palta",
+  "titulo": "Fideos con salsa cremosa de palta",
+  "descripcion": "Pesto crudo de palta, albahaca, ajo y queso para mezclar con pasta recién cocida.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "origen": "video",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "fideos",
+    "nota": "la pasta que quieras",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "palta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "albahaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Procesá las paltas con el aceite, el queso, el ajo, la albahaca, sal y pimienta.",
+   "Mezclá esa salsa con la pasta recién cocida."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "palta",
+   "vegetariano",
+   "rápido"
+  ],
+  "fuente_visible": "Instagram · @ailutokman",
+  "fuente_url": "https://www.instagram.com/p/DXDCdkeibl9/",
+  "origen_ref": "https://www.instagram.com/p/DXDCdkeibl9/"
  }
 ]

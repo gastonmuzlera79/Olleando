@@ -654,4 +654,10 @@ insert into public.sinonimos values ('ciruelas secas', '42329128-af08-519a-a577-
 insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('769ff315-02b5-523c-b71a-2dac90f305a4', 'morcilla', 'carnes', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
 insert into public.sinonimos values ('morcilla vasca', '769ff315-02b5-523c-b71a-2dac90f305a4') on conflict do nothing;
 insert into public.sinonimos values ('chorizo negro', '769ff315-02b5-523c-b71a-2dac90f305a4') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('15be669b-c22f-5b0a-beee-2feef84fc933', 'harina de maíz precocida', 'harinas y cereales', true, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('harina pan', '15be669b-c22f-5b0a-beee-2feef84fc933') on conflict do nothing;
+insert into public.sinonimos values ('harina para arepas', '15be669b-c22f-5b0a-beee-2feef84fc933') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('2000404c-f5f6-51be-915d-eb6f2ab1be3f', 'gochujang', 'salsas y aderezos', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('pasta de aji coreano', '2000404c-f5f6-51be-915d-eb6f2ab1be3f') on conflict do nothing;
+insert into public.sinonimos values ('salsa gochujang', '2000404c-f5f6-51be-915d-eb6f2ab1be3f') on conflict do nothing;
 commit;
