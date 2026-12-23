@@ -1,0 +1,936 @@
+[
+ {
+  "slug": "du-colita-de-cuadril-rellena",
+  "titulo": "Colita de cuadril rellena",
+  "descripcion": "Colita de cuadril abierta y rellena con panceta, cebolla y morrón, cocida al horno envuelta en aluminio.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 60,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "carne vacuna",
+    "nota": "colita de cuadril entera",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grande, en juliana fina",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo, en cubos chicos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "panceta",
+    "nota": "en cubos o feteada",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "tomillo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hacé un corte profundo en el centro de la colita de cuadril para formar un bolsillo; si hace falta, sacá un poco de carne de adentro. Salpimentala por dentro y por fuera.",
+   "Poné la panceta en una sartén a fuego medio y dejá que suelte la grasa. Cuando se dore, agregá el ajo, la cebolla y el morrón, y condimentá.",
+   "Cociná el relleno unos 15 minutos con tomillo. Retirá del fuego, sumá el perejil y mezclá con el pan rallado y el queso mientras está caliente.",
+   "Rellená la carne y cerrá la abertura con palillos o con hilo.",
+   "Ponela en una placa, tapala con papel aluminio y llevala al horno alrededor de una hora. También se puede hacer a la parrilla.",
+   "Dejala reposar unos minutos y cortala en rodajas para que se vea el relleno."
+  ],
+  "consejo": "Es un corte económico; reposar antes de cortar ayuda a que no pierda los jugos.",
+  "etiquetas": [
+   "carne",
+   "relleno",
+   "horno"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-colita-cuadril-rellena-corte-economico-y-queda-como-manteca-n1626570",
+  "fecha_fuente": "2026-12-16",
+  "tiempo_coccion_texto": "alrededor de 1 hora",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-colita-cuadril-rellena-corte-economico-y-queda-como-manteca-n1626570"
+ },
+ {
+  "slug": "du-lomo-de-cerdo-con-salsa-de-ciruelas",
+  "titulo": "Lomo de cerdo con ciruelas pasas",
+  "descripcion": "Lomo de cerdo sellado y horneado, con una salsa agridulce de ciruelas pasas, cebolla y vino blanco.",
+  "categoria": "Gourmet",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 28,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1.1,
+    "unidad": "kg",
+    "nombre": "carne de cerdo",
+    "nota": "un lomo limpio de 1 a 1,2 kg",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": "o manteca",
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "ciruelas pasas",
+    "nota": "sin carozo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "mediana",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": "o jugo de naranja",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "rama",
+    "nombre": "romero",
+    "nota": "o tomillo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacale al lomo la grasa y las membranas y salpimentalo por todos lados.",
+   "Calentá el aceite en una sartén grande y sellá el lomo 2 o 3 minutos de cada lado hasta que tome color. Pasalo a una fuente para horno.",
+   "Cocinalo a 180 °C entre 25 y 30 minutos, según el grosor. Tapalo con aluminio y esperá entre 5 y 10 minutos para fetearlo.",
+   "En la sartén donde lo sellaste rehogá la cebolla y el ajo hasta que se pongan transparentes. Sumá las ciruelas cortadas y desglasá con el vino, raspando el fondo.",
+   "Agregá el caldo, la miel y el romero y cociná a fuego bajo de 10 a 15 minutos, hasta que las ciruelas se ablanden y la salsa espese.",
+   "Cortá el lomo en rodajas de un dedo de grosor y servilo con la salsa caliente."
+  ],
+  "consejo": "Al ser un corte magro se seca fácil: cuidá el tiempo en el horno y no te saltees el reposo. Acompaña bien con puré o batatas asadas.",
+  "etiquetas": [
+   "cerdo",
+   "agridulce",
+   "salsa"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-lomo-cerdo-salsa-ciruelas-paso-paso-un-toque-agridulce-las-fiestas-n1625893",
+  "fecha_fuente": "2026-12-15",
+  "tiempo_coccion_texto": "25 a 30 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-lomo-cerdo-salsa-ciruelas-paso-paso-un-toque-agridulce-las-fiestas-n1625893"
+ },
+ {
+  "slug": "du-arrollado-de-pollo",
+  "titulo": "Arrollado de pollo relleno",
+  "descripcion": "Pollo deshuesado enrollado con jamón, queso, morrón y huevo duro, que se corta frío en rodajas.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "deshuesado, o 2 pechugas grandes abiertas",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": "en fetas",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "queso port salut",
+    "nota": "en fetas (tybo o danbo)",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo, asado o en conserva, en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo duro",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "hervida, en bastones",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceitunas",
+    "nota": "descarozadas",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "ajo en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Abrí el pollo sobre una mesada, con la piel hacia abajo, encima de una capa doble de film o de aluminio. Aplastá con suavidad las partes gruesas para emparejar.",
+   "Condimentá con sal, pimienta, pimentón, provenzal y ajo en polvo.",
+   "Repartí encima el jamón y el queso, sin llegar a los bordes (unos 2 cm de margen). En un extremo poné en fila los huevos, el morrón, la zanahoria y las aceitunas.",
+   "Enrollá apretando bien desde el lado del relleno para que no queden huecos, cerrá las puntas como un caramelo y sumá un par de vueltas más de film, o atalo con hilo.",
+   "Cocinalo 50 a 60 minutos: hervido en una olla con caldo o al horno a 180 °C en una fuente con un poco de agua.",
+   "Dejalo entibiar y llevalo a la heladera con peso encima, al menos 4 horas. Recién frío, sacá el envoltorio y cortalo en rodajas."
+  ],
+  "consejo": "Conviene prepararlo con un día de anticipación: bien frío se corta parejo.",
+  "etiquetas": [
+   "pollo",
+   "relleno",
+   "fiambre"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-arrollado-pollo-casero-navidad-paso-paso-del-plato-estrella-las-fiestas-n1627165",
+  "fecha_fuente": "2026-12-18",
+  "tiempo_coccion_texto": "50 a 60 minutos, más 4 horas de frío",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-arrollado-pollo-casero-navidad-paso-paso-del-plato-estrella-las-fiestas-n1627165"
+ },
+ {
+  "slug": "du-pollo-relleno-de-verduras-y-quesos",
+  "titulo": "Pollo relleno de verduras y quesos",
+  "descripcion": "Pechugas abiertas y enrolladas con verduras salteadas y queso, cocidas al horno en papel aluminio.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 7,
+  "tiempo_coccion_min": 48,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": "o pata-muslos deshuesados, abiertos como libro",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "mediana",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "amarillo",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": "parmesano o reggianito",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "sobre",
+    "nombre": "gelatina sin sabor",
+    "nota": "en polvo",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo duro",
+    "nota": "para decorar",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "hierbas frescas",
+    "nota": "tomillo, romero u orégano",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los zucchinis, la zanahoria y los dos morrones en juliana fina y salteálos en una sartén con manteca y un chorro de aceite hasta que se ablanden sin deshacerse. Condimentá con sal, pimienta y hierbas, y dejá entibiar.",
+   "Abrí las piezas de pollo sobre una tabla y salpimentalas de los dos lados. Repartí las verduras, la mozzarella y el queso rallado.",
+   "Espolvoreá la gelatina sobre el relleno antes de cerrar: ayuda a que el rollo quede firme.",
+   "Enrollá cada pieza con firmeza y envolvela bien ajustada en aluminio.",
+   "Llevalos al horno a 180 °C. Tardan unos 45 a 50 minutos y están listos cuando adentro no queda carne cruda.",
+   "Dejalos reposar antes de sacar el aluminio. Para servirlos fríos, guardalos envueltos en la heladera hasta el día siguiente."
+  ],
+  "consejo": "Alcanza para 6 a 8 personas.",
+  "etiquetas": [
+   "pollo",
+   "relleno",
+   "verduras"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza) · receta atribuida a Maru Botana",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-pollo-relleno-al-estilo-maru-botana-navidad-y-ano-nuevo-n1626423",
+  "fecha_fuente": "2026-12-17",
+  "tiempo_coccion_texto": "45 a 50 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-pollo-relleno-al-estilo-maru-botana-navidad-y-ano-nuevo-n1626423"
+ },
+ {
+  "slug": "du-bondiola-braseada-con-cerveza-negra",
+  "titulo": "Bondiola braseada con cerveza negra",
+  "descripcion": "Bondiola cocida varias horas al horno con cerveza negra, verduras y miel, hasta que se deshace con el tenedor.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 210,
+  "temperatura_c": 165,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2.25,
+    "unidad": "kg",
+    "nombre": "bondiola de cerdo",
+    "nota": "de 2 a 2,5 kg",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "cerveza negra",
+    "nota": "o 2 latas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grandes, en pluma",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo, en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": "o azúcar negra",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "tomillo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite",
+    "nota": "para sellar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Salpimentá la bondiola por todos lados. En una olla o fuente apta para horno con aceite bien caliente, sellala hasta que se dore por fuera.",
+   "Sacá la carne un momento y, en la misma fuente, poné la cebolla, la zanahoria, el morrón y el ajo con un poco de sal y pimienta.",
+   "Apoyá la bondiola sobre las verduras, sumá la miel, el laurel, el tomillo y el pimentón, y cubrí al menos hasta la mitad con la cerveza.",
+   "Tapá bien con aluminio o con la tapa y cociná en horno bajo (160 a 170 °C) entre 3 y 4 horas.",
+   "Cuando se deshaga al pincharla con un tenedor, destapá y subí el horno al máximo unos 15 minutos para dorar y espesar la salsa.",
+   "Servila entera con puré o papas, o desmenuzala en la misma fuente para armar sándwiches."
+  ],
+  "consejo": "Se puede cocinar con anticipación y recalentar: al día siguiente sale mejor.",
+  "etiquetas": [
+   "cerdo",
+   "cerveza",
+   "cocción lenta"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-bondiola-cerdo-braseada-cerveza-negra-se-desarma-el-tenedor-y-es-ideal-las-fiestas-n1628332",
+  "fecha_fuente": "2026-12-23",
+  "tiempo_coccion_texto": "3 a 4 horas, más 15 minutos para dorar",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-bondiola-cerdo-braseada-cerveza-negra-se-desarma-el-tenedor-y-es-ideal-las-fiestas-n1628332"
+ },
+ {
+  "slug": "ln-cerdo-a-la-naranja",
+  "titulo": "Cerdo a la naranja a la parrilla",
+  "descripcion": "Lomo o carré de cerdo marinado seis horas en jugo de naranja y cocido a fuego lento, pincelado con el jugo restante.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": null,
+  "tiempo_coccion_min": 60,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "carré de cerdo",
+    "nota": "lomo o carré",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "naranja",
+    "nota": "para exprimir",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "azúcar",
+    "nota": "al gusto, común o rubia",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "especias",
+    "nota": "a gusto",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hacé cortes transversales en la carne, ponela en una fuente de vidrio, sazonala con las especias y salala.",
+   "Mezclá el jugo de las naranjas con el azúcar y volcá la mitad sobre la carne. Guardá la otra mitad en la heladera.",
+   "Dejala tapada en la heladera 6 horas para que absorba el jugo.",
+   "Cociná la carne a la parrilla, a fuego bajo y envuelta en aluminio, durante una hora aproximadamente.",
+   "Mientras se cocina, pincelala de a poco con el jugo que reservaste. Servila cuando esté lista."
+  ],
+  "consejo": "Con miel en lugar de azúcar el sabor mejora.",
+  "etiquetas": [
+   "cerdo",
+   "naranja",
+   "parrilla"
+  ],
+  "fuente_visible": "La Nación (nota sin firma)",
+  "fuente_url": "https://www.lanacion.com.ar/recetas/asado-de-cerdo-a-la-naranja-la-receta-con-salsa-agridulce-especial-para-la-navidad-2026-nid01122026/",
+  "fecha_fuente": "2026-12-01",
+  "tiempo_coccion_texto": "1 hora (7 horas con la marinada)",
+  "origen": "web",
+  "origen_ref": "https://www.lanacion.com.ar/recetas/asado-de-cerdo-a-la-naranja-la-receta-con-salsa-agridulce-especial-para-la-navidad-2026-nid01122026/"
+ },
+ {
+  "slug": "lmn-rabas-crocantes",
+  "titulo": "Rabas crocantes",
+  "descripcion": "Calamar cortado en aros, con baño de huevo y harina, frito un par de minutos.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "calamar",
+    "nota": "tubos limpios",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "0000",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite",
+    "nota": "de girasol, para freír",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "limón",
+    "nota": "en gajos, para servir",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los extremos duros de los tubos y hacé anillos de unos 1,5 cm.",
+   "Mezclá los huevos con ajo, perejil, sal y pimienta y metele los aros. Tapalos y dejalos en la heladera de 1 a 2 horas (si estás con apuro, sirve con menos tiempo).",
+   "Poné la harina en una fuente, salala un poco más y rebozá cada aro, sacudiendo antes el exceso de huevo.",
+   "Calentá abundante aceite a unos 160 °C y freílas en tandas chicas, sin amontonar, 2 minutos como máximo: tienen que apenas dorarse.",
+   "Escurrilas sobre papel absorbente y servilas enseguida con limón, provenzal o alioli."
+  ],
+  "consejo": "Si se fríen de más, el calamar se pone gomoso. Conviene comprar los tubos ya limpios.",
+  "etiquetas": [
+   "calamar",
+   "fritura",
+   "pescados y mariscos"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/rabas-crocantes-casa-la-receta-el-verano-n1261444",
+  "fecha_fuente": "2026-11-17",
+  "tiempo_coccion_texto": "2 minutos por tanda",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/rabas-crocantes-casa-la-receta-el-verano-n1261444"
+ },
+ {
+  "slug": "du-lasana-de-berenjena",
+  "titulo": "Lasaña de berenjena sin pasta",
+  "descripcion": "Capas de berenjena horneada con ricota, mozzarella y salsa de tomate, gratinadas con parmesano.",
+  "categoria": "Comidas fit",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": 200,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "berenjena",
+    "nota": "unas 2",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "tomate",
+    "nota": "envasado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "tomillo",
+    "nota": "hojas",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "ricota",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "o piñones, picados",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": "parmesano",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá el horno a 200 °C. Laminá las berenjenas finas (unos 3 mm), pincelalas con aceite y horneálas 20 minutos (o cocinalas en una sartén de los dos lados). Salalas.",
+   "Mientras tanto, rehogá la cebolla unos 5 minutos a fuego bajo, sumá el ajo prensado y cociná 3 minutos más.",
+   "Agregá el tomate y el tomillo y dejá la salsa 30 minutos a fuego bajo, hasta que se reduzca. Salpimentá.",
+   "Mezclá la mozzarella con la ricota y las nueces.",
+   "Armá la lasaña alternando 3 capas de berenjena con 2 de relleno de quesos y salsa. Cubrí con salsa y espolvoreá el parmesano.",
+   "Horneá a 200 °C unos 25 minutos, hasta que se dore, y servila enseguida."
+  ],
+  "consejo": "Si salás las rodajas unos minutos antes de cocinarlas, se reduce el amargor.",
+  "etiquetas": [
+   "berenjena",
+   "sin harina",
+   "vegetariano"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-lasana-berenjena-economica-deliciosa-y-harina-n1624205",
+  "fecha_fuente": "2026-12-09",
+  "tiempo_coccion_texto": "25 minutos (más 20 para las berenjenas)",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-lasana-berenjena-economica-deliciosa-y-harina-n1624205"
+ },
+ {
+  "slug": "du-scones-de-limon",
+  "titulo": "Scones de limón",
+  "descripcion": "Scones con ralladura de limón, fáciles de abrir y rellenar con mermelada o queso crema.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "harina",
+    "nota": "0000 o leudante",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.33,
+    "unidad": "taza",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 50,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": "fría",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "grande",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su ralladura",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "azúcar impalpable",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Mezclá en un bol la harina, el azúcar, el polvo de hornear y la sal.",
+   "Agregá la manteca fría cortada en cubos y desmenuzala con las manos hasta que parezca arena gruesa.",
+   "En otro bol batí el huevo con la leche y sumá la ralladura de los limones y el jugo de solo uno.",
+   "Volcá el líquido sobre los secos y uní hasta lograr una masa suave.",
+   "Estirala sobre la mesada enharinada hasta que tenga el espesor de un dedo y cortá círculos con un cortante o con la tapa de una botella.",
+   "Acomodalos en una placa y horneá de 12 a 15 minutos, hasta que estén dorados. Dejalos enfriar unos minutos y espolvoreá con azúcar impalpable si querés."
+  ],
+  "consejo": "Se sirven tibios, abiertos al medio con mermelada o queso crema.",
+  "etiquetas": [
+   "limón",
+   "merienda",
+   "scones"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/scones-limon-la-receta-ideal-y-economica-la-merienda-y-el-mate-n1623825",
+  "fecha_fuente": "2026-12-08",
+  "tiempo_coccion_texto": "12 a 15 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/scones-limon-la-receta-ideal-y-economica-la-merienda-y-el-mate-n1623825"
+ }
+]
