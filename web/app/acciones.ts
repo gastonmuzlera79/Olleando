@@ -18,6 +18,17 @@ export async function buscarConDespensa(nombres: string[], filtros: FiltrosCocin
   return queCocino(limpios, filtros);
 }
 
+/** Cuenta una vista de ficha para las métricas del panel. Sin datos personales; si falla, la ficha se muestra igual. */
+export async function registrarVista(slug: string): Promise<void> {
+  if (modoDemo) return;
+  try {
+    const sb = await supabaseServidor();
+    await sb.from("eventos").insert({ tipo: "receta_vista", datos: { slug } });
+  } catch {
+    /* las métricas no deben romper la ficha */
+  }
+}
+
 /** Guarda la despensa de quien ingresó. En modo demo la despensa vive en el navegador. */
 export async function guardarDespensa(nombres: string[]): Promise<{ ok: boolean; mensaje: string }> {
   if (modoDemo) return { ok: false, mensaje: "En la demo la despensa se guarda solo en este navegador." };

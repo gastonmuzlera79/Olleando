@@ -219,6 +219,8 @@ export function tipoPlato(r: { titulo: string; descripcion?: string | null; cate
  */
 const VARIANTES: Partial<Record<TipoPlato, [string, RegExp][]>> = {
   tortas: [
+    ["alfajores", /alfajor/],
+    ["cupcakes", /cupcake/],
     ["muffins", /muffins?|cupcakes?|magdalenas?|budincitos?/],
     ["chocolate", /brownie|volc[aá]n|chocolate|cacao|fondant|rogel|marmol/],
   ],
@@ -251,19 +253,33 @@ const VARIANTES: Partial<Record<TipoPlato, [string, RegExp][]>> = {
     ["cheesecake", /cheesecake|lemon pie|pavlova/],
     ["copas", /mousse|tiramis|vasito|copa|parfait|crema|gelatina|helado|panna|chaj/],
   ],
-  tartas: [["dulce", /manzana|pera|frutilla|frutos|lim[oó]n|miel|mandarina|chocolate|brownie|yogur|lima|pastafrola|galette/]],
+  tartas: [
+    ["dulce", /manzana|pera|frutilla|frutos|lim[oó]n|miel|mandarina|chocolate|brownie|yogur|lima|pastafrola|galette/],
+    ["masa", /pascualina|pie\b|tarta de (?:pollo|jam[oó]n|carne|cebolla)/],
+  ],
   frutas: [
     ["crumble", /crumble|galette/],
     ["bananas", /banana/],
   ],
   papas: [["batatas", /batata/]],
-  cerdo: [["bondiola", /bondiola/]],
+  cerdo: [
+    ["costillas", /costilla/],
+    ["bondiola", /bondiola/],
+  ],
+  pastas: [
+    ["lasana", /lasa[nñ]a|canelones|cannelloni/],
+    ["nioquis", /[nñ]oquis|gnocchi/],
+    ["ravioles", /ravioles|sorrentinos|ravioli|capeletis/],
+  ],
+  sopas: [["guisos", /guiso|estofado|locro|carbonada|puchero|cazuela/]],
+  wraps: [["tacos", /tacos?\b/]],
   rellenas: [
     ["hongos", /champi|portobello|hongos/],
     ["papas", /^(?:papas|batatas)/],
   ],
   panqueques: [
     ["waffles", /waffles?|chaffle/],
+    ["rellenos", /salad|espinaca/],
     ["crepes", /cr[eê]pes?|finos|con dulce|suzette|torrejas|tostadas francesas/],
   ],
 };

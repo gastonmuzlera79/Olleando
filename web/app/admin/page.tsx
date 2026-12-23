@@ -110,7 +110,7 @@ async function Metricas() {
     const { count } = await filtro(sb.from(tabla).select("*", { count: "exact", head: true }));
     return count ?? 0;
   };
-  const [usuarios, nuevos, publicadas, enRevision, reportes, busquedas, sinResultado, socios, uso, ultimas] =
+  const [usuarios, nuevos, publicadas, enRevision, reportes, busquedas, sinResultado, vistas, socios, uso, ultimas] =
     await Promise.all([
       contar("perfiles"),
       contar("perfiles", (q) => q.gte("creado_en", hace7)),
@@ -119,6 +119,7 @@ async function Metricas() {
       contar("reportes", (q) => q.eq("estado", "abierto")),
       contar("eventos", (q) => q.eq("tipo", "busqueda").gte("creado_en", hace7)),
       contar("eventos", (q) => q.eq("tipo", "busqueda_sin_resultados").gte("creado_en", hace7)),
+      contar("eventos", (q) => q.eq("tipo", "receta_vista").gte("creado_en", hace7)),
       contar("membresias", (q) => q.eq("estado", "activa")),
       sb.from("uso_claude").select("costo_usd").gte("fecha", inicioMes),
       sb
@@ -141,6 +142,7 @@ async function Metricas() {
           ["Reportes abiertos", reportes],
           ["Búsquedas en 7 días", busquedas],
           ["Búsquedas sin resultado", sinResultado],
+          ["Fichas vistas en 7 días", vistas],
           ["Gasto en Claude este mes", `US$ ${gasto.toFixed(2)}`],
         ]}
       />

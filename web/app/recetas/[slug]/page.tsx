@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { obtenerReceta } from "@/lib/datos";
+import { registrarVista } from "@/app/acciones";
 import ConsejoComunidad from "@/componentes/ConsejoComunidad";
 import Comentarios from "@/componentes/Comentarios";
 import Ilustracion from "@/componentes/Ilustracion";
@@ -28,6 +29,7 @@ function valor(n: number | null, unidad = "") {
 export default async function FichaReceta({ params }: { params: Params }) {
   const r = await obtenerReceta((await params).slug);
   if (!r) notFound();
+  await registrarVista(r.slug);
   const idVideo = (videos as Record<string, string>)[r.slug];
   const buscar = `https://www.youtube.com/results?search_query=${encodeURIComponent(r.tecnica && r.tecnica !== "sin cocción" ? `${r.titulo} ${r.tecnica}` : r.titulo)}`;
   const datos = [

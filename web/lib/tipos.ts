@@ -49,6 +49,8 @@ export type Coincidencia = RecetaResumen & {
 export type FiltrosCocina = {
   maxMinutos?: number | null;
   categoria?: string | null;
+  /** Aparato o técnica de cocción: "horno", "sartén", "freidora de aire", etc. */
+  tecnica?: string | null;
 };
 
 export type PaginaRecetas = { recetas: RecetaResumen[]; total: number };
