@@ -41,12 +41,14 @@ const entero = (v: unknown, min: number, max: number, def: number) => {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : def;
 };
 
-/** Arma el menú del período y la lista de compras. Por ahora solo con el recetario de la versión de prueba. */
+/**
+ * Arma el menú del período y la lista de compras. Usa el recetario empaquetado en la web (datos/demo.json),
+ * que es el mismo que está cargado en la base. Las recetas que suban usuarios no entran en el plan.
+ */
 export async function armarPlanDeComidas(
   datos: { personas: number; dias: number; comidas: number; dieta: string; excluir: string[]; tecnicas: string[] },
   despensa: { nombre: string; gramos: number | null }[],
 ): Promise<{ ok: true; plan: Plan } | { ok: false; mensaje: string }> {
-  if (!modoDemo) return { ok: false, mensaje: "El planificador todavía funciona solo con el recetario de la versión de prueba." };
   const dieta: Dieta = datos.dieta === "vegano" || datos.dieta === "vegetariano" ? datos.dieta : "todo";
   const plan = planificar(
     {

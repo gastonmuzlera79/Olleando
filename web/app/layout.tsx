@@ -35,7 +35,7 @@ export default async function Plantilla({ children }: { children: React.ReactNod
             <nav className="nav" aria-label="Principal">
               <Link href="/">¿Qué cocino?</Link>
               <Link href="/recetas">Recetas</Link>
-              {modoDemo && !estatico && <Link href="/plan">Planificar</Link>}
+              {!estatico && <Link href="/plan">Planificar</Link>}
               {((modoDemo && !estatico) || esEquipo(sesion)) && <Link href="/admin">Panel</Link>}
               {sesion ? (
                 <form action={salir}>
