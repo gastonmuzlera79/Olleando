@@ -1,0 +1,981 @@
+[
+ {
+  "slug": "pm-papa-al-microondas-con-manteca-y-ciboulette",
+  "titulo": "Papa al microondas con manteca y ciboulette",
+  "descripcion": "La forma más rápida de tener una papa tierna, con la piel un poco arrugada.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "grandes, lavadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "ciboulette",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pinchá las papas con un tenedor por todos lados, para que salga el vapor.",
+   "Ponelas en un plato y cociná 5 minutos a potencia máxima. Dalas vuelta y cociná 4 a 5 minutos más, hasta que un cuchillo entre sin resistencia.",
+   "Dejalas reposar 2 minutos, abrilas al medio y rellenalas con manteca, ciboulette, sal y pimienta."
+  ],
+  "consejo": "El tiempo depende del tamaño. Papas de 250 g aproximadamente tardan lo indicado.",
+  "etiquetas": [
+   "papa",
+   "guarnición"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-papa-al-microondas-con-manteca-y-ciboulette",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-batata-al-microondas-con-ricota",
+  "titulo": "Batata al microondas con ricota",
+  "descripcion": "Batata tierna rellena con ricota y un poco de miel.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 9,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "batata",
+    "nota": "medianas",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "ricota",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Lavá las batatas, pinchalas con un tenedor y cocinalas 5 minutos a potencia máxima.",
+   "Dalas vuelta y cociná 3 a 5 minutos más, hasta que estén blandas.",
+   "Abrilas, rellenalas con la ricota, la miel, la canela y una pizca de sal."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "batata",
+   "ricota"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-batata-al-microondas-con-ricota",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-choclo-al-microondas-con-manteca",
+  "titulo": "Choclo al microondas con manteca",
+  "descripcion": "Choclo tierno, cocido con su propia hoja y sin hervir agua.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "con hojas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Con el choclo todavía con las hojas, cociná 4 minutos a potencia máxima por choclo.",
+   "Dejalo reposar 2 minutos antes de pelarlo, porque sale muy caliente.",
+   "Pelalo, untalo con manteca y espolvoreá con pimentón y sal."
+  ],
+  "consejo": "Si el choclo ya está pelado, envolvelo en papel film con unos agujeros o en un plato tapado.",
+  "etiquetas": [
+   "choclo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-choclo-al-microondas-con-manteca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-zanahorias-al-vapor-con-miel-y-jengibre",
+  "titulo": "Zanahorias al vapor con miel y jengibre",
+  "descripcion": "Zanahorias tiernas, con un glaseado simple que se hace en el mismo bowl.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 7,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné las zanahorias con el agua en un bowl tapado con un plato.",
+   "Cociná 5 a 6 minutos a potencia máxima, hasta que estén tiernas.",
+   "Escurrí el agua, agregá la miel, el jengibre, la manteca y la sal, y cociná 1 minuto más sin tapar."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "zanahoria",
+   "jengibre"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-zanahorias-al-vapor-con-miel-y-jengibre",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-chauchas-al-vapor-con-limon",
+  "titulo": "Chauchas al vapor con limón",
+  "descripcion": "Chauchas verdes y firmes, con un toque de limón y ajo.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "chauchas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las puntas de las chauchas y ponelas en un bowl con el agua. Tapá con un plato.",
+   "Cociná 4 a 5 minutos a potencia máxima. Tienen que quedar tiernas pero con algo de resistencia.",
+   "Escurrí, y mezclalas con el aceite, el ajo, el jugo de limón, sal y pimienta."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "chauchas",
+   "vapor"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-chauchas-al-vapor-con-limon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-esparragos-al-vapor-con-queso-rallado",
+  "titulo": "Espárragos al vapor con queso rallado",
+  "descripcion": "Espárragos tiernos con una lluvia de queso rallado.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 4,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "atado",
+    "nombre": "espárragos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Quitá la parte dura de la base de los espárragos y acomodalos en un plato hondo con el agua.",
+   "Tapá con otro plato y cociná 3 minutos a potencia máxima. Si son gruesos, sumá 1 minuto.",
+   "Escurrilos, rociá con aceite, sal y queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "espárragos",
+   "vapor"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-esparragos-al-vapor-con-queso-rallado",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-coliflor-al-vapor-con-ajo-y-perejil",
+  "titulo": "Coliflor al vapor con ajo y perejil",
+  "descripcion": "Ramitos de coliflor tiernos, aderezados en caliente.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 7,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "coliflor",
+    "nota": "en ramitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picados",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la coliflor y el agua en un bowl y tapá con un plato.",
+   "Cociná 6 a 7 minutos a potencia máxima, hasta que un tenedor entre fácil.",
+   "Escurrí, y mezclá con el aceite, el ajo, el perejil y la sal."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "coliflor",
+   "vapor"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-coliflor-al-vapor-con-ajo-y-perejil",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-zucchini-al-vapor-con-queso",
+  "titulo": "Zucchini al vapor con queso",
+  "descripcion": "Rodajas de zucchini blandas, con queso rallado derretido.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el zucchini en un plato, rociá con aceite y tapá con otro plato.",
+   "Cociná 4 minutos a potencia máxima.",
+   "Salpimentá, cubrí con el queso y el orégano y cociná 1 minuto más sin tapar."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "zucchini"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-zucchini-al-vapor-con-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-repollo-tierno-con-manteca",
+  "titulo": "Repollo tierno con manteca",
+  "descripcion": "Repollo cocido al vapor, con manteca y un poco de comino.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 7,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "repollo",
+    "nota": "en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el repollo con el agua en un bowl, tapalo con un plato y cociná 5 minutos a potencia máxima.",
+   "Revolvé, agregá la manteca, el comino, sal y pimienta y cociná 2 minutos más.",
+   "Servilo como guarnición de carne o salchichas."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "repollo",
+   "guarnición"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-repollo-tierno-con-manteca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-remolacha-al-microondas-con-queso-feta",
+  "titulo": "Remolacha al microondas con queso feta",
+  "descripcion": "Remolacha entera cocida sin hervir, con feta y nueces.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 18,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "remolacha",
+    "nota": "medianas, lavadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso feta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné las remolachas enteras con el agua en un recipiente tapado.",
+   "Cociná 10 minutos a potencia máxima, dalas vuelta y cociná 6 a 8 minutos más, hasta que un cuchillo entre.",
+   "Dejalas enfriar un poco, pelalas con las manos (se despegan solas) y cortalas en gajos.",
+   "Servilas con el feta desmenuzado, las nueces, el aceite y el vinagre."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "remolacha",
+   "feta"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-remolacha-al-microondas-con-queso-feta",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-berenjena-al-microondas-con-tomate-y-mozzarella",
+  "titulo": "Berenjena al microondas con tomate y mozzarella",
+  "descripcion": "Berenjena blanda con una salsa rápida y queso gratinado.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 6,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "berenjena",
+    "nota": "en rodajas gruesas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": "en fetas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pinchá las rodajas de berenjena, ponelas en un plato con aceite y sal, y tapalas.",
+   "Cociná 5 minutos a potencia máxima.",
+   "Cubrilas con la salsa y la mozzarella, espolvoreá con orégano y cociná 1 minuto más, hasta que el queso se derrita."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "berenjena",
+   "mozzarella"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-berenjena-al-microondas-con-tomate-y-mozzarella",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-tomates-rellenos-de-atun-y-ricota",
+  "titulo": "Tomates rellenos de atún y ricota",
+  "descripcion": "Tomates tibios rellenos con una mezcla cremosa de atún.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "medianos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "lata",
+    "nombre": "atún al natural",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "ricota",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá una tapa a cada tomate y ahuecalos con una cuchara.",
+   "Mezclá el atún escurrido con la ricota, el perejil, sal y pimienta y rellená los tomates.",
+   "Poné el queso rallado arriba y cociná 4 a 5 minutos a potencia media, hasta que estén tibios y tiernos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tomates rellenos",
+   "atún"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-tomates-rellenos-de-atun-y-ricota",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-morrones-rellenos-de-carne-picada",
+  "titulo": "Morrones rellenos de carne picada",
+  "descripcion": "Morrones cocidos al vapor, con un relleno de carne y arroz.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "cocido",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los morrones al medio, a lo largo, y sacales las semillas.",
+   "Mezclá la carne con el arroz, la cebolla, el pimentón, sal y pimienta y rellená las mitades.",
+   "Poné la salsa por encima, tapá con film perforado y cociná 10 minutos a potencia media-alta. Revisá que la carne esté bien cocida, sin partes rosadas.",
+   "Dejalos reposar 3 minutos antes de servir."
+  ],
+  "consejo": "La carne picada tiene que cocinarse hasta que no quede nada rosado en el centro.",
+  "etiquetas": [
+   "morrones rellenos",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-morrones-rellenos-de-carne-picada",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-zapallitos-rellenos-de-carne-picada",
+  "titulo": "Zapallitos rellenos de carne picada",
+  "descripcion": "Zapallitos redondos con un relleno de carne especiada.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 13,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "zapallito",
+    "nota": "redondos",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá una tapa a los zapallitos, ahuecalos y reservá la pulpa picada.",
+   "Mezclá la carne con la cebolla, el ajo, la pulpa picada, la mitad del pan rallado, sal y pimienta.",
+   "Rellená los zapallitos, espolvoreá el pan rallado y el queso restante y cociná tapados 12 minutos a potencia media-alta.",
+   "Controlá que la carne esté cocida por completo y dejalos reposar 3 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "zapallitos rellenos",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-zapallitos-rellenos-de-carne-picada",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-champinones-rellenos-de-queso-y-jamon",
+  "titulo": "Champiñones rellenos de queso y jamón",
+  "descripcion": "Champiñones tiernos, rellenos con jamón y mozzarella derretida.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 4,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "champiñones",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "feta",
+    "nombre": "jamón cocido",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacá los tallos de los champiñones y picalos finito.",
+   "Mezclá los tallos con el jamón, el perejil, el aceite, sal y pimienta y rellená las cabezas.",
+   "Poné la mozzarella arriba y cociná 3 a 4 minutos a potencia máxima, hasta que el queso se derrita."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "champiñones",
+   "picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-champinones-rellenos-de-queso-y-jamon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

@@ -1,0 +1,1384 @@
+[
+ {
+  "slug": "po-puchero-criollo",
+  "titulo": "Puchero criollo",
+  "descripcion": "Carne, verduras y choclo cocidos juntos en caldo, para servir en fuentes.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 6,
+  "tiempo_coccion_min": 130,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "carne vacuna",
+    "nota": "tira o falda, en trozos",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "en trozos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "unidad",
+    "nombre": "zapallo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "l",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la carne en la olla con el agua fría, la cebolla y el laurel. Llevá a hervor y quitá la espuma.",
+   "Cociná a fuego bajo 1 hora y media.",
+   "Agregá las zanahorias, las papas, el zapallo, el choclo y el chorizo y cociná 30 minutos más.",
+   "Servilo con las verduras y la carne en una fuente, y el caldo aparte."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "puchero",
+   "carne",
+   "verduras"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-puchero-criollo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-guiso-de-lentejas-con-chorizo",
+  "titulo": "Guiso de lentejas con chorizo",
+  "descripcion": "Guiso clásico de invierno, con lentejas, papa y chorizo colorado.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "lentejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá el chorizo en la olla y sacá la mitad de la grasa. Sumá la cebolla, el morrón y la zanahoria y sofreí 6 minutos.",
+   "Agregá el pimentón, la salsa, las lentejas y el caldo caliente. Cociná tapado 25 minutos.",
+   "Sumá la papa y cociná 15 a 20 minutos más, hasta que todo esté tierno.",
+   "Sazoná al final."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "guiso",
+   "lentejas",
+   "chorizo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-guiso-de-lentejas-con-chorizo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-guiso-de-arroz-con-carne",
+  "titulo": "Guiso de arroz con carne",
+  "descripcion": "Guiso espeso de arroz y carne picada, con verduras.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá la carne en la olla con un poco de aceite y sumá la cebolla, el morrón y la zanahoria picados.",
+   "Cociná 5 minutos y agregá el pimentón, la salsa y el caldo.",
+   "Cuando hierva, sumá el arroz, tapá y cociná a fuego bajo 18 a 20 minutos, revolviendo un par de veces.",
+   "Dejalo reposar 5 minutos antes de servir."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "guiso",
+   "arroz",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-guiso-de-arroz-con-carne",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-guiso-de-fideos-con-carne",
+  "titulo": "Guiso de fideos con carne",
+  "descripcion": "Fideos cocidos directamente en el guiso, que lo espesan.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 65,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "en cubos chicos",
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "tipo mostacholes",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá la carne en cubos en la olla con un chorro de aceite, en tandas.",
+   "Sumá la cebolla y la zanahoria picadas, sofreí y agregá la salsa, el agua y el orégano. Cociná tapado 40 minutos.",
+   "Agregá los fideos, sumá agua caliente si hace falta, y cociná 10 a 12 minutos.",
+   "Dejalo reposar 5 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "guiso",
+   "fideos",
+   "carne"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-guiso-de-fideos-con-carne",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-guiso-de-porotos-con-chorizo-colorado",
+  "titulo": "Guiso de porotos con chorizo colorado",
+  "descripcion": "Porotos cocidos con chorizo, morrón y pimentón.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "porotos colorados",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, el morrón y la zanahoria. Sumá el chorizo en rodajas y dorá.",
+   "Agregá el pimentón, la salsa y el caldo.",
+   "Incorporá los porotos y cociná a fuego bajo 25 minutos, hasta que el caldo espese."
+  ],
+  "consejo": "Con porotos secos: remojá toda la noche y herví 1 hora antes de usarlos.",
+  "etiquetas": [
+   "guiso",
+   "porotos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-guiso-de-porotos-con-chorizo-colorado",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-carbonada-criolla",
+  "titulo": "Carbonada criolla",
+  "descripcion": "Guiso de carne con zapallo, choclo, papa y duraznos.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 6,
+  "tiempo_coccion_min": 80,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "batata",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "durazno",
+    "nota": "en gajos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá la carne y sumá la cebolla picada. Agregá la salsa y el caldo y cociná tapado 45 minutos.",
+   "Sumá las papas, la batata, el zapallo y el choclo y cociná 25 minutos más.",
+   "Agregá los duraznos en los últimos 5 minutos y salpimentá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "carbonada",
+   "guiso"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-carbonada-criolla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-estofado-de-carne-con-papas-y-zanahorias",
+  "titulo": "Estofado de carne con papas y zanahorias",
+  "descripcion": "Carne tierna cocida lento en una salsa de vino y tomate.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 130,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 800,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "para estofado, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "vino tinto",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá la carne en tandas, en una olla con aceite, y apartala.",
+   "Sofreí la cebolla y el ajo en la misma olla, sumá el vino y raspá el fondo. Dejá reducir 3 minutos.",
+   "Volvé a poner la carne, agregá la salsa, el laurel y el caldo. Cociná tapado a fuego bajo 1 hora y media.",
+   "Sumá las zanahorias y las papas y cociná 30 minutos más."
+  ],
+  "consejo": "Cuanto más lento se cocina, más tierna queda la carne.",
+  "etiquetas": [
+   "estofado",
+   "carne"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-estofado-de-carne-con-papas-y-zanahorias",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-estofado-de-pollo-con-verduras",
+  "titulo": "Estofado de pollo con verduras",
+  "descripcion": "Muslos de pollo cocidos con verduras en una salsa de tomate suave.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 65,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "muslos, sin piel",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Salpimentá y dorá el pollo en una olla con aceite. Retiralo.",
+   "Sofreí la cebolla, el morrón y la zanahoria. Sumá el vino y dejá reducir.",
+   "Agregá la salsa, el caldo y el orégano, volvé a poner el pollo y cociná tapado 25 minutos.",
+   "Sumá las papas y cociná 20 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "estofado",
+   "pollo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-estofado-de-pollo-con-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-cazuela-de-pollo-con-verduras",
+  "titulo": "Cazuela de pollo con verduras",
+  "descripcion": "Cazuela suave de pollo con papa, zapallo y choclo.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "muslos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el pollo en una olla con el agua, la cebolla entera y sal. Cociná 25 minutos.",
+   "Agregá las papas, la zanahoria, el zapallo, el choclo y el arroz y cociná 20 minutos.",
+   "Servila caliente con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "cazuela",
+   "pollo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-cazuela-de-pollo-con-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-cazuela-de-mariscos",
+  "titulo": "Cazuela de mariscos",
+  "descripcion": "Cazuela con mariscos y verduras en un caldo cremoso.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "mariscos",
+    "nota": "mezcla, limpios",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche de coco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, el morrón y el ajo en aceite. Sumá los tomates picados y cociná 8 minutos.",
+   "Agregá el vino y el caldo y cociná 10 minutos. Sumá la leche de coco.",
+   "Incorporá los mariscos y cociná 4 a 5 minutos, solo hasta que estén cocidos.",
+   "Servila con perejil."
+  ],
+  "consejo": "Los mariscos se ponen al final: si se cocinan de más quedan gomosos.",
+  "etiquetas": [
+   "cazuela",
+   "mariscos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-cazuela-de-mariscos",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-pescado",
+  "titulo": "Sopa de pescado",
+  "descripcion": "Sopa de pescado blanco con papa y tomate.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "merluza",
+    "nota": "en trozos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo, agregá el pimentón y los tomates picados.",
+   "Sumá el caldo y las papas y cociná 15 minutos.",
+   "Agregá el pescado y cociná 5 minutos. Servila con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "pescado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-pescado",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-chili-con-carne",
+  "titulo": "Chili con carne",
+  "descripcion": "Guiso picante de carne picada con porotos negros y tomate.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "porotos negros",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ají molido",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dorá la carne en una olla. Sumá la cebolla, el morrón y el ajo picados y cociná 6 minutos.",
+   "Agregá el comino, el ají y el pimentón, revolvé 1 minuto, y sumá la salsa y medio vaso de agua.",
+   "Cociná 20 minutos. Incorporá los porotos y cociná 15 minutos más.",
+   "Servilo con arroz o tortillas."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "chili",
+   "porotos negros"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-chili-con-carne",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-lentejas-al-curry",
+  "titulo": "Lentejas al curry",
+  "descripcion": "Lentejas cremosas con curry y leche de coco.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "lentejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "curry",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche de coco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, el ajo y el jengibre en aceite. Sumá el curry y revolvé 30 segundos.",
+   "Agregá las lentejas, el agua y la leche de coco y cociná 25 minutos.",
+   "Sumá la espinaca y cociná 2 minutos. Servilas con arroz."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "lentejas",
+   "curry"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-lentejas-al-curry",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-garbanzos-con-espinaca",
+  "titulo": "Garbanzos con espinaca",
+  "descripcion": "Plato típico de cuchara, de color verde, con comino y pimentón.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "porciones": 3,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "garbanzos",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "taza",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá el aceite y dorá el ajo laminado. Agregá el comino y el pimentón.",
+   "Sumá los garbanzos y el caldo y cociná 8 minutos.",
+   "Agregá la espinaca y cociná 3 minutos, hasta que se ablande. Salpimentá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "garbanzos",
+   "espinaca"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-garbanzos-con-espinaca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-porotos-blancos-con-tomate",
+  "titulo": "Porotos blancos con tomate",
+  "descripcion": "Porotos blancos en salsa de tomate con ajo y orégano.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "porciones": 3,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "porotos blancos",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "hoja",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo en el aceite.",
+   "Agregá la salsa, el orégano y el laurel y cociná 5 minutos.",
+   "Sumá los porotos y cociná 10 minutos a fuego bajo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "porotos",
+   "legumbres"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-porotos-blancos-con-tomate",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

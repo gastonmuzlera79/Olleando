@@ -1,0 +1,1179 @@
+[
+ {
+  "slug": "po-fideos-con-salsa-de-tomate-y-albahaca",
+  "titulo": "Fideos con salsa de tomate y albahaca",
+  "descripcion": "Salsa de tomate simple, cocida 15 minutos, sobre fideos al dente.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "maduros, picados",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 6,
+    "unidad": "hoja",
+    "nombre": "albahaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá el aceite con el ajo laminado 1 minuto, sin que se queme.",
+   "Agregá los tomates, el azúcar, sal y pimienta y cociná a fuego medio 15 minutos, hasta que se deshagan.",
+   "Herví los fideos en agua con sal hasta el punto que indica el paquete, escurrilos y mezclalos con la salsa.",
+   "Servilos con albahaca y queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-fideos-con-salsa-de-tomate-y-albahaca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-fideos-al-pesto",
+  "titulo": "Fideos al pesto",
+  "descripcion": "Fideos con pesto de albahaca, que se mezclan fuera del fuego.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "pesto",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": "de cocción de los fideos",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví los fideos en abundante agua con sal. Reservá media taza del agua antes de escurrir.",
+   "Volvé los fideos a la olla, apagá el fuego y mezclá con el pesto y un poco del agua de cocción hasta que quede cremoso.",
+   "Servilos con queso y nueces."
+  ],
+  "consejo": "Si el pesto se calienta mucho, pierde color y sabor. Mezclalo siempre fuera del fuego.",
+  "etiquetas": [
+   "pasta",
+   "pesto"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-fideos-al-pesto",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-spaghetti-aglio-e-olio",
+  "titulo": "Spaghetti aglio e olio",
+  "descripcion": "Fideos con ajo, aceite de oliva y ají. Tres ingredientes y casi nada de tiempo.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "spaghetti",
+    "opcional": false
+   },
+   {
+    "cantidad": 6,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "laminados",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ají molido",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví los spaghetti en agua con sal, 1 minuto menos de lo que indica el paquete. Reservá 1 taza del agua.",
+   "Calentá el aceite a fuego bajo con el ajo y el ají, 3 a 4 minutos, hasta que el ajo esté apenas dorado.",
+   "Sumá los fideos escurridos y medio vaso de agua de cocción. Salteá 1 minuto, hasta que la salsa los cubra.",
+   "Terminá con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "ajo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-spaghetti-aglio-e-olio",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-fideos-con-salsa-bolognesa",
+  "titulo": "Fideos con salsa bolognesa",
+  "descripcion": "Salsa de carne picada con tomate, que se cocina lento.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino tinto",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, la zanahoria rallada y el ajo. Sumá la carne y dorala bien, desarmándola.",
+   "Agregá el vino, dejalo evaporar, sumá la salsa y el orégano y cociná a fuego bajo 35 minutos.",
+   "Herví los fideos y mezclalos con la salsa."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "bolognesa",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-fideos-con-salsa-bolognesa",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-noquis-de-papa-caseros",
+  "titulo": "Ñoquis de papa caseros",
+  "descripcion": "Ñoquis suaves, con papa, harina y huevo, que se hierven en minutos.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "papa",
+    "nota": "con piel",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví las papas con piel hasta que estén tiernas. Pelalas calientes y pasalas por un prensapuré.",
+   "Dejalas entibiar, sumá el huevo, la sal, la nuez moscada y la harina de a poco. Amasá lo justo, hasta que no se pegue.",
+   "Formá rollos finos y cortalos en trocitos. Marcalos con un tenedor si querés.",
+   "Herví en agua con sal. Cuando suben a la superficie, esperá 30 segundos y sacalos con espumadera."
+  ],
+  "consejo": "Cuanto menos amases, más livianos quedan. Si la masa queda dura, tenía demasiada harina.",
+  "etiquetas": [
+   "ñoquis",
+   "papa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-noquis-de-papa-caseros",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-noquis-de-ricota",
+  "titulo": "Ñoquis de ricota",
+  "descripcion": "Ñoquis livianos y rápidos, que no necesitan papa.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 3,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "ricota",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la ricota bien escurrida con el huevo, el queso, la nuez moscada y la sal.",
+   "Agregá la harina de a poco hasta que se forme una masa blanda que no se pegue.",
+   "Formá cilindros, cortalos y herví en agua con sal. Cuando suben, esperá 1 minuto y retirá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ñoquis",
+   "ricota"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-noquis-de-ricota",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-ravioles-con-salsa-rosa",
+  "titulo": "Ravioles con salsa rosa",
+  "descripcion": "Ravioles de verdura o carne con una salsa de tomate y crema.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 3,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "ravioles",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá la salsa en una olla con la crema, la nuez moscada, sal y pimienta, 5 minutos a fuego bajo.",
+   "Herví los ravioles en agua con sal según el paquete, escurrilos con cuidado.",
+   "Mezclá con la salsa y servilos con queso."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ravioles",
+   "salsa rosa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-ravioles-con-salsa-rosa",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-fideos-con-crema-y-jamon",
+  "titulo": "Fideos con crema y jamón",
+  "descripcion": "Fideos con una salsa rápida de crema, jamón y nuez moscada.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 350,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": "en tiritas",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví los fideos en agua con sal y reservá un poco de agua.",
+   "En otra olla calentá la crema con el jamón, la nuez moscada y pimienta 3 minutos a fuego bajo.",
+   "Mezclá con los fideos y el queso, con un poco de agua de cocción."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "crema"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-fideos-con-crema-y-jamon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-fideos-con-manteca-y-queso",
+  "titulo": "Fideos con manteca y queso",
+  "descripcion": "El plato más simple de todos, para cuando no hay nada más.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 3,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví los fideos en agua con sal y escurrilos, dejando un poco de agua.",
+   "Mezclá con la manteca hasta que se derrita y con el queso rallado.",
+   "Terminá con pimienta recién molida."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "rápido"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-fideos-con-manteca-y-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-arroz-con-verduras-en-una-olla",
+  "titulo": "Arroz con verduras en una olla",
+  "descripcion": "Arroz con zanahoria, morrón y arvejas, todo cocido junto.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arvejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, la zanahoria y el morrón en el aceite 4 minutos. Sumá el arroz y revolvé 1 minuto.",
+   "Agregá el caldo caliente y las arvejas. Cuando hierva, tapá y cociná a fuego muy bajo 18 minutos.",
+   "Apagá y dejá reposar tapado 5 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "arroz",
+   "verduras"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-arroz-con-verduras-en-una-olla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-risotto-de-zapallo",
+  "titulo": "Risotto de zapallo",
+  "descripcion": "Arroz cremoso con zapallo, que se deshace y le da color.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "tipo arbóreo",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": "caliente",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla con la mitad de la manteca. Sumá el arroz y nacaralo 2 minutos.",
+   "Agregá el vino y revolvé hasta que se absorba. Sumá el zapallo.",
+   "Incorporá el caldo de a un cucharón, revolviendo, sin dejar que se seque. Tarda 18 a 20 minutos.",
+   "Fuera del fuego, mezclá la manteca restante y el queso. Dejá reposar 2 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "risotto",
+   "zapallo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-risotto-de-zapallo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-risotto-de-champinones-y-parmesano",
+  "titulo": "Risotto de champiñones y parmesano",
+  "descripcion": "Arroz cremoso con champiñones salteados.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "tipo arbóreo",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "champiñones",
+    "nota": "en láminas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": "caliente",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Salteá los champiñones en manteca a fuego fuerte hasta que se doren. Reservalos.",
+   "Sofreí la cebolla, sumá el arroz y nacaralo. Agregá el vino.",
+   "Incorporá el caldo de a poco, revolviendo, durante 18 a 20 minutos.",
+   "Sumá los champiñones y el queso, y servilo enseguida."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "risotto",
+   "champiñones"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-risotto-de-champinones-y-parmesano",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-polenta-cremosa-con-queso",
+  "titulo": "Polenta cremosa con queso",
+  "descripcion": "Polenta suave, con manteca y queso, para acompañar guisos.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "polenta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Llevá el agua con sal a hervor. Agregá la polenta en lluvia, revolviendo con batidor.",
+   "Bajá el fuego al mínimo y cociná 10 a 12 minutos, revolviendo seguido.",
+   "Sumá la manteca y el queso y servila enseguida."
+  ],
+  "consejo": "Si espesa mucho antes de servirla, agregá un poco de agua caliente.",
+  "etiquetas": [
+   "polenta"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-polenta-cremosa-con-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-polenta-con-salsa-de-tomate-y-carne",
+  "titulo": "Polenta con salsa de tomate y carne",
+  "descripcion": "Polenta con una salsa espesa de carne picada.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "polenta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, sumá la carne picada y dorala. Agregá la salsa y el orégano y cociná 25 minutos.",
+   "Mientras tanto, cociná la polenta en el agua con sal, revolviendo, durante 12 minutos.",
+   "Servila con la salsa de carne por encima y el queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "polenta",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-polenta-con-salsa-de-tomate-y-carne",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-mac-and-cheese-en-olla",
+  "titulo": "Mac and cheese en olla",
+  "descripcion": "Fideos con salsa de queso cheddar, para comer directo de la olla.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "coditos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1.5,
+    "unidad": "taza",
+    "nombre": "queso cheddar",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Herví los fideos y escurrilos.",
+   "En la misma olla derretí la manteca, sumá la harina y revolvé 1 minuto. Agregá la leche de a poco y cociná hasta que espese.",
+   "Apagá el fuego, sumá el queso y la nuez moscada, y mezclá con los fideos. Salpimentá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "mac and cheese",
+   "fideos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-mac-and-cheese-en-olla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-pollo-al-curry-con-leche-de-coco",
+  "titulo": "Pollo al curry con leche de coco",
+  "descripcion": "Presas de pollo en una salsa suave con curry y leche de coco.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "curry",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche de coco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla, el ajo y el jengibre. Agregá el curry y revolvé 30 segundos.",
+   "Sumá el pollo y sellalo 4 minutos. Agregá la leche de coco y el caldo.",
+   "Cociná a fuego bajo 15 a 18 minutos, hasta que el pollo esté cocido y la salsa espese. Servilo con arroz."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "curry"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-pollo-al-curry-con-leche-de-coco",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

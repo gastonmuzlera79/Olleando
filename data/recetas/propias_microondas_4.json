@@ -1,0 +1,785 @@
+[
+ {
+  "slug": "pm-manzana-al-microondas-con-canela",
+  "titulo": "Manzana al microondas con canela",
+  "descripcion": "Manzana tierna con azúcar y canela, lista en 4 minutos.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "azúcar mascabo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "pasas",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacales el centro a las manzanas sin llegar a la base, y ponelas en un plato hondo.",
+   "Rellená con el azúcar, la canela, la manteca y las pasas.",
+   "Cociná 4 a 5 minutos a potencia máxima, hasta que estén tiernas. Dejalas reposar 2 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "manzana",
+   "postre"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-manzana-al-microondas-con-canela",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-compota-de-manzana-al-microondas",
+  "titulo": "Compota de manzana al microondas",
+  "descripcion": "Compota casera sin hervir, para el desayuno o el yogur.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": "peladas y en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné todo en un bowl grande y tapá con un plato.",
+   "Cociná 8 a 10 minutos a potencia máxima, revolviendo a la mitad.",
+   "Pisá con un tenedor o procesá si querés una textura lisa. Se conserva 5 días en la heladera."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "compota",
+   "manzana"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-compota-de-manzana-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-compota-de-frutos-rojos",
+  "titulo": "Compota de frutos rojos",
+  "descripcion": "Compota con fruta congelada o fresca, buena sobre panqueques o yogur.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "frutos rojos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "fécula de maíz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la fécula con el agua. Poné los frutos rojos, el azúcar y el limón en un bowl.",
+   "Cociná 3 minutos a potencia máxima, revolvé y sumá la fécula disuelta.",
+   "Cociná 1 a 2 minutos más hasta que espese. Servila tibia o fría."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "compota",
+   "frutos rojos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-compota-de-frutos-rojos",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-compota-de-pera-y-canela",
+  "titulo": "Compota de pera y canela",
+  "descripcion": "Pera tierna en su jugo, con canela y un toque de miel.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "pera",
+    "nota": "peladas y en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné las peras con el agua, la miel, la canela y el limón en un bowl tapado.",
+   "Cociná 6 a 8 minutos a potencia máxima, revolviendo a mitad de cocción.",
+   "Dejala enfriar y guardala en la heladera."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "compota",
+   "pera"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-compota-de-pera-y-canela",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-mermelada-rapida-de-frutilla",
+  "titulo": "Mermelada rápida de frutilla",
+  "descripcion": "Mermelada en un bowl, para un frasco chico que se come en pocos días.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 8,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "frutilla",
+    "nota": "picadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá las frutillas con el azúcar y el limón en un bowl grande y dejá reposar 15 minutos.",
+   "Cociná 5 minutos a potencia máxima, revolvé y cociná 5 a 6 minutos más, hasta que espese.",
+   "Probá una gota en un plato frío: si no se corre, está lista. Pasala a un frasco limpio y guardala en la heladera hasta 2 semanas."
+  ],
+  "consejo": "El bowl tiene que ser muy grande: la mermelada hierve y sube.",
+  "etiquetas": [
+   "mermelada",
+   "frutilla"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-mermelada-rapida-de-frutilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-salsa-de-chocolate-casera",
+  "titulo": "Salsa de chocolate casera",
+  "descripcion": "Salsa espesa de chocolate, para helado, panqueques o frutas.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "chips de chocolate amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "esencia de vainilla",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la crema y el azúcar en un bowl y calentá 1 minuto a potencia máxima.",
+   "Agregá el chocolate, esperá 1 minuto y revolvé hasta que quede lisa.",
+   "Sumá la vainilla. Si espesa mucho al enfriarse, calentala 10 segundos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "salsa de chocolate",
+   "chocolate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-salsa-de-chocolate-casera",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-banana-con-chocolate-al-microondas",
+  "titulo": "Banana con chocolate al microondas",
+  "descripcion": "Banana tibia con chocolate derretido, para cuando se quiere algo dulce rápido.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 1,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "banana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "chips de chocolate amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la banana al medio con la cáscara, sin atravesarla, y abrila un poco.",
+   "Rellená con el chocolate y las nueces.",
+   "Cociná 40 a 60 segundos a potencia máxima, hasta que el chocolate esté derretido. Comela con cuchara directamente de la cáscara."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "banana",
+   "chocolate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-banana-con-chocolate-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-arroz-con-leche-al-microondas",
+  "titulo": "Arroz con leche al microondas",
+  "descripcion": "Arroz con leche cremoso, hecho en un bowl grande.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su cáscara",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el arroz, la leche, el azúcar y la cáscara de limón en un bowl muy grande.",
+   "Cociná 10 minutos a potencia máxima, revolvé, y cociná 20 a 25 minutos a potencia media, revolviendo cada 8 minutos.",
+   "Sacá la cáscara, dejalo reposar 10 minutos y servilo con canela."
+  ],
+  "consejo": "Si ves que hierve y sube, bajá la potencia.",
+  "etiquetas": [
+   "arroz con leche"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-arroz-con-leche-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-budin-de-pan-en-taza",
+  "titulo": "Budín de pan en taza",
+  "descripcion": "Aprovecha el pan del día anterior en una versión individual.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "rodaja",
+    "nombre": "pan",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "pasas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el pan y las pasas en una taza grande.",
+   "Batí el huevo con la leche, el azúcar y la canela y volcalo sobre el pan.",
+   "Dejá reposar 5 minutos y cociná 2 minutos a potencia media, hasta que cuaje."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "budín",
+   "pan"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-budin-de-pan-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-crumble-de-avena-y-manzana-en-taza",
+  "titulo": "Crumble de avena y manzana en taza",
+  "descripcion": "Manzana tibia cubierta con una crocante mezcla de avena.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar mascabo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "blanda",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la manzana en una taza con la canela y una cucharada de agua.",
+   "Mezclá con los dedos la avena, el azúcar y la manteca y cubrí la manzana.",
+   "Cociná 2 minutos a potencia máxima. Queda blando por arriba, no crocante."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crumble",
+   "manzana"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-crumble-de-avena-y-manzana-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-pochoclos-al-microondas-en-bolsa-de-papel",
+  "titulo": "Pochoclos al microondas en bolsa de papel",
+  "descripcion": "Pochoclos caseros, sin aceite de más.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 3,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "maíz pisingallo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "derretida",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el maíz en una bolsa de papel madera común y doblá la parte de arriba dos veces.",
+   "Cociná a potencia máxima 2 a 3 minutos. Cuando los estallidos se separan unos 2 segundos, sacala.",
+   "Abrí con cuidado, que sale vapor caliente, y mezclá con la manteca y la sal."
+  ],
+  "consejo": "No uses bolsas de plástico ni te alejes del microondas: se pueden quemar rápido.",
+  "etiquetas": [
+   "pochoclos",
+   "snack"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-pochoclos-al-microondas-en-bolsa-de-papel",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-cebolla-caramelizada-rapida",
+  "titulo": "Cebolla caramelizada rápida",
+  "descripcion": "Cebolla blanda y dulce, para hamburguesas, tostadas y pizzas.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "en rodajas finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la cebolla, la manteca, el azúcar y la sal en un bowl y tapá.",
+   "Cociná 5 minutos a potencia máxima, revolvé, y cociná 5 minutos más.",
+   "Destapá y cociná 3 a 4 minutos más, revolviendo cada minuto, hasta que tome color."
+  ],
+  "consejo": "No queda tan oscura como en la sartén, pero es muy práctica.",
+  "etiquetas": [
+   "cebolla",
+   "caramelizada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-cebolla-caramelizada-rapida",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-ajo-asado-al-microondas",
+  "titulo": "Ajo asado al microondas",
+  "descripcion": "Ajo suave y cremoso, que se unta en pan o se suma a puré y salsas.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 4,
+  "tiempo_coccion_min": 3,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "ajo",
+    "nota": "cabeza entera",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la parte superior de la cabeza de ajo para que se vean los dientes.",
+   "Ponela en un recipiente chico con el aceite y la sal, y tapá.",
+   "Cociná 2 minutos a potencia media-alta; si todavía está firme, 30 segundos más. Exprimí los dientes con una cuchara."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ajo",
+   "untable"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-ajo-asado-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-cacao-caliente-con-leche",
+  "titulo": "Cacao caliente con leche",
+  "descripcion": "Taza de chocolate caliente sin hervir leche en una olla.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "cacao amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá el cacao y el azúcar con un chorrito de leche en una taza hasta formar una pasta lisa.",
+   "Agregá el resto de la leche y calentá 90 segundos a potencia máxima.",
+   "Revolvé bien y sumá la canela."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "chocolate caliente",
+   "merienda"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-cacao-caliente-con-leche",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

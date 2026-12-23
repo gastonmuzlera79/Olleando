@@ -1,0 +1,1099 @@
+[
+ {
+  "slug": "pm-budin-de-taza-de-banana-y-avena",
+  "titulo": "Budín de taza de banana y avena",
+  "descripcion": "Un budín individual que se hace en dos minutos, sin horno y sin batidora.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "banana",
+    "nota": "bien madura",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pisá la banana con un tenedor en una taza grande, hasta que quede casi puré.",
+   "Sumá el huevo, la avena, el polvo de hornear y la canela, y mezclá bien.",
+   "Cociná en el microondas a potencia máxima 1 minuto y 30 segundos. Si el centro está líquido, sumá 20 segundos.",
+   "Dejalo reposar 1 minuto antes de comerlo, que termina de cocinarse con el calor."
+  ],
+  "consejo": "La taza tiene que quedar con lugar libre arriba: la mezcla sube bastante.",
+  "etiquetas": [
+   "taza",
+   "desayuno",
+   "avena"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-budin-de-taza-de-banana-y-avena",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-mug-cake-de-chocolate",
+  "titulo": "Mug cake de chocolate",
+  "descripcion": "Bizcochuelo de chocolate en una taza, listo en menos de cinco minutos.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "cacao amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "chips de chocolate amargo",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "En una taza de 300 ml mezclá la harina, el cacao, el azúcar y la sal.",
+   "Agregá la leche y el aceite y revolvé hasta que no queden grumos.",
+   "Sumá los chips de chocolate y llevá al microondas 1 minuto y 30 segundos a potencia máxima.",
+   "Dejalo reposar 1 minuto. Comelo tibio, con una cucharada de dulce de leche o helado si querés."
+  ],
+  "consejo": "Si lo cocinás de más queda gomoso. Es mejor sacarlo con el centro apenas húmedo.",
+  "etiquetas": [
+   "mug cake",
+   "chocolate",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-mug-cake-de-chocolate",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-mug-cake-de-dulce-de-leche",
+  "titulo": "Mug cake de dulce de leche",
+  "descripcion": "Bizcochuelo de taza con un centro de dulce de leche que se funde.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "derretida",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "dulce de leche",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá en una taza la harina, el azúcar y el polvo de hornear.",
+   "Agregá el huevo, la leche y la manteca derretida y batí con un tenedor.",
+   "Poné el dulce de leche en el centro, sin mezclar, y empujalo un poco hacia abajo.",
+   "Cociná 1 minuto y 20 segundos a potencia máxima y dejalo reposar un minuto."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "mug cake",
+   "dulce de leche"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-mug-cake-de-dulce-de-leche",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-mug-cake-de-limon",
+  "titulo": "Mug cake de limón",
+  "descripcion": "Bizcochuelo de taza fresco, con ralladura y jugo de limón.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ralladura de limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá en una taza los ingredientes secos: harina, azúcar y polvo de hornear.",
+   "Sumá el huevo, el aceite, la leche, el jugo y la ralladura.",
+   "Cociná a potencia máxima 1 minuto y 20 segundos.",
+   "Esperá 1 minuto y espolvoreá con un poco de azúcar impalpable."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "mug cake",
+   "limón"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-mug-cake-de-limon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-brownie-en-taza",
+  "titulo": "Brownie en taza",
+  "descripcion": "Brownie húmedo y rápido, con chips de chocolate.",
+  "categoria": "Postres",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 1,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "cacao amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "chips de chocolate amargo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá todo en una taza hasta que quede una pasta lisa.",
+   "Cociná 1 minuto a potencia máxima. Revisá el centro: tiene que estar húmedo.",
+   "Si hace falta, sumá 10 segundos más. Dejalo reposar 2 minutos."
+  ],
+  "consejo": "Un brownie tiene que quedar más húmedo que un bizcochuelo; por eso se cocina menos.",
+  "etiquetas": [
+   "brownie",
+   "taza",
+   "chocolate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-brownie-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-avena-cremosa-con-manzana-y-canela",
+  "titulo": "Avena cremosa con manzana y canela",
+  "descripcion": "Avena cocida en la taza con leche, con trocitos de manzana.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 4,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné en un bowl grande la avena, la leche, la manzana y la canela. El bowl tiene que ser grande porque la leche sube al hervir.",
+   "Cociná 2 minutos a potencia máxima, revolvé y cociná otros 60 a 90 segundos.",
+   "Dejá reposar 1 minuto, agregá la miel y servila caliente."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "avena",
+   "desayuno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-avena-cremosa-con-manzana-y-canela",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-porridge-de-banana-y-nueces",
+  "titulo": "Porridge de banana y nueces",
+  "descripcion": "Avena cremosa con banana aplastada y nueces por encima.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 3,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "banana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pisá media banana en el fondo de un bowl grande y agregá la avena y la leche.",
+   "Cociná 2 minutos a potencia máxima, revolvé y cociná 1 minuto más.",
+   "Cortá la otra mitad de banana en rodajas y ponela arriba con las nueces y la miel."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "avena",
+   "banana",
+   "desayuno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-porridge-de-banana-y-nueces",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-huevo-poche-al-microondas",
+  "titulo": "Huevo poché al microondas",
+  "descripcion": "Huevo con la yema blanda, hecho en una taza con agua.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 1,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "tostado, para servir",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el agua y el vinagre en una taza chica y calentá 1 minuto en el microondas.",
+   "Rompé el huevo y deslizalo con cuidado en el agua caliente. Pinchá la yema con un palillo, una sola vez, para que no explote.",
+   "Tapá la taza con un plato y cociná 45 a 50 segundos a potencia media-alta.",
+   "Sacalo con una espumadera, escurrilo y servilo sobre la tostada."
+  ],
+  "consejo": "Cada microondas es distinto: la primera vez empezá con 40 segundos y subí de a 5.",
+  "etiquetas": [
+   "huevo",
+   "poché"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-huevo-poche-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-huevo-en-taza-con-jamon-y-queso",
+  "titulo": "Huevo en taza con jamón y queso",
+  "descripcion": "Un huevo revuelto y esponjoso, hecho dentro de la taza.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "feta",
+    "nombre": "jamón cocido",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Engrasá una taza con un poco de manteca.",
+   "Batí los huevos con la leche, el jamón, el queso, sal y pimienta.",
+   "Cociná 45 segundos, revolvé, y cociná otros 30 a 45 segundos hasta que cuaje.",
+   "Servilo en la misma taza, con pan tostado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "huevo",
+   "taza",
+   "desayuno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-huevo-en-taza-con-jamon-y-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-omelette-en-taza-de-verduras",
+  "titulo": "Omelette en taza de verduras",
+  "descripcion": "Omelette liviano con verduras, cocido en un solo bowl.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "cebolla de verdeo",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "puñado",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Engrasá un bowl de 500 ml y poné las verduras picadas.",
+   "Batí los huevos con sal y pimienta y volcalos sobre las verduras.",
+   "Cociná 1 minuto, revolvé, y cociná 1 minuto más hasta que esté firme.",
+   "Espolvoreá el queso, dejá reposar 30 segundos y servilo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "omelette",
+   "verduras",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-omelette-en-taza-de-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-tostada-francesa-en-taza",
+  "titulo": "Tostada francesa en taza",
+  "descripcion": "Pan mojado en huevo y leche, cocido en la taza.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "rodaja",
+    "nombre": "pan",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Untá la taza con manteca y poné los cubos de pan adentro.",
+   "Batí el huevo con la leche, el azúcar y la canela y volcalo sobre el pan. Apretá para que se empape.",
+   "Dejá reposar 2 minutos y cociná 1 minuto y 30 segundos a potencia máxima.",
+   "Servila con miel o dulce de leche."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tostadas francesas",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-tostada-francesa-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-panqueque-en-taza",
+  "titulo": "Panqueque en taza",
+  "descripcion": "Un panqueque grueso, hecho en un minuto en la taza.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 5,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "derretida",
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá todo en una taza hasta que no queden grumos.",
+   "Cociná 70 a 80 segundos a potencia máxima. Tiene que subir y quedar firme.",
+   "Despegalo pasando un cuchillo por el borde y servilo con dulce de leche o miel."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "panqueque",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-panqueque-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-pan-de-almendras-en-taza",
+  "titulo": "Pan de almendras en taza",
+  "descripcion": "Pan bajo en hidratos, que se hace en 90 segundos y se tuesta para comer con huevo o queso.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "harina de almendras",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": "derretida",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá todo en una taza o en un recipiente rectangular chico.",
+   "Cociná 90 segundos a potencia máxima.",
+   "Desmoldalo, cortalo al medio y tostalo en una tostadora o sartén si querés que quede crocante."
+  ],
+  "consejo": "En un recipiente rectangular chico sale una rebanada más cómoda para sándwich.",
+  "etiquetas": [
+   "pan",
+   "sin harina de trigo",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-pan-de-almendras-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-chipa-en-taza",
+  "titulo": "Chipá en taza",
+  "descripcion": "Un panecito de queso, parecido al chipá, hecho en la taza.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "fécula de mandioca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá todos los ingredientes en una taza hasta que quede una masa espesa.",
+   "Cociná 60 a 70 segundos a potencia máxima.",
+   "Dejalo reposar un minuto. Queda esponjoso y tierno, no crocante."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "chipá",
+   "sin harina de trigo",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-chipa-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-pizza-en-taza",
+  "titulo": "Pizza en taza",
+  "descripcion": "Base blanda con salsa y mozzarella, para cuando no hay tiempo.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 2,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "polvo de hornear",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "mozzarella",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la harina, el polvo de hornear, la leche y el aceite en una taza hasta formar una masa blanda.",
+   "Poné encima la salsa y la mozzarella.",
+   "Cociná 1 minuto y 15 segundos a potencia máxima y espolvoreá con orégano."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pizza",
+   "taza"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-pizza-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-mac-and-cheese-en-taza",
+  "titulo": "Mac and cheese en taza",
+  "descripcion": "Fideos con salsa de queso, hechos en un bowl.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 7,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "fideos",
+    "nota": "tipo coditos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso cheddar",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné los fideos y el agua en un bowl grande. Cociná 6 minutos a potencia máxima, revolviendo a la mitad.",
+   "Si queda mucha agua, escurrí un poco. Sumá la leche, la manteca y el queso.",
+   "Cociná 1 minuto, mezclá bien hasta que se funda el queso y salpimentá."
+  ],
+  "consejo": "Los fideos finos tipo coditos se cocinan bien así; los largos conviene quebrarlos.",
+  "etiquetas": [
+   "fideos",
+   "queso"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-mac-and-cheese-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]
