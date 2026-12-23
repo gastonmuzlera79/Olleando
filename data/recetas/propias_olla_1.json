@@ -1,0 +1,1180 @@
+[
+ {
+  "slug": "po-sopa-de-lentejas-con-verduras",
+  "titulo": "Sopa de lentejas con verduras",
+  "descripcion": "Sopa espesa de lentejas, con zanahoria y cebolla, que rinde varias comidas.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "lentejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1.5,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá el aceite en una olla y sofreí la cebolla, la zanahoria y el ajo 5 minutos.",
+   "Agregá el comino y el pimentón, revolvé 30 segundos y sumá las lentejas enjuagadas y el caldo.",
+   "Llevá a hervor, bajá el fuego y cociná tapado 35 a 40 minutos, hasta que las lentejas estén tiernas.",
+   "Salpimentá. Para una sopa más espesa, procesá una parte con la minipimer."
+  ],
+  "consejo": "Las lentejas no necesitan remojo. Salá al final para que no se endurezcan.",
+  "etiquetas": [
+   "sopa",
+   "lentejas"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-lentejas-con-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-cebolla",
+  "titulo": "Sopa de cebolla",
+  "descripcion": "Cebolla cocida despacio en caldo, con pan tostado y queso por encima.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "en rodajas finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "rodaja",
+    "nombre": "pan",
+    "nota": "tostado",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Derretí la manteca en una olla y cociná la cebolla a fuego bajo 25 a 30 minutos, revolviendo, hasta que esté dorada.",
+   "Agregá la harina, revolvé 1 minuto, y sumá el vino. Dejalo reducir 2 minutos.",
+   "Sumá el caldo y el laurel y cociná 15 minutos. Salpimentá.",
+   "Serví en bowls con una rodaja de pan y queso arriba. Gratiná unos minutos en el horno si querés."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "cebolla"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-cebolla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-pollo-con-fideos",
+  "titulo": "Sopa de pollo con fideos",
+  "descripcion": "La sopa clásica para cuando hace frío o se está engripado.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 65,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "presas, sin piel",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "entera",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "apio",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1.5,
+    "unidad": "l",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "fideos",
+    "nota": "cortos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el pollo, la cebolla, el apio, la zanahoria, el laurel y el agua en una olla. Llevá a hervor y quitá la espuma.",
+   "Cociná a fuego bajo 45 minutos. Sacá el pollo, desmenuzalo y volvelo a la olla sin los huesos.",
+   "Sumá los fideos y cociná 8 a 10 minutos. Sacá la cebolla y el laurel.",
+   "Salpimentá y servila con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "pollo",
+   "fideos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-pollo-con-fideos",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-crema-de-zanahoria-y-jengibre",
+  "titulo": "Crema de zanahoria y jengibre",
+  "descripcion": "Crema suave, con un toque picante del jengibre.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 5,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el jengibre en el aceite 4 minutos.",
+   "Agregá las zanahorias, la papa y el caldo. Cociná 20 minutos, hasta que todo esté muy blando.",
+   "Procesá hasta que quede lisa, volvé a la olla, sumá la crema y calentá sin hervir. Salpimentá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "zanahoria"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-zanahoria-y-jengibre",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-crema-de-choclo",
+  "titulo": "Crema de choclo",
+  "descripcion": "Crema dulce y espesa, hecha con granos de choclo.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "los granos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Derretí la manteca y sofreí la cebolla. Sumá los granos y cociná 3 minutos.",
+   "Agregá el caldo y cociná 15 minutos. Procesá y colá si querés una textura muy fina.",
+   "Volvé a la olla, sumá la leche, la nuez moscada, sal y pimienta y calentá sin que hierva."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "choclo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-choclo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-crema-de-esparragos",
+  "titulo": "Crema de espárragos",
+  "descripcion": "Crema liviana y verde, con espárragos frescos.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "atado",
+    "nombre": "espárragos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.75,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la base dura de los espárragos y separá las puntas, que se reservan.",
+   "Sofreí la cebolla en la manteca, sumá los tallos, la papa y el caldo y cociná 20 minutos.",
+   "Procesá, volvé a la olla, sumá la crema, sal y pimienta. Hervir las puntas 3 minutos en agua y ponerlas arriba."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "espárragos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-esparragos",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-crema-de-brocoli",
+  "titulo": "Crema de brócoli",
+  "descripcion": "Sopa crema de brócoli, con papa para espesar.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "brócoli",
+    "nota": "en ramitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.75,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo en el aceite 3 minutos.",
+   "Sumá la papa, el brócoli y el caldo y cociná 15 minutos hasta que todo esté blando.",
+   "Procesá, agregá el queso, sal y pimienta y servila caliente."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "brócoli"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-brocoli",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-crema-de-champinones",
+  "titulo": "Crema de champiñones",
+  "descripcion": "Crema con sabor intenso, hecha con champiñones frescos.",
+  "categoria": "Gourmet",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "champiñones",
+    "nota": "en láminas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.75,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Salteá los champiñones con la manteca a fuego fuerte hasta que se doren. Separá unos para decorar.",
+   "Sumá la cebolla y el ajo, cociná 3 minutos y agregá la harina. Revolvé 1 minuto.",
+   "Sumá el caldo de a poco, cociná 15 minutos y procesá.",
+   "Volvé a la olla con la crema, calentá y servila con los champiñones reservados."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "champiñones"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-champinones",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-minestrone",
+  "titulo": "Sopa minestrone",
+  "descripcion": "Sopa italiana de verduras con fideos y porotos.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 5,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zapallito",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "porotos blancos",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "fideos",
+    "nota": "cortos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1.2,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y la zanahoria 5 minutos en una olla con un chorro de aceite.",
+   "Agregá la papa, el zapallito, la salsa de tomate y el caldo. Cociná 15 minutos.",
+   "Sumá los porotos y los fideos y cociná 8 a 10 minutos más.",
+   "Salpimentá y servila con queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "verduras",
+   "porotos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-minestrone",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-arroz-y-verduras",
+  "titulo": "Sopa de arroz y verduras",
+  "descripcion": "Sopa sencilla, con arroz que se cocina en el mismo caldo.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zapallito",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1.2,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el caldo a hervir con la cebolla y la zanahoria. Cociná 8 minutos.",
+   "Agregá el arroz y cociná 10 minutos.",
+   "Sumá el zapallito y cociná 6 minutos más. Servila con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "arroz"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-arroz-y-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-tomate-casera",
+  "titulo": "Sopa de tomate casera",
+  "descripcion": "Sopa de tomate con tomates frescos o de lata, sin crema.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "maduros, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "hoja",
+    "nombre": "albahaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo en el aceite hasta que estén transparentes.",
+   "Agregá los tomates y el azúcar y cociná 10 minutos, hasta que se deshagan.",
+   "Sumá el caldo y cociná 15 minutos. Procesá y colá.",
+   "Servila con albahaca picada."
+  ],
+  "consejo": "El azúcar corrige la acidez; probá antes de agregarla.",
+  "etiquetas": [
+   "sopa",
+   "tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-tomate-casera",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-garbanzos-y-espinaca",
+  "titulo": "Sopa de garbanzos y espinaca",
+  "descripcion": "Sopa espesa de garbanzos, con espinaca fresca al final.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "garbanzos",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo en el aceite. Agregá el comino y el pimentón.",
+   "Sumá los garbanzos y el caldo y cociná 15 minutos.",
+   "Aplastá algunos garbanzos con un tenedor para espesar, agregá la espinaca y cociná 2 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "garbanzos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-garbanzos-y-espinaca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-caldo-de-verduras-casero",
+  "titulo": "Caldo de verduras casero",
+  "descripcion": "Un caldo que se usa de base para sopas, arroces y guisos.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "olla",
+  "porciones": 8,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "apio",
+    "nota": "ramas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "rama",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "l",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las verduras en trozos grandes, sin pelar la cebolla si querés un caldo más oscuro.",
+   "Ponelas en una olla con el agua, el laurel, el perejil y la sal y llevá a hervor.",
+   "Bajá el fuego y cociná 45 minutos, sin tapar del todo.",
+   "Colá, desechá las verduras y guardá el caldo hasta 4 días en la heladera o 3 meses congelado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "caldo",
+   "base"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-caldo-de-verduras-casero",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-caldo-de-pollo-casero",
+  "titulo": "Caldo de pollo casero",
+  "descripcion": "Caldo con huesos y carne, para sopas y para cuando se necesita algo suave.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 8,
+  "tiempo_coccion_min": 120,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "pollo",
+    "nota": "carcasa y alitas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "apio",
+    "nota": "ramas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2.5,
+    "unidad": "l",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el pollo en una olla, cubrilo con agua fría y llevalo a hervor. Sacá la espuma.",
+   "Agregá las verduras, el laurel y la sal y cociná a fuego muy bajo 1 hora y media a 2 horas.",
+   "Colá y dejá enfriar. Sacá la grasa que se solidifica arriba."
+  ],
+  "consejo": "Con fuego bajo el caldo queda claro. Si hierve fuerte se enturbia.",
+  "etiquetas": [
+   "caldo",
+   "pollo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-caldo-de-pollo-casero",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

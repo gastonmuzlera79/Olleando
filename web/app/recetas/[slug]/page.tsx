@@ -59,6 +59,11 @@ export default async function FichaReceta({ params }: { params: Params }) {
             <span key={String(d)}>{d}</span>
           ))}
         </p>
+        {r.aparatosAlt.length > 0 && (
+          <p className="chico apagado">
+            También se puede hacer en {r.aparatosAlt.join(", ")}. Los tiempos y la temperatura de esta ficha son para {r.tecnica}: en otro aparato hay que ajustarlos y mirar el punto.
+          </p>
+        )}
         <figure className="ficha-img">
           <Ilustracion src={fotoPlato(r)} />
           <figcaption>Imagen ilustrativa ({NOMBRE_TIPO[tipoPlato(r)].toLowerCase()}), no es una foto de esta receta</figcaption>

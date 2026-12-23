@@ -50,9 +50,15 @@ export async function categorias(): Promise<string[]> {
   return [...new Set((data ?? []).map((d) => d.categoria as string))].sort();
 }
 
+/** Filtro de PostgREST: el aparato es el principal de la receta o uno de los alternativos. */
+function filtroAparato(tecnica: string): string {
+  const t = tecnica.replace(/["\\,(){}]/g, "");
+  return `tecnica.eq."${t}",aparatos_alt.cs.{"${t}"}`;
+}
+
 /** Slugs de las recetas publicadas que se cocinan con ese aparato (son unas pocas centenas como mucho). */
 async function slugsConTecnica(sb: Awaited<ReturnType<typeof supabaseServidor>>, tecnica: string): Promise<Set<string>> {
-  const { data, error } = await sb.from("recetas").select("slug").eq("estado", "publicada").eq("tecnica", tecnica).range(0, 4999);
+  const { data, error } = await sb.from("recetas").select("slug").eq("estado", "publicada").or(filtroAparato(tecnica)).range(0, 4999);
   if (error) throw error;
   return new Set((data ?? []).map((d) => d.slug as string));
 }
@@ -76,7 +82,7 @@ export async function buscarRecetas(
   }
   let consulta = sb.from("recetas").select(CAMPOS_RESUMEN, { count: "exact" }).eq("estado", "publicada");
   if (categoria) consulta = consulta.eq("categoria", categoria);
-  if (tecnica) consulta = consulta.eq("tecnica", tecnica);
+  if (tecnica) consulta = consulta.or(filtroAparato(tecnica));
   // "mezcla" ordena por id: es un uuid al azar, así que el orden queda mezclado pero fijo.
   if (orden === "rapidas") consulta = consulta.order("minutos", { ascending: true, nullsFirst: false }).order("titulo");
   else if (orden === "az") consulta = consulta.order("titulo");
@@ -91,7 +97,7 @@ export async function obtenerReceta(slug: string): Promise<Receta | null> {
   const { data } = await sb
     .from("recetas")
     .select(
-      `id,${CAMPOS_RESUMEN},tecnica,porciones,temperatura_c,consejo,etiquetas,fuente_visible,` +
+      `id,${CAMPOS_RESUMEN},tecnica,aparatos_alt,porciones,temperatura_c,consejo,etiquetas,fuente_visible,` +
         "kcal_porcion,proteinas_porcion,grasas_porcion,carbohidratos_porcion,nutricion_estimada",
     )
     .eq("slug", slug)
@@ -100,6 +106,7 @@ export async function obtenerReceta(slug: string): Promise<Receta | null> {
     | (FilaReceta & {
         id: string;
         tecnica: string | null;
+        aparatos_alt: string[] | null;
         porciones: number | null;
         temperatura_c: number | null;
         consejo: string | null;
@@ -120,6 +127,7 @@ export async function obtenerReceta(slug: string): Promise<Receta | null> {
   return {
     ...resumen(r as unknown as FilaReceta),
     tecnica: r.tecnica,
+    aparatosAlt: r.aparatos_alt ?? [],
     porciones: r.porciones,
     temperatura: r.temperatura_c,
     consejo: r.consejo,

@@ -1,0 +1,1686 @@
+[
+ {
+  "slug": "pa-pollo-yakitori-a-la-parrilla",
+  "titulo": "Pollo yakitori a la parrilla",
+  "descripcion": "Brochetas japonesas de pollo con una salsa dulce de soja que se reduce en la parrilla.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "cebolla de verdeo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de sésamo",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Cortá el pollo en cubos y el verdeo en trozos de 3 cm.",
+   "Hacé hervir la soja con la miel y el jengibre 5 minutos hasta que espese un poco.",
+   "Armá los pinchos alternando pollo y verdeo.",
+   "Cocinalos 10 a 12 minutos, pincelando la salsa en cada vuelta.",
+   "Servilos con un poco más de salsa."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "brochetas",
+   "japonés"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-yakitori-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-kebab-de-carne-picada-a-la-parrilla",
+  "titulo": "Kebab de carne picada a la parrilla",
+  "descripcion": "Carne picada especiada moldeada en pincho y cocida a la parrilla.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "rallada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la carne con cebolla, ajo, comino, pimentón, perejil, sal y pimienta.",
+   "Dejala reposar 30 minutos en la heladera.",
+   "Formá tubos alargados alrededor de los pinchos.",
+   "Cocinalos 10 a 12 minutos, dándolos vuelta.",
+   "Servilos con pan árabe y yogur."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "kebab",
+   "carne picada"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-kebab-de-carne-picada-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-tikka-a-la-parrilla",
+  "titulo": "Pollo tikka a la parrilla",
+  "descripcion": "Pollo marinado en yogur y especias que queda tierno y especiado.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 700,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "yogur",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "garam masala",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "cúrcuma",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá yogur, garam masala, cúrcuma, ajo, jengibre y jugo de limón.",
+   "Marinó el pollo en cubos al menos 2 horas.",
+   "Ensartalo en pinchos.",
+   "Cocinalos 12 a 15 minutos en la parrilla, dándolos vuelta.",
+   "Servilos con arroz y limón."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tikka",
+   "pollo",
+   "especias"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-tikka-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-satay-de-pollo-con-salsa-de-mani",
+  "titulo": "Satay de pollo con salsa de maní",
+  "descripcion": "Brochetas de pollo con una salsa espesa de maní.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "cúrcuma",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "pasta de maní",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá el pollo en tiras y marinalo con 2 cucharadas de soja y la cúrcuma 30 minutos.",
+   "Mezclá la pasta de maní con el resto de la soja, la miel, el jugo de limón y el agua.",
+   "Ensartá el pollo en pinchos.",
+   "Cocinalos 8 minutos, dándolos vuelta.",
+   "Servilos con la salsa para mojar."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "satay",
+   "maní"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-satay-de-pollo-con-salsa-de-mani",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-bulgogi-de-carne-a-la-parrilla",
+  "titulo": "Bulgogi de carne a la parrilla",
+  "descripcion": "Láminas de carne marinadas en soja y pera, típicas de la cocina coreana.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "en láminas finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pera",
+    "nota": "rallada",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de sésamo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla de verdeo",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá soja, pera rallada, ajo, miel y aceite de sésamo.",
+   "Marinó la carne 2 horas.",
+   "Cocinala 2 minutos de cada lado en la parrilla bien caliente.",
+   "Servila con verdeo picado y arroz."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "bulgogi",
+   "coreano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-bulgogi-de-carne-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-souvlaki-de-cerdo",
+  "titulo": "Souvlaki de cerdo",
+  "descripcion": "Brochetas griegas de cerdo con limón y orégano, servidas con pan y yogur.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 16,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 700,
+    "unidad": "g",
+    "nombre": "carne de cerdo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "yogur",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan árabe",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Marinó el cerdo con aceite, limón, orégano y ajo 2 horas.",
+   "Ensartalo en pinchos.",
+   "Cocinalos 15 minutos a fuego medio, dándolos vuelta.",
+   "Calentá los panes árabes.",
+   "Servilos con yogur y ensalada."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "souvlaki",
+   "griego"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-souvlaki-de-cerdo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-con-chimichurri-a-la-parrilla",
+  "titulo": "Pollo con chimichurri a la parrilla",
+  "descripcion": "Pollo en presas marinado con una salsa de ajo, perejil y vinagre.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 45,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "pollo",
+    "nota": "en presas",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "chimichurri seco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá chimichurri, vinagre, aceite y ajo.",
+   "Marinó el pollo 1 hora.",
+   "Cocinalo 45 minutos en parrilla a fuego medio, dándolo vuelta.",
+   "Servilo con el resto de la salsa."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "chimichurri"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-con-chimichurri-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-al-disco-con-verduras",
+  "titulo": "Pollo al disco con verduras",
+  "descripcion": "Pollo cocido con verduras en la parrilla.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las verduras en trozos.",
+   "Salpimentá el pollo y doralo 5 minutos por lado en el disco.",
+   "Sumá las verduras y el aceite.",
+   "Tapá y cociná 40 minutos a fuego medio.",
+   "Servilo caliente."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "disco"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-al-disco-con-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-matambre-relleno-a-la-parrilla",
+  "titulo": "Matambre relleno a la parrilla",
+  "descripcion": "Matambre enrollado con zanahoria, huevo duro y morrón, cocido despacio.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 8,
+  "tiempo_coccion_min": 65,
+  "temperatura_c": null,
+  "dificultad": "difícil",
+  "ingredientes": [
+   {
+    "cantidad": 1.5,
+    "unidad": "kg",
+    "nombre": "matambre vacuno",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo duro",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Abrí el matambre y condimentalo con sal, pimienta, ajo y perejil.",
+   "Poné encima zanahoria en tiras, el morrón y el huevo duro.",
+   "Enrollalo y atalo con hilo de cocina.",
+   "Cocinalo a fuego bajo 1 hora, dándolo vuelta cada 15 minutos.",
+   "Dejalo reposar y cortalo en rodajas."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "matambre",
+   "relleno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-matambre-relleno-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-vacio-con-salsa-criolla",
+  "titulo": "Vacío con salsa criolla",
+  "descripcion": "Vacío tierno servido con una salsa de tomate, morrón y cebolla.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "vacío",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa criolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cociná el vacío a fuego medio con la grasa hacia abajo 30 minutos.",
+   "Dalo vuelta y cociná 25 minutos más.",
+   "Salalo y dejalo reposar 10 minutos.",
+   "Cortalo en rodajas y servilo con la salsa criolla por encima."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "vacío",
+   "criolla"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-vacio-con-salsa-criolla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-con-ajo-y-perejil-a-la-parrilla",
+  "titulo": "Pollo con ajo y perejil a la parrilla",
+  "descripcion": "Pollo cocinado con una mezcla de ajo y perejil bajo la piel.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1.3,
+    "unidad": "kg",
+    "nombre": "pollo",
+    "nota": "trozado",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá ajo picado, perejil, aceite, limón, sal y pimienta.",
+   "Metí un poco de mezcla bajo la piel de cada presa.",
+   "Cociná con la piel hacia abajo 25 minutos.",
+   "Dalas vuelta y cociná 25 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "ajo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-con-ajo-y-perejil-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pizza-a-la-parrilla",
+  "titulo": "Pizza a la parrilla",
+  "descripcion": "Pizza con masa casera cocida en la parrilla con tapa, queda crocante y ahumada.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "masa de pizza",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "hoja",
+    "nombre": "albahaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Estirá la masa y pincelala con aceite.",
+   "Cociná un lado 3 minutos en la parrilla a fuego medio, hasta que se marque.",
+   "Dala vuelta y cubrila con salsa, mozzarella y orégano.",
+   "Tapá y cociná 8 a 10 minutos, hasta que se funda el queso.",
+   "Terminá con albahaca."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pizza",
+   "masa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pizza-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pan-casero-a-la-parrilla",
+  "titulo": "Pan casero a la parrilla",
+  "descripcion": "Pan de masa rápida cocido en la parrilla sobre una chapa.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "ml",
+    "nombre": "agua",
+    "nota": "tibia",
+    "opcional": false
+   },
+   {
+    "cantidad": 5,
+    "unidad": "g",
+    "nombre": "levadura seca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la harina con la sal y la levadura, sumá agua y aceite.",
+   "Amasá 8 minutos y dejá leudar 1 hora.",
+   "Dividí en 6 bollos y estiralos de 1 cm.",
+   "Cociná cada uno 4 minutos por lado sobre una chapa a fuego medio.",
+   "Servilos calientes."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pan",
+   "masa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pan-casero-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pan-con-ajo-a-la-parrilla",
+  "titulo": "Pan con ajo a la parrilla",
+  "descripcion": "Rodajas de pan con manteca de ajo tostadas en la parrilla.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 6,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "baguette",
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 50,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Mezclá la manteca blanda con el ajo y el perejil.",
+   "Cortá el pan al medio y untalo.",
+   "Cocinalo con tapa 5 minutos a fuego bajo.",
+   "Servilo caliente."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pan",
+   "ajo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pan-con-ajo-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-tostadas-con-tomate-y-jamon-crudo-a-la-parrilla",
+  "titulo": "Tostadas con tomate y jamón crudo a la parrilla",
+  "descripcion": "Pan tostado en la parrilla con tomate rallado y jamón.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "rebanadas gruesas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "feta",
+    "nombre": "jamón crudo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Tostá el pan 2 minutos de cada lado en la parrilla.",
+   "Frotá cada rebanada con ajo.",
+   "Rallá el tomate y ponelo sobre el pan.",
+   "Agregá aceite y jamón crudo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tostadas",
+   "jamón crudo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-tostadas-con-tomate-y-jamon-crudo-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-ensalada-tibia-de-verduras-a-la-parrilla",
+  "titulo": "Ensalada tibia de verduras a la parrilla",
+  "descripcion": "Verduras a la parrilla combinadas con rúcula y queso.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "berenjena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "puñado",
+    "nombre": "rúcula",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 50,
+    "unidad": "g",
+    "nombre": "queso fresco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las verduras en láminas y aceitalas.",
+   "Cocinalas en la parrilla 4 minutos de cada lado.",
+   "Cortalas en trozos y mezclalas con la rúcula.",
+   "Aliñá con aceite, vinagre, sal y pimienta y sumá el queso."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ensalada",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-ensalada-tibia-de-verduras-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-ensalada-de-pollo-grillado",
+  "titulo": "Ensalada de pollo grillado",
+  "descripcion": "Tiras de pollo a la parrilla sobre lechuga y palta.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 2,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "hoja",
+    "nombre": "lechuga",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "palta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cociná las pechugas 6 minutos de cada lado, salpimentadas.",
+   "Dejalas reposar y cortalas en tiras.",
+   "Mezclá la lechuga, la palta y el tomate.",
+   "Agregá el pollo y aliñá con aceite y limón."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ensalada",
+   "pollo",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-ensalada-de-pollo-grillado",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-tacos-de-carne-a-la-parrilla",
+  "titulo": "Tacos de carne a la parrilla",
+  "descripcion": "Tacos con carne marinada y cebolla, para armar en la mesa.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "vacío o entraña",
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "tortillas de maíz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla morada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "cilantro",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Marinó la carne con comino, sal, pimienta y jugo de limón 30 minutos.",
+   "Cocinala 4 minutos de cada lado.",
+   "Cortala en tiras finas.",
+   "Calentá las tortillas en la parrilla.",
+   "Armá los tacos con carne, cebolla y cilantro."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tacos",
+   "mexicano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-tacos-de-carne-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-fajitas-de-pollo-a-la-parrilla",
+  "titulo": "Fajitas de pollo a la parrilla",
+  "descripcion": "Tiras de pollo con morrón y cebolla en tortillas calientes.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "tortillas de trigo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá el pollo y las verduras en tiras.",
+   "Condimentá con comino, pimentón y aceite.",
+   "Cocinalo todo en una plancha sobre la parrilla 10 minutos.",
+   "Calentá las tortillas.",
+   "Armá las fajitas."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "fajitas",
+   "mexicano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-fajitas-de-pollo-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-tofu-a-la-parrilla-con-soja-y-jengibre",
+  "titulo": "Tofu a la parrilla con soja y jengibre",
+  "descripcion": "Tofu firme marinado y cocido hasta dorarse.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "tofu",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Secá el tofu y cortalo en láminas.",
+   "Marinalo con soja, jengibre, miel y aceite 30 minutos.",
+   "Cocinalo 4 minutos de cada lado.",
+   "Servilo con arroz y verduras."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tofu",
+   "vegano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-tofu-a-la-parrilla-con-soja-y-jengibre",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-hamburguesas-de-lentejas-a-la-parrilla",
+  "titulo": "Hamburguesas de lentejas a la parrilla",
+  "descripcion": "Hamburguesas vegetarianas con lentejas, avena y especias.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "lentejas",
+    "nota": "cocidas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "comino",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pisá las lentejas.",
+   "Mezclalas con avena, huevo, comino, ajo, perejil, sal y pimienta.",
+   "Formá 4 medallones y refrigerá 30 minutos.",
+   "Cocinalos 5 minutos de cada lado sobre una chapa."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "hamburguesas",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-hamburguesas-de-lentejas-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-zapallo-asado-con-miel-y-tomillo",
+  "titulo": "Zapallo asado con miel y tomillo",
+  "descripcion": "Rodajas de zapallo asadas, glaseadas con miel.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "tomillo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá el zapallo en rodajas de 2 cm.",
+   "Pincelalas con aceite y sal.",
+   "Cocinalas 8 minutos de cada lado.",
+   "Pincelalas con miel y tomillo y cociná 2 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "zapallo",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-zapallo-asado-con-miel-y-tomillo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pera-asada-con-queso-azul",
+  "titulo": "Pera asada con queso azul",
+  "descripcion": "Peras asadas con queso azul y nueces.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "pera",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "g",
+    "nombre": "queso azul",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "nueces",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las peras al medio y sacales el centro.",
+   "Cocinalas con el corte hacia abajo 6 minutos.",
+   "Dalas vuelta y poné queso azul en el hueco.",
+   "Cociná tapadas 4 minutos.",
+   "Servilas con nueces y miel."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pera",
+   "queso azul"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pera-asada-con-queso-azul",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-brochetas-de-frutas-con-miel",
+  "titulo": "Brochetas de frutas con miel",
+  "descripcion": "Frutas en brochetas, doradas con miel.",
+  "categoria": "Postres",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 6,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "banana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "unidad",
+    "nombre": "ananá",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "durazno",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las frutas en cubos.",
+   "Armá las brochetas.",
+   "Cocinalas 2 minutos por lado en la parrilla.",
+   "Pincelalas con miel y canela."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "frutas",
+   "postre"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-brochetas-de-frutas-con-miel",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

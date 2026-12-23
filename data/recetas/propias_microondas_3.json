@@ -1,0 +1,987 @@
+[
+ {
+  "slug": "pm-arroz-blanco-suelto-al-microondas",
+  "titulo": "Arroz blanco suelto al microondas",
+  "descripcion": "Arroz blanco que queda suelto, sin vigilar una olla.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 17,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Lavá el arroz hasta que el agua salga casi clara y escurrilo.",
+   "Ponelo en un bowl grande con el agua, el aceite y la sal. Tapá con un plato.",
+   "Cociná 5 minutos a potencia máxima y después 12 minutos a potencia media.",
+   "Dejalo reposar tapado 5 minutos y soltalo con un tenedor."
+  ],
+  "consejo": "El bowl tiene que ser grande: el agua sube al hervir y se puede derramar.",
+  "etiquetas": [
+   "arroz",
+   "guarnición"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-arroz-blanco-suelto-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-arroz-con-arvejas-y-zanahoria-al-microondas",
+  "titulo": "Arroz con arvejas y zanahoria al microondas",
+  "descripcion": "Arroz completo, con verduras que se cocinan junto con el grano.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 17,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": "caliente",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arvejas",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá el arroz lavado con el caldo, las arvejas, la zanahoria, el aceite, sal y pimienta en un bowl grande.",
+   "Tapá con un plato y cociná 5 minutos a potencia máxima y 12 minutos a potencia media.",
+   "Dejalo reposar tapado 5 minutos y soltalo con un tenedor."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "arroz",
+   "arvejas"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-arroz-con-arvejas-y-zanahoria-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-quinoa-al-microondas",
+  "titulo": "Quinoa al microondas",
+  "descripcion": "Quinoa cocida en 12 minutos, lista para ensaladas y bowls.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "quinoa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Lavá la quinoa en un colador fino, bajo la canilla, para sacarle el amargor.",
+   "Ponela en un bowl grande con el agua y la sal, tapá con un plato y cociná 5 minutos a potencia máxima y después 7 minutos a potencia media.",
+   "Dejala reposar tapada 3 minutos y soltala con un tenedor."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "quinoa",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-quinoa-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-polenta-cremosa-al-microondas",
+  "titulo": "Polenta cremosa al microondas",
+  "descripcion": "Polenta sin grumos, que se revuelve dos veces.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 9,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "polenta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la polenta, el agua y una pizca de sal en un bowl grande y mezclá.",
+   "Cociná 3 minutos a potencia máxima, revolvé, y cociná 3 minutos más. Revolvé otra vez.",
+   "Cociná 2 a 3 minutos más, hasta que espese. Sumá la manteca y el queso, revolvé y servila con salsa o carne."
+  ],
+  "consejo": "Si quedó muy espesa, sumale un chorrito de agua caliente.",
+  "etiquetas": [
+   "polenta"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-polenta-cremosa-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-fideos-al-microondas-con-tomate-y-queso",
+  "titulo": "Fideos al microondas con tomate y queso",
+  "descripcion": "Fideos y salsa en un solo bowl, sin ollas.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 11,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné los fideos con el agua y la sal en un bowl grande. Cociná 9 a 10 minutos a potencia máxima, revolviendo a la mitad.",
+   "Escurrí el agua que sobre, agregá la salsa y el aceite y calentá 1 minuto.",
+   "Servilos con el queso rallado."
+  ],
+  "consejo": "Probá un fideo 1 minuto antes del final: los tiempos del paquete son orientativos para este método.",
+  "etiquetas": [
+   "fideos",
+   "salsa de tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-fideos-al-microondas-con-tomate-y-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-sopa-de-tomate-en-taza",
+  "titulo": "Sopa de tomate en taza",
+  "descripcion": "Sopa tibia de tomate, con la textura de una crema.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 1,
+  "tiempo_coccion_min": 3,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá en una taza grande la salsa de tomate, el caldo y el orégano.",
+   "Calentá 2 minutos a potencia máxima, revolviendo a la mitad.",
+   "Agregá la crema, sal y pimienta y servila con el queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-sopa-de-tomate-en-taza",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-crema-rapida-de-zapallo",
+  "titulo": "Crema rápida de zapallo",
+  "descripcion": "Crema de zapallo, cocida al vapor en el mismo recipiente y procesada.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné el zapallo, la cebolla y la mitad del caldo en un bowl grande y tapá con un plato.",
+   "Cociná 10 minutos a potencia máxima, hasta que el zapallo esté muy blando.",
+   "Procesá o licuá con el caldo restante hasta que quede lisa, agregá la crema, la nuez moscada, sal y pimienta y calentá 1 minuto."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "zapallo",
+   "crema"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-crema-rapida-de-zapallo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-sopa-de-verduras-rapida",
+  "titulo": "Sopa de verduras rápida",
+  "descripcion": "Verduras en caldo, listas en 15 minutos.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zapallito",
+    "nota": "en cubitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné todas las verduras en un bowl grande y cubrilas con el caldo.",
+   "Tapá con un plato y cociná 10 minutos a potencia máxima, revolviendo a la mitad.",
+   "Probá que la papa y la zanahoria estén blandas, y si no sumá 2 minutos. Sazoná y servila."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "verduras"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-sopa-de-verduras-rapida",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-pechuga-de-pollo-al-microondas-con-limon",
+  "titulo": "Pechuga de pollo al microondas con limón",
+  "descripcion": "Pechuga tierna y jugosa, cortada fina y cocida bajo tapa.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": "cortadas en filetes finos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá el jugo de limón con el aceite, el orégano, el ajo, sal y pimienta y bañá los filetes. Dejalos 10 minutos.",
+   "Acomodalos en un plato en una sola capa, con la parte más gruesa hacia afuera, y tapá con film perforado.",
+   "Cociná 4 minutos a potencia media-alta, dalos vuelta y cociná 3 a 4 minutos más. Verificá que no queden partes rosadas y que el jugo salga claro.",
+   "Dejá reposar 2 minutos."
+  ],
+  "consejo": "Si el filete es grueso, el interior puede quedar crudo: cortalo a no más de 1,5 cm.",
+  "etiquetas": [
+   "pollo",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-pechuga-de-pollo-al-microondas-con-limon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-pollo-al-vapor-con-verduras",
+  "titulo": "Pollo al vapor con verduras",
+  "descripcion": "Un plato completo con pollo, zanahoria y brócoli en un solo recipiente.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 9,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "brócoli",
+    "nota": "en ramitos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la zanahoria y el agua en un bowl, tapá y cociná 3 minutos a potencia máxima.",
+   "Agregá el pollo, el brócoli, la salsa de soja y el jengibre, tapá y cociná 5 minutos, revolviendo a la mitad.",
+   "Controlá que el pollo esté bien cocido en el centro. Si no, cociná 1 a 2 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "verduras",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-pollo-al-vapor-con-verduras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-merluza-al-vapor-con-limon-y-eneldo",
+  "titulo": "Merluza al vapor con limón y eneldo",
+  "descripcion": "Filete de pescado blanco, delicado, cocido en 5 minutos.",
+  "categoria": "Comidas fit",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 5,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "merluza",
+    "nota": "filetes",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "en rodajas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "eneldo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné los filetes en un plato hondo en una sola capa. Salpimentá y poné encima el eneldo, el aceite y las rodajas de limón.",
+   "Agregá el agua en el fondo del plato y tapá con film perforado.",
+   "Cociná 3 a 4 minutos a potencia media-alta. El pescado tiene que estar opaco y deshacerse con un tenedor."
+  ],
+  "consejo": "Se cocina rápido y se seca si pasa de tiempo: empezá con 3 minutos.",
+  "etiquetas": [
+   "pescado",
+   "merluza",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-merluza-al-vapor-con-limon-y-eneldo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-salmon-al-microondas-con-soja-y-jengibre",
+  "titulo": "Salmón al microondas con soja y jengibre",
+  "descripcion": "Salmón húmedo, glaseado con soja, miel y jengibre.",
+  "categoria": "Gourmet",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 4,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "salmón",
+    "nota": "filetes",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "semillas de sésamo",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la soja, la miel, el jengibre y el ajo y bañá el salmón. Dejalo 10 minutos.",
+   "Poné los filetes en un plato, con la parte más fina hacia el centro, y tapá con film perforado.",
+   "Cociná 3 minutos a potencia media-alta; si hace falta, sumá 30 segundos. Tiene que estar opaco por fuera y apenas rosado dentro.",
+   "Servilo con el líquido del plato y las semillas de sésamo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "salmón",
+   "pescado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-salmon-al-microondas-con-soja-y-jengibre",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-albondigas-al-microondas-en-salsa-de-tomate",
+  "titulo": "Albóndigas al microondas en salsa de tomate",
+  "descripcion": "Albóndigas cocidas en la salsa, sin freír.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa de tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la carne con el huevo, el pan rallado, el ajo, el perejil, sal y pimienta y formá bolitas de unos 3 cm.",
+   "Poné la salsa de tomate en un bowl grande y acomodá las albóndigas en una sola capa.",
+   "Tapá y cociná 5 minutos a potencia máxima, dalas vuelta con cuidado y cociná 4 a 5 minutos más.",
+   "Cortá una por la mitad para comprobar que estén cocidas por completo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "albóndigas",
+   "salsa de tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-albondigas-al-microondas-en-salsa-de-tomate",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-tortilla-de-papa-al-microondas",
+  "titulo": "Tortilla de papa al microondas",
+  "descripcion": "Tortilla de papa sin freír, en un solo recipiente.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 3,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "en rodajas finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá las papas, la cebolla, el aceite y la sal en un bowl y tapá con un plato.",
+   "Cociná 7 a 8 minutos a potencia máxima, revolviendo a la mitad, hasta que la papa esté tierna.",
+   "Batí los huevos con una pizca de sal, mezclalos con las papas y volcá en un molde hondo.",
+   "Cociná 4 minutos a potencia media y 1 a 2 minutos más hasta que cuaje. Dejala reposar 3 minutos y desmoldá."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tortilla",
+   "papa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-tortilla-de-papa-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pm-tortilla-de-espinaca-al-microondas",
+  "titulo": "Tortilla de espinaca al microondas",
+  "descripcion": "Tortilla esponjosa de espinaca y queso.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "microondas",
+  "porciones": 2,
+  "tiempo_coccion_min": 4,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "espinaca",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Batí los huevos con la leche, la espinaca, el queso, sal y pimienta.",
+   "Volcá en un plato hondo aceitado y cociná 2 minutos a potencia media.",
+   "Revolvé desde los bordes hacia el centro y cociná 1 a 2 minutos más, hasta que cuaje."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tortilla",
+   "espinaca"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pm-tortilla-de-espinaca-al-microondas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

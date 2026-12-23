@@ -21,3 +21,11 @@ Sirve para cualquier técnica de cocción. Las fuentes aprobadas están en `data
 - Se cargan pocas por nota y por medio: lo que se publica es una reescritura de datos de cocina, no el artículo.
 - Si el medio o la persona pide que se baje una receta, se sigue `docs/legal/reclamos-derechos-de-autor.md`.
 - El control de copia detecta frases repetidas, no copia de estructura o de ideas: alguien lo tiene que leer antes de subir.
+
+## Recetas propias (origen `ia`)
+
+Las recetas de `data/recetas/propias_*.json` las escribió Claude a partir de preparaciones clásicas, no vienen de una persona ni de un medio. Llevan `origen: "ia"` y `fuente_visible: "Receta clásica reescrita por Olleando"`. Antes de publicarlas hace falta una lectura humana: tiempos, cantidades y puntos de cocción no se probaron en una cocina.
+
+## Aparatos alternativos
+
+`data/aparatos_alternativos.json` (slug → lista de aparatos) dice con qué otros aparatos sale una receta además del principal (`tecnica`). El filtro "Cocinar con" los cuenta. Los tiempos y la temperatura de la ficha son los del aparato principal. En producción el campo es `recetas.aparatos_alt` (migración 0008) y debe existir antes de desplegar el código.

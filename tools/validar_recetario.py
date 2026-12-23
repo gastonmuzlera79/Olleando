@@ -12,6 +12,7 @@ UNIDADES = {None, "g", "kg", "ml", "l", "taza", "cucharada", "cucharadita", "uni
             "sobre", "vaso", "chorro", "cm", "porción", "filete", "tira", "bola", "planta"}
 DIFICULTADES = {"fácil", "media", "difícil"}
 # Cómo se cocina la receta. Una sola por receta: la que define el resultado (la que aparece en el título o en el paso principal).
+APARATOS = {"freidora de aire", "horno", "sartén", "olla", "parrilla", "microondas"}
 TECNICAS = {"freidora de aire", "horno", "sartén", "olla", "parrilla", "microondas", "sin cocción"}
 
 
@@ -43,7 +44,7 @@ def validar(r, nombre):
 
 def main(carpeta):
     archivos = sorted(Path(carpeta).glob("*.json"))
-    total, errores, slugs, titulos = 0, [], {}, {}
+    total, errores, slugs, titulos, tecnicas = 0, [], {}, {}, {}
     for f in archivos:
         for r in json.loads(f.read_text(encoding="utf-8")):
             total += 1
@@ -51,10 +52,22 @@ def main(carpeta):
             if r.get("slug") in slugs:
                 errores.append(f"{f.name} · slug repetido: {r['slug']} (también en {slugs[r['slug']]})")
             slugs[r.get("slug")] = f.name
+            tecnicas[r.get("slug")] = r.get("tecnica")
             t = (r.get("titulo") or "").strip().lower()
             if t in titulos:
                 errores.append(f"{f.name} · título repetido: {r['titulo']} (también en {titulos[t]})")
             titulos[t] = f.name
+    alt = Path(carpeta).parent / "aparatos_alternativos.json"
+    if alt.exists():
+        for slug, aparatos in json.loads(alt.read_text(encoding="utf-8")).items():
+            if slug not in tecnicas:
+                errores.append(f"aparatos_alternativos · slug inexistente: {slug}")
+                continue
+            for a in aparatos:
+                if a not in APARATOS:
+                    errores.append(f"aparatos_alternativos · {slug} · aparato inválido: {a}")
+                elif a == tecnicas[slug]:
+                    errores.append(f"aparatos_alternativos · {slug} · repite el aparato principal: {a}")
     for e in errores[:200]:
         print(e)
     print(f"{total} recetas revisadas en {len(archivos)} archivos, {len(errores)} errores")

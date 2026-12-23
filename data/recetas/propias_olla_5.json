@@ -1,0 +1,153 @@
+[
+ {
+  "slug": "po-crema-de-zapallo-y-manzana",
+  "titulo": "Crema de zapallo y manzana",
+  "descripcion": "Crema dulce y suave, con una manzana que le da un toque ácido.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "zapallo",
+    "nota": "en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": "pelada y en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.75,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Derretí la manteca y sofreí la cebolla 4 minutos.",
+   "Agregá el zapallo, la manzana y el caldo y cociná 20 minutos hasta que todo esté blando.",
+   "Procesá hasta que quede lisa, sazoná con nuez moscada, sal y pimienta y calentá antes de servir."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "crema",
+   "zapallo",
+   "manzana"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-crema-de-zapallo-y-manzana",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "po-sopa-de-porotos-blancos-y-espinaca",
+  "titulo": "Sopa de porotos blancos y espinaca",
+  "descripcion": "Sopa espesa de porotos blancos, con espinaca y un toque de ajo.",
+  "categoria": "Comidas fit",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "porotos blancos",
+    "nota": "cocidos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "l",
+    "nombre": "caldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sofreí la cebolla y el ajo en el aceite.",
+   "Sumá los porotos y el caldo y cociná 15 minutos. Aplastá una parte para espesar.",
+   "Agregá la espinaca y cociná 2 minutos más."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "sopa",
+   "porotos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-po-sopa-de-porotos-blancos-y-espinaca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

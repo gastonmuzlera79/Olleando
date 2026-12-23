@@ -59,7 +59,7 @@ export function buscarRecetas(
 ): PaginaRecetas {
   const q = normalizar(texto);
   const palabras = q.split(" ").filter(Boolean);
-  let lista = recetas.filter((r) => (!categoria || r.categoria === categoria) && (!tecnica || r.tecnica === tecnica));
+  let lista = recetas.filter((r) => (!categoria || r.categoria === categoria) && (!tecnica || r.tecnica === tecnica || r.aparatosAlt?.includes(tecnica)));
   if (palabras.length) {
     lista = lista
       .map((r) => {
@@ -91,7 +91,7 @@ export function slugs(): string[] {
 export function obtenerReceta(slug: string): Receta | null {
   const r = recetas.find((x) => x.slug === slug);
   if (!r) return null;
-  return { ...r, ingredientes: r.ingredientes.map(({ texto, opcional }) => ({ texto, opcional })) };
+  return { ...r, aparatosAlt: r.aparatosAlt ?? [], ingredientes: r.ingredientes.map(({ texto, opcional }) => ({ texto, opcional })) };
 }
 
 /**
@@ -104,7 +104,7 @@ export function queCocino(nombres: string[], filtros: FiltrosCocina = {}, limite
   for (const r of recetas) {
     if (filtros.categoria && r.categoria !== filtros.categoria) continue;
     if (filtros.maxMinutos && (r.minutos ?? 0) > filtros.maxMinutos) continue;
-    if (filtros.tecnica && r.tecnica !== filtros.tecnica) continue;
+    if (filtros.tecnica && r.tecnica !== filtros.tecnica && !r.aparatosAlt?.includes(filtros.tecnica)) continue;
     const requeridos = r.ingredientes.filter((i) => i.ingrediente && !i.opcional && !esBasico.get(i.ingrediente));
     const tengo = requeridos.filter((i) => mios.has(i.ingrediente!)).length;
     if (tengo === 0) continue;
