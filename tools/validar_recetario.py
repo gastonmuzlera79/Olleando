@@ -11,6 +11,8 @@ UNIDADES = {None, "g", "kg", "ml", "l", "taza", "cucharada", "cucharadita", "uni
             "rodaja", "puñado", "pizca", "lata", "paquete", "hoja", "rama", "atado", "tapa", "lámina",
             "sobre", "vaso", "chorro", "cm", "porción", "filete", "tira", "bola", "planta"}
 DIFICULTADES = {"fácil", "media", "difícil"}
+# Cómo se cocina la receta. Una sola por receta: la que define el resultado (la que aparece en el título o en el paso principal).
+TECNICAS = {"freidora de aire", "horno", "sartén", "olla", "parrilla", "microondas", "sin cocción"}
 
 
 def validar(r, nombre):
@@ -25,6 +27,8 @@ def validar(r, nombre):
         errores.append("sin pasos")
     if r.get("dificultad") not in DIFICULTADES:
         errores.append(f"dificultad inválida: {r.get('dificultad')}")
+    if r.get("tecnica") not in TECNICAS:
+        errores.append(f"técnica inválida: {r.get('tecnica')}")
     if r.get("origen") == "recetario" and not (r.get("fuente_visible") or "").startswith("Adaptada de:"):
         errores.append("falta 'Adaptada de:'")
     for i in r.get("ingredientes", []):

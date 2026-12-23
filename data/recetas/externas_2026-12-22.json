@@ -1,0 +1,1052 @@
+[
+ {
+  "slug": "lmn-pollo-al-horno-con-papas",
+  "titulo": "Pollo con papas al horno",
+  "descripcion": "Pollo entero adobado con limón, ajo y pimentón, con papas que se doran en la misma fuente.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 6,
+  "tiempo_coccion_min": 78,
+  "temperatura_c": 200,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "de 1,8 a 2 kg",
+    "opcional": false
+   },
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 5,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "dulce",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Secá bien el pollo con papel de cocina. Mezclá el aceite con el ajo rallado, el pimentón, el orégano, la ralladura y el jugo de medio limón.",
+   "Salá el pollo, frotalo con el adobo por fuera y poné el medio limón que sobró adentro.",
+   "Pelá y cortá las papas, hervilas 6 minutos en agua con sal y escurrilas. Sacudilas en el colador para que se rompan un poco los bordes.",
+   "Ponelas alrededor del pollo en la fuente, sin que se monten unas sobre otras.",
+   "Llevá al horno a 200 °C. Según el tamaño del pollo tarda de 70 a 85 minutos, y está listo cuando un termómetro en la parte más gruesa marca 74 °C.",
+   "Dejá reposar el pollo 15 minutos. En ese rato, revolvé las papas y volvelas al horno para que terminen de dorarse."
+  ],
+  "consejo": "Conviene salar el pollo con anticipación y dejar espacio entre las papas: así la piel y el dorado salen mejor.",
+  "etiquetas": [
+   "pollo",
+   "papas",
+   "clásico"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/receta-deliciosa-pollo-al-horno-papas-crocantes-n1260548",
+  "fecha_fuente": "2026-11-12",
+  "tiempo_coccion_texto": "70 a 85 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/receta-deliciosa-pollo-al-horno-papas-crocantes-n1260548"
+ },
+ {
+  "slug": "lmn-muffins-de-banana-avena-y-nuez",
+  "titulo": "Muffins de banana con avena y nueces",
+  "descripcion": "Muffins sin harina de trigo ni azúcar agregada: la banana madura endulza y la avena hace de harina.",
+  "categoria": "Desayunos y meriendas",
+  "tecnica": "horno",
+  "porciones": 12,
+  "tiempo_coccion_min": 22,
+  "temperatura_c": 180,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "avena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "banana",
+    "nota": "en puré, bien madura (unas 4)",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "bicarbonato de sodio",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "chips de chocolate amargo",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Prendé el horno a 180 °C y poné pirotines en la placa para muffins o aceitala.",
+   "Licuá la avena hasta convertirla en un polvo grueso; puede quedar con algo de textura.",
+   "Agregá la banana pisada, los huevos y los secos (canela, bicarbonato y sal) y procesá hasta obtener una crema pareja.",
+   "Volcá la mezcla en un bol y sumá las nueces y, si te gusta, los chips, revolviendo con una espátula.",
+   "Llená los moldes casi hasta el borde, porque estos muffins crecen poco.",
+   "Horneá de 20 a 25 minutos, hasta que estén firmes y dorados y un palillo salga limpio. Esperá media hora antes de desmoldar."
+  ],
+  "consejo": "Cuanto más manchada esté la cáscara de la banana, más dulces salen. Para celíacos hace falta avena certificada sin TACC.",
+  "etiquetas": [
+   "banana",
+   "avena",
+   "sin azúcar",
+   "sin harina"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/muffins-banana-avena-y-nuez-harina-ni-azucar-agregada-n1261449",
+  "fecha_fuente": "2026-11-19",
+  "tiempo_coccion_texto": "20 a 25 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/muffins-banana-avena-y-nuez-harina-ni-azucar-agregada-n1261449"
+ },
+ {
+  "slug": "lmn-milanesas-de-zucchini-al-horno",
+  "titulo": "Milanesas de zucchini al horno",
+  "descripcion": "Rodajas de zucchini rebozadas con pan rallado y queso, doradas en el horno.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 18,
+  "temperatura_c": 220,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": "grandes y firmes",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los zucchini a lo largo en tiras de 1 cm (o en rodajas redondas, si las querés más chicas), salalas y dejalas 15 minutos para que suelten agua.",
+   "Secalas una por una con papel absorbente: si quedan húmedas, el rebozado no se pega ni se dora igual.",
+   "Batí los huevos con el ajo, el perejil, sal y pimienta. En otro plato mezclá el pan rallado con el queso.",
+   "Pasá cada tira por harina, por huevo y por la mezcla de pan rallado, apretando para que se pegue.",
+   "Acomodalas en una placa aceitada sin que se toquen y rociá con un poco de aceite de oliva.",
+   "Horneá a 220 °C entre 15 y 20 minutos, dándolas vuelta a la mitad, hasta que estén doradas. Servilas con limón."
+  ],
+  "consejo": "Elegí zucchini firmes y no demasiado grandes: los grandes tienen más semillas y la pulpa es menos tierna.",
+  "etiquetas": [
+   "zucchini",
+   "vegetariano",
+   "milanesas"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor (Andrés Morando)",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/milanesas-zucchini-crocantes-y-deliciosas-la-receta-definitiva-el-truco-que-salvan-imperdibles-n1261136",
+  "fecha_fuente": "2026-11-18",
+  "tiempo_coccion_texto": "15 a 20 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/milanesas-zucchini-crocantes-y-deliciosas-la-receta-definitiva-el-truco-que-salvan-imperdibles-n1261136"
+ },
+ {
+  "slug": "lmn-milhojas-de-papa",
+  "titulo": "Milhojas de papa gratinado",
+  "descripcion": "Capas finas de papa con crema, huevo y queso, gratinadas en fuente.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "horno",
+  "porciones": 6,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": 180,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "ml",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "manteca",
+    "nota": "para la fuente",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "hierbas frescas",
+    "nota": "tomillo o romero",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Calentá el horno a 180 °C. Pasá medio diente de ajo por toda la fuente y después untala con manteca.",
+   "Pelá las papas y laminalas bien finitas, de 2 a 3 mm de espesor. No las laves ni las remojes: el almidón es lo que une las capas.",
+   "Batí juntos los huevos y la crema y sazonalos con sal, pimienta y nuez moscada. Conviene pasarse un poco con la sal, porque la papa absorbe mucho.",
+   "Armá una capa de rodajas superpuestas, regala con un poco de la mezcla y sumá hierbas, trocitos de manteca y queso. Repetí hasta usar todas las papas.",
+   "Cubrí la última capa con lo que quedó de la crema y mucho queso. Horneá unos 50 minutos; si se dora muy rápido, tapá con aluminio y destapá los últimos 15.",
+   "Está lista cuando un cuchillo cruza todas las capas sin resistencia. Esperá 10 minutos antes de cortar."
+  ],
+  "consejo": "Sirve de guarnición o, con una ensalada verde, de plato único. Para recalentarla conviene el horno: en el microondas la costra pierde lo crocante.",
+  "etiquetas": [
+   "papa",
+   "gratín",
+   "guarnición"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/milhojas-papa-una-receta-deliciosa-capas-finas-crema-y-queso-gratinado-n1261454",
+  "fecha_fuente": "2026-11-21",
+  "tiempo_coccion_texto": "unos 50 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/milhojas-papa-una-receta-deliciosa-capas-finas-crema-y-queso-gratinado-n1261454"
+ },
+ {
+  "slug": "lmn-tarta-de-choclo",
+  "titulo": "Tarta casera de choclo",
+  "descripcion": "Masa quebrada casera con un relleno cremoso de choclo, cebolla, leche, crema y huevos.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "porciones": 6,
+  "tiempo_coccion_min": 45,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "harina",
+    "nota": "para la masa",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "manteca",
+    "nota": "fría, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "para la masa",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": "fría",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "taza",
+    "nombre": "choclo",
+    "nota": "desgranado, escurrido si es de lata",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grande",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "para el relleno",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la harina con la sal, sumá la manteca y desmenuzá con las yemas de los dedos hasta que parezca arena. Agregá el huevo y el agua fría, uní sin amasar de más y guardá el bollo media hora en la heladera.",
+   "Estirá la masa, forrá el molde de 24 cm y pinchá el fondo con un tenedor. Horneala 10 minutos a 180 °C, hasta que pierda el brillo sin llegar a dorarse.",
+   "Rehogá la cebolla picada en el aceite de oliva hasta que se ponga transparente, sumá el choclo y cociná unos minutos más para que se evapore el líquido.",
+   "Batí la leche con la crema y los huevos. Agregá el salteado tibio, el queso, la nuez moscada, sal y pimienta.",
+   "Poné el relleno encima de la masa y horneá de 30 a 35 minutos a 180 °C, hasta que los bordes estén firmes y el centro apenas tiemble.",
+   "Dejala entibiar 10 minutos antes de cortar."
+  ],
+  "consejo": "Va bien tibia o fría. Si el relleno se pasa de cocción, el huevo se corta y larga líquido.",
+  "etiquetas": [
+   "tarta",
+   "choclo",
+   "vegetariano"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/tarta-choclo-masa-casera-y-relleno-cremoso-n1261452",
+  "fecha_fuente": "2026-11-20",
+  "tiempo_coccion_texto": "10 minutos la masa sola y 30 a 35 con el relleno",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/tarta-choclo-masa-casera-y-relleno-cremoso-n1261452"
+ },
+ {
+  "slug": "lmn-pizza-casera",
+  "titulo": "Pizza casera de masa aireada",
+  "descripcion": "Masa de levadura con una hora de leudado y base precocida con salsa para que quede crocante.",
+  "categoria": "Panes, pizzas y masas",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": 220,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "000",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "ml",
+    "nombre": "agua",
+    "nota": "tibia",
+    "opcional": false
+   },
+   {
+    "cantidad": 5,
+    "unidad": "g",
+    "nombre": "levadura seca",
+    "nota": "o 10 g de levadura fresca",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "azúcar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": "para la masa",
+    "opcional": false
+   },
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "tomate",
+    "nota": "triturado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": "para la salsa",
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": "rallada",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "albahaca",
+    "nota": "hojas frescas, para terminar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceitunas",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "jamón cocido",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "champiñones",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Disolvé la levadura con el azúcar en un poco del agua tibia y esperá unos 10 minutos, hasta que haga espuma.",
+   "Poné la harina con la sal en un bol, hacé un hueco y poné la levadura, el agua que quedó y el aceite. Amasá durante 10 minutos, hasta lograr una masa lisa y elástica.",
+   "Tapala y dejala leudar una hora en un lugar tibio, hasta que duplique su volumen.",
+   "Mientras tanto, salteá el ajo en el aceite, agregá el tomate, el orégano, sal y pimienta y dejala unos 15 minutos a fuego medio, hasta que tome cuerpo.",
+   "Precalentá el horno a 220 °C. Cortá la masa por la mitad, estirala y ubicala en asaderas con aceite o sobre una piedra bien caliente. Cubrila con la salsa y horneá 7 u 8 minutos.",
+   "Retirá las pizzas, cubrilas con mozzarella y los extras que elijas, y volvé al horno entre 10 y 12 minutos, hasta que el queso se funda. Terminá con albahaca y un hilo de aceite."
+  ],
+  "consejo": "Rinde dos pizzas grandes. Con piedra para pizza la base queda más crocante.",
+  "etiquetas": [
+   "pizza",
+   "masa",
+   "levadura"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/pizza-casera-como-lograr-una-masa-aireada-base-crocante-el-horno-casa-n1263468",
+  "fecha_fuente": "2026-12-03",
+  "tiempo_coccion_texto": "7 a 8 minutos la base y 10 a 12 con el queso",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/pizza-casera-como-lograr-una-masa-aireada-base-crocante-el-horno-casa-n1263468"
+ },
+ {
+  "slug": "lmn-habas-salteadas-con-panceta-y-huevo",
+  "titulo": "Habas con panceta y huevo",
+  "descripcion": "Habas frescas peladas, salteadas con panceta y cebolla, con un huevo de yema blanda encima.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "habas",
+    "nota": "frescas, con vaina",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "panceta",
+    "nota": "ahumada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla de verdeo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacá las habas de la vaina, hervilas 2 minutos en agua con sal y pasalas a agua fría. Hacé un corte en la piel de cada grano y presioná para sacarlo.",
+   "Dorá la panceta en una sartén grande y sumá la cebolla picada hasta que se ponga transparente.",
+   "Agregá las habas y salteá de 3 a 4 minutos. Terminá con el verdeo, el jugo de limón y pimienta.",
+   "Prepará los huevos como prefieras (a la plancha, poché o hervidos durante 6 minutos) y servi uno sobre cada porción.",
+   "Poné la sal recién al final: la panceta ya trae bastante."
+  ],
+  "consejo": "Se puede servir también de guarnición o sobre una tostada. No las cocines de más: pierden el verde y la textura.",
+  "etiquetas": [
+   "habas",
+   "panceta",
+   "huevo"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/receta-estacion-habas-salteadas-panceta-y-huevo-n1260546",
+  "fecha_fuente": "2026-11-11",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/receta-estacion-habas-salteadas-panceta-y-huevo-n1260546"
+ },
+ {
+  "slug": "lmn-tarta-de-alcauciles-y-ricota",
+  "titulo": "Tarta de alcauciles y ricota",
+  "descripcion": "Tarta con masa de aceite y relleno de alcauciles, ricota y queso rallado.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 38,
+  "temperatura_c": 190,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "0000",
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "ml",
+    "nombre": "aceite",
+    "nota": "de oliva o girasol",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "ml",
+    "nombre": "agua",
+    "nota": "tibia",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 5,
+    "unidad": "unidad",
+    "nombre": "alcauciles",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "ricota",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la harina con la sal, sumá el aceite y el agua y uní sin amasar de más. Dejá descansar 20 minutos, estirá y forrá un molde de 24 cm aceitado.",
+   "Sacá las hojas duras de los alcauciles, cortá las puntas, pelá los tallos y frotalos con limón. Cocinalos en agua con sal entre 15 y 20 minutos, hasta que se pinchen sin esfuerzo.",
+   "Escurrilos, quitá la pelusa del centro y cortá los corazones (podés dejar algunos en cuartos).",
+   "Rehogá la cebolla. Mezclala con la ricota, los huevos, el queso, los condimentos y los alcauciles.",
+   "Volcá el relleno sobre la masa y horneá a 190 °C de 35 a 40 minutos. Dejala reposar 10 minutos antes de cortar."
+  ],
+  "consejo": "La masa de aceite sirve también como base de otras tartas saladas.",
+  "etiquetas": [
+   "tarta",
+   "alcauciles",
+   "vegetariano"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/tarta-alcauciles-y-queso-masa-casera-una-receta-primavera-facil-cremosa-y-dorada-n1260543",
+  "fecha_fuente": "2026-11-11",
+  "tiempo_coccion_texto": "35 a 40 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/tarta-alcauciles-y-queso-masa-casera-una-receta-primavera-facil-cremosa-y-dorada-n1260543"
+ },
+ {
+  "slug": "lmn-noquis-de-calabaza",
+  "titulo": "Ñoquis de calabaza",
+  "descripcion": "Ñoquis livianos hechos con calabaza asada, que se sirven con manteca y salvia.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": null,
+  "temperatura_c": 200,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "calabaza",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "yema",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 220,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "0000; hasta 280 g si la masa lo pide",
+    "opcional": false
+   },
+   {
+    "cantidad": 80,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 10,
+    "unidad": "hoja",
+    "nombre": "salvia",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nueces",
+    "nota": "picadas",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la calabaza, sacale las semillas y ponela en una placa con el corte hacia abajo y llevala al horno a 200 °C hasta que se ablande.",
+   "Hacé un puré con la pulpa y cocinalo en una sartén con el fuego al mínimo para que se seque. Dejalo entibiar.",
+   "Mezclá el puré con la yema, el queso y los condimentos. Sumá 220 g de harina y solo la que haga falta para poder trabajar la masa, que tiene que quedar tierna.",
+   "Formá rollos, cortá los ñoquis y apoyalos sobre la mesa enharinada.",
+   "Hervilos por tandas y sacalos cuando suban a la superficie.",
+   "Dorá la manteca con la salvia, pasá los ñoquis por la sartén moviéndola con suavidad y servilos con queso y, si querés, nueces."
+  ],
+  "consejo": "La calabaza tiene más agua que la papa: asarla y secar el puré evita tener que agregar harina de más y que los ñoquis queden pesados.",
+  "etiquetas": [
+   "ñoquis",
+   "calabaza",
+   "pasta casera"
+  ],
+  "fuente_visible": "LM Neuquén · El Comedor",
+  "fuente_url": "https://www.lmneuquen.com/el-comedor/noquis-calabaza-caseros-receta-facil-que-queden-livianos-y-no-se-desarmen-al-hervir-n1260553",
+  "fecha_fuente": "2026-11-13",
+  "origen": "web",
+  "origen_ref": "https://www.lmneuquen.com/el-comedor/noquis-calabaza-caseros-receta-facil-que-queden-livianos-y-no-se-desarmen-al-hervir-n1260553"
+ },
+ {
+  "slug": "du-fideos-con-salsa-alfredo",
+  "titulo": "Fideos con salsa Alfredo",
+  "descripcion": "Salsa de manteca, queso y crema que se arma en la sartén con el agua de cocción de los fideos.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "sartén",
+  "porciones": null,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "fideos",
+    "nota": "los que quieras, para acompañar",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": "sin sal",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": "parmesano o reggianito",
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "ml",
+    "nombre": "crema de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": "de la cocción de los fideos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "entero, apenas aplastado",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cociná los fideos en una olla grande con agua salada y, justo antes de escurrirlos, guardá una taza grande del agua de cocción bien caliente.",
+   "En una sartén ancha derretí la manteca a fuego mínimo, sin que tome color. Si querés un toque de ajo, dejá el diente aplastado un minuto y sacalo.",
+   "Sumá la crema y mezclá unos 2 minutos a fuego muy bajo, sin que hierva fuerte. Podés saltear este paso si preferís la versión romana, sin crema.",
+   "Pasá los fideos recién colados a la sartén, apagá el fuego y agregá el queso de a poco, con medio cucharón del agua guardada.",
+   "Revolvé rápido hasta que el queso se derrita y la salsa quede lisa. Si queda espesa, sumá un chorrito más de agua. Terminá con pimienta y nuez moscada."
+  ],
+  "consejo": "El almidón del agua de cocción es lo que une la manteca y el queso en una crema pareja.",
+  "etiquetas": [
+   "pasta",
+   "salsa",
+   "rápido"
+  ],
+  "fuente_visible": "Diario Uno (Mendoza)",
+  "fuente_url": "https://www.diariouno.com.ar/recetas/receta-salsa-alfredo-casera-15-minutos-queda-bien-cremosa-y-grumos-n1623722",
+  "fecha_fuente": "2026-12-08",
+  "tiempo_coccion_texto": "15 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.diariouno.com.ar/recetas/receta-salsa-alfredo-casera-15-minutos-queda-bien-cremosa-y-grumos-n1623722"
+ }
+]

@@ -29,7 +29,7 @@ export default async function FichaReceta({ params }: { params: Params }) {
   const r = await obtenerReceta((await params).slug);
   if (!r) notFound();
   const idVideo = (videos as Record<string, string>)[r.slug];
-  const buscar = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.titulo} freidora de aire`)}`;
+  const buscar = `https://www.youtube.com/results?search_query=${encodeURIComponent(r.tecnica && r.tecnica !== "sin cocción" ? `${r.titulo} ${r.tecnica}` : r.titulo)}`;
   const datos = [
     r.porciones && `${r.porciones} ${r.porciones === 1 ? "porción" : "porciones"}`,
     minutosTexto(r.minutos),
