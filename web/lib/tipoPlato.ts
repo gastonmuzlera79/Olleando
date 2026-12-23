@@ -104,6 +104,18 @@ const VERDURA = "berenjenas?|zucchinis?|lentejas|garbanzos?|calabaza|espinaca|br
 
 const REGLAS: [TipoPlato, RegExp][] = [
   // Casos puntuales que las reglas generales clasifican mal.
+  ["croquetas", /^croquetas de pavo/u],
+  ["legumbres", /^alubias/u],
+  ["arroz", /^bibimbap/u],
+  ["tortas", /^(?:bud[ií]n de pan|avena horneada)/u],
+  ["snacks", /^(?:trufas saladas|vitel ton[eé]|salchichas envueltas|fideos crocantes)/u],
+  ["sandwich", /^(?:arepas?|croque monsieur)/u],
+  ["pastas", /^mac and cheese/u],
+  ["panqueques", /^torrijas/u],
+  ["verduras", /^habas/u],
+  ["frutas", /^dulce de batata/u],
+  ["pan", /^pancitos gratinados/u],
+  ["facturas", /^pastelitos de hojaldre/u],
   ["bebidas", /^(?:caf[eé]|licuados?|smoothies?|chocolatadas?|batidos?|jugos?|limonadas?)(?![\p{L}])/u],
   ["galletitas", /^(?:bocad(?:os|itos) de coco|coquitos|discos de chocolate)/u],
   ["snacks", /^(?:tejas|galletitas saladas|galletitas de cheddar|bizcochitos .*queso|queso y membrillo)/u],
@@ -120,7 +132,7 @@ const REGLAS: [TipoPlato, RegExp][] = [
   ["verduras", /^(?:bifes de soja|br[oó]coli crocante|tofu crocante)/u],
   ["wraps", /^(?:wraps?|tacos?|burritos?|quesadillas?|chimichangas?|shawarmas?|fajitas?)(?![\p{L}])/u],
   ["brochetas", palabras("brochet(?:tes?|as?|itas?)", "pinchos?", "pinchitos?", "kebabs?", "kofta")],
-  ["tostadas", /^(?:tostadas?(?! francesas?)(?![\p{L}])|croque monsieur|bruschettas?|crostinis?)/u],
+  ["tostadas", /^(?:tostadas?(?! francesas?)(?![\p{L}])|bruschettas?|crostinis?)/u],
   ["dips", /^(?:dips?|salsas?|hummus|guacamole|chimichurri|aderezos?|pat[eé]s?|untables?)(?![\p{L}])/u],
   ["granola", palabras("granolas?", "barritas?", "barras de cereal")],
   ["chips", /^(?:chips|pochoclos?(?! de pollo)|totopos|nachos)(?![\p{L}])/u],
