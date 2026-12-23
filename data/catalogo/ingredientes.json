@@ -2699,5 +2699,16 @@
   "plums|dried|uncooked",
   null,
   null
+ ],
+ "morcilla": [
+  "carnes",
+  0,
+  [
+   "morcilla vasca",
+   "chorizo negro"
+  ],
+  "sausage|blood",
+  null,
+  null
  ]
 }

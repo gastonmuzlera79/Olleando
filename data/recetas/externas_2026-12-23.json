@@ -932,5 +932,935 @@
   "tiempo_coccion_texto": "12 a 15 minutos",
   "origen": "web",
   "origen_ref": "https://www.diariouno.com.ar/recetas/scones-limon-la-receta-ideal-y-economica-la-merienda-y-el-mate-n1623825"
+ },
+ {
+  "slug": "pc-pollo-al-horno-con-verduras",
+  "titulo": "Pollo al horno con papas y zanahorias",
+  "descripcion": "Pollo entero con limón y cebolla adentro, cocido sobre una cama de verduras con vino blanco.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 2,
+  "tiempo_coccion_min": 105,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "pollo",
+    "nota": "aproximadamente",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "medianas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "dulce",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "picante",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "taza",
+    "nombre": "jugo de limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la cebolla en cuartos y separá dos. Lavá el limón y pinchalo varias veces con un tenedor.",
+   "Rellená el pollo con el limón y media cebolla.",
+   "Mezclá la pimienta, los dos pimentones, el jugo de limón y un chorro de aceite de oliva, y untá bien todo el pollo.",
+   "Pelá las papas, cortalas en trozos finos, salalas y cocinalas al vapor 5 minutos. Van en el fondo de la asadera.",
+   "Hacé tiras con las zanahorias y con la cebolla restante, sumalas a las papas y regalas con el vino, el agua y un poco de aceite.",
+   "Apoyá el pollo encima, con las pechugas hacia arriba, y llevalo al horno a 180 °C.",
+   "Después de una hora, dalo vuelta con cuidado y seguí 30 a 45 minutos más. Dejalo reposar unos minutos antes de servirlo con las verduras."
+  ],
+  "consejo": "Si el pollo estaba congelado, pasalo a la heladera un buen rato antes de cocinarlo y, al sacarlo del horno, dejalo reposar 10 a 15 minutos.",
+  "etiquetas": [
+   "pollo",
+   "verduras",
+   "horno"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/pollo-al-horno/25024",
+  "fecha_fuente": "2021-12-17",
+  "tiempo_coccion_texto": "1 hora, más 30 a 45 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/pollo-al-horno/25024"
+ },
+ {
+  "slug": "pc-contramuslos-de-pollo-al-horno",
+  "titulo": "Contramuslos de pollo con vino blanco",
+  "descripcion": "Contramuslos sellados en la sartén y terminados al horno sobre una salsa de cebolla, vino y caldo.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 5,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": 180,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "contramuslos con hueso",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grande, en tiras finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "laminados",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "ml",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "ml",
+    "nombre": "caldo",
+    "nota": "de pollo",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "dulce",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "tomillo",
+    "nota": "seco",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Prendé el horno a 180 °C (resistencia arriba y abajo).",
+   "Secá los contramuslos con papel y salpimentalos de los dos lados.",
+   "En una sartén que pueda ir al horno, calentá el aceite fuerte y sellalos con la piel hacia abajo de 4 a 5 minutos sin tocarlos. Girálos y dorá 2 minutos más. Reservalos.",
+   "En esa sartén bajá el fuego, sumá la cebolla y el ajo y cocinalos unos 5 minutos.",
+   "Agregá el pimentón y el tomillo, revolvé y volcá enseguida el vino; esperá 2 minutos a que evapore. Sumá el caldo.",
+   "Apoyá los contramuslos en la salsa dejando la piel a la vista, y horneá de 35 a 40 minutos hasta que la piel se vea bien dorada.",
+   "Dejalos 5 minutos fuera del horno y servilos con perejil."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "vino",
+   "horno"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/contramuslos-de-pollo/44488",
+  "fecha_fuente": "2026-09-04",
+  "tiempo_coccion_texto": "35 a 40 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/contramuslos-de-pollo/44488"
+ },
+ {
+  "slug": "pc-lomo-de-cerdo-al-horno",
+  "titulo": "Lomo de cerdo al horno con mostaza",
+  "descripcion": "Lomo adobado con ajo, mostaza y pimentón, sellado y terminado en el horno con vino y caldo.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "carne de cerdo",
+    "nota": "un trozo de lomo",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picados",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "mostaza",
+    "nota": "tipo Dijon",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "dulce",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "hierbas frescas",
+    "nota": "tomillo, romero",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "caldo",
+    "nota": "de verduras",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "fécula de maíz",
+    "nota": "para espesar la salsa",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá en un bol el ajo, la mostaza, el pimentón, las hierbas, sal, pimienta y 2 cucharadas de aceite, y untá el lomo por todos lados. Si podés, dejalo en la heladera al menos 30 minutos.",
+   "Calentá el aceite que queda en una sartén grande y dorá el lomo por todos sus lados, unos 7 a 10 minutos.",
+   "Pasalo a una fuente, volcá el vino y el caldo en el fondo y cocinalo a 180 °C de 30 a 40 minutos; a la mitad regalo con el líquido que suelta.",
+   "Sacalo, tapalo sin apretar con aluminio y dejalo reposar de 10 a 15 minutos antes de cortar.",
+   "Si la salsa quedó muy líquida, disolvé la fécula en agua helada y hervila junto con el fondo de cocción."
+  ],
+  "consejo": "Un lomo de 1 kg tarda unos 45 a 50 minutos a 180 °C; pasarse de cocción lo seca.",
+  "etiquetas": [
+   "cerdo",
+   "mostaza",
+   "horno"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/lomo-de-cerdo/44769",
+  "fecha_fuente": "2026-10-08",
+  "tiempo_coccion_texto": "30 a 40 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/lomo-de-cerdo/44769"
+ },
+ {
+  "slug": "pc-arrollado-de-papa-y-pollo",
+  "titulo": "Arrollado de papa con pollo y espinaca",
+  "descripcion": "Láminas de papa enrolladas con pollo desmenuzado y salsa blanca de espinaca, gratinadas con pan rallado.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "una pata-muslo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "atado",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "caldo",
+    "nota": "cubito",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "mostaza",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "pizca",
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": "picado, para decorar",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hervi la pata-muslo en agua con el cubito hasta que esté cocida. Dejala enfriar y desmenuzala con las manos.",
+   "Cortá las papas en láminas muy finas, acomodalas superpuestas en una placa aceitada, condimentalas con sal y un poco de aceite, tapá con aluminio y horneá a temperatura media entre 15 y 20 minutos: tienen que ablandarse sin tostarse.",
+   "Lavá y picá la espinaca y cocinala 2 minutos en una sartén tapada. Escurrila bien.",
+   "Sumá la manteca y, cuando se derrita, la harina; revolvé hasta que se tueste apenas. Agregá la leche caliente de a poco, batiendo, hasta que espese, y condimentá con nuez moscada y sal. Dejala enfriar.",
+   "Armá sobre una hoja de aluminio bien grande: acomodá las láminas de papa superpuestas formando un rectángulo. Cubrí con la salsa de espinaca, el pollo y la mostaza.",
+   "Enrollá ayudándote con el aluminio, apretando para que quede compacto, y dejalo 20 minutos en la heladera.",
+   "Espolvoreá con pan rallado y gratiná en horno fuerte durante 10 a 15 minutos, hasta que tome color."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "papa",
+   "pollo",
+   "espinaca"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/arrollado-de-papa/41283",
+  "fecha_fuente": "2025-03-29",
+  "tiempo_coccion_texto": "15 a 20 minutos las papas y 10 a 15 de gratinado",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/arrollado-de-papa/41283"
+ },
+ {
+  "slug": "pc-berenjenas-rellenas-de-carne",
+  "titulo": "Berenjenas rellenas de carne",
+  "descripcion": "Berenjenas cocidas en el microondas, rellenas con carne picada y gratinadas con queso.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": 180,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "berenjena",
+    "nota": "enteras",
+    "opcional": false
+   },
+   {
+    "cantidad": 250,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "un trozo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "salsa de tomate",
+    "nota": "puré de tomate",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "mozzarella",
+    "nota": "para gratinar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las berenjenas a la mitad y hacé cortes en cuadrícula en la pulpa, sin llegar a la cáscara. Ponales sal, pimienta y aceite de oliva.",
+   "Metelas al microondas de a 2 minutos; entre una tanda y otra revisalas y revolvé el centro con un tenedor, hasta que se ablanden pero conserven la forma.",
+   "Sacá la pulpa con una cuchara y guardala aparte: va en el relleno.",
+   "Rehogá en una olla con aceite la cebolla, el morrón y el ajo picados, sumá la carne y movela hasta que cambie de color.",
+   "Agregá pimentón, pimienta, caldo y el puré de tomate, tapá y cociná a fuego bajo 30 a 40 minutos. Dejá enfriar y mezclá con la pulpa.",
+   "Rellená las berenjenas, poné queso por encima y llevalas al horno a 180 °C hasta que se derrita."
+  ],
+  "consejo": "También se puede hacer una versión vegetariana, con arroz yamaní, tomates secos y queso crema en lugar de la carne.",
+  "etiquetas": [
+   "berenjena",
+   "carne picada",
+   "gratinado"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/berenjenas-rellenas/20567",
+  "fecha_fuente": "2019-09-18",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/berenjenas-rellenas/20567"
+ },
+ {
+  "slug": "pc-alubias-con-chorizo",
+  "titulo": "Alubias con chorizo",
+  "descripcion": "Guiso lento de porotos blancos con chorizo, morcilla y panceta, con sofrito de cebolla y pimiento.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": null,
+  "tiempo_coccion_min": 105,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "porotos blancos",
+    "nota": "secos, remojados 12 horas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": "frescos, para guisar",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morcilla",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "panceta",
+    "nota": "en un trozo",
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "verde",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "hoja",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": "dulce",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "La noche anterior poné los porotos en un bol grande y cubrilos con agua fría. Dejalos al menos 12 horas.",
+   "Escurrilos y pasalos a una olla grande con el chorizo, la morcilla, la panceta y el laurel. Cubrí con agua fría por 3 o 4 dedos.",
+   "Llevá a hervor fuerte; cuando rompa, tirá un poco de agua fría para que no se les pele la piel, y bajá el fuego al mínimo. Quitá la espuma si hace falta.",
+   "Aparte, picá la cebolla, el ajo y el morrón y cocinalos a fuego lento con aceite unos 15 minutos.",
+   "Sacá la sartén del fuego, agregá el pimentón, revolvé rápido y sumá un cucharón del caldo de los porotos.",
+   "Pasá el sofrito a la olla y mové la olla con un movimiento suave para no romper los porotos.",
+   "Dejalos a fuego muy bajo como mínimo 90 minutos, hasta que estén tiernos. Salá recién al final, porque el chorizo y la panceta ya traen sal.",
+   "Apagá y dejá reposar 15 o 20 minutos. Servilo bien caliente con el chorizo, la morcilla y la panceta cortados."
+  ],
+  "consejo": "En olla a presión el tiempo baja a unos 20 o 25 minutos.",
+  "etiquetas": [
+   "guiso",
+   "legumbres",
+   "chorizo"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/alubias-con-chorizo/44724",
+  "fecha_fuente": "2026-09-18",
+  "tiempo_coccion_texto": "1 hora 45 minutos, más 12 horas de remojo",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/alubias-con-chorizo/44724"
+ },
+ {
+  "slug": "pc-noquis-de-papa",
+  "titulo": "Ñoquis de papa",
+  "descripcion": "Ñoquis caseros con papa cocida con cáscara, huevo y harina.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": null,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "papa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 300,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": "0000",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Lavá bien las papas y hervilas con cáscara; así absorben menos agua y los ñoquis no se deshacen.",
+   "Cuando se puedan manejar, pelalas todavía tibias y hacé un puré. Condimentalo con sal y pimienta.",
+   "Sumá el huevo batido y casi toda la harina. Dejá un poco para ajustar según cómo venga la masa.",
+   "Uní con las manos sin amasar de más, hasta tener una masa pareja. Agregá la harina que falte solo si todavía se pega.",
+   "Cortá tiras, hacé rollitos y trocitos de 2 a 3 cm. Pasalos por un tenedor enharinado o por una ñoquera y dejalos sobre una placa con harina, separados entre sí.",
+   "Hervilos por tandas en agua con sal. Cuando suben a la superficie, esperá 1 minuto y sacalos."
+  ],
+  "consejo": "Cuanta menos harina uses, más livianos salen. Servilos con salsa o con queso.",
+  "etiquetas": [
+   "ñoquis",
+   "papa",
+   "pasta casera"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/receta-de-gnocchi-o-noquis/12020",
+  "fecha_fuente": "2018-08-16",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/receta-de-gnocchi-o-noquis/12020"
+ },
+ {
+  "slug": "pc-croque-monsieur",
+  "titulo": "Croque monsieur al horno",
+  "descripcion": "Sándwich de jamón y queso cubierto con salsa blanca y gratinado en el horno.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "horno",
+  "porciones": 4,
+  "tiempo_coccion_min": 17,
+  "temperatura_c": 200,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "rebanadas de pan de molde sin corteza",
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "jamón cocido",
+    "nota": "fetas",
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "queso port salut",
+    "nota": "láminas (gruyère o emmental si hay)",
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "manteca",
+    "nota": "blanda, para untar",
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": "para la salsa blanca",
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "harina",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 350,
+    "unidad": "ml",
+    "nombre": "leche",
+    "nota": "entera",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "nuez moscada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cubrí una placa con papel manteca y precalentá el horno bien fuerte, a 200 °C.",
+   "Derretí 30 g de manteca en una cacerola, sumá la harina y cocinala 2 minutos, hasta que apenas se dore. Agregá la leche de a poco, batiendo, y dejá hervir de 5 a 7 minutos hasta que espese. Condimentá con sal, pimienta y nuez moscada.",
+   "Pasá manteca por un solo lado de cada rebanada: ese lado queda para afuera.",
+   "En la cara sin manteca poné queso, dos fetas de jamón y más queso, y cerrá con otra rebanada. Armá así los cuatro sándwiches.",
+   "Acomodalos en la placa, cubrí la parte de arriba con salsa blanca tibia y espolvoreá el queso rallado.",
+   "Horneá de 15 a 18 minutos, hasta que se dore y burbujee. Dejá reposar 2 minutos antes de servir."
+  ],
+  "consejo": "En freidora de aire se gratina a 180 °C en 8 minutos más o menos; conviene mirarlo a los 5.",
+  "etiquetas": [
+   "sándwich",
+   "jamón y queso",
+   "gratinado"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/croque-monsieur/44822",
+  "fecha_fuente": "2026-11-17",
+  "tiempo_coccion_texto": "15 a 18 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/croque-monsieur/44822"
+ },
+ {
+  "slug": "pc-lomo-adobado",
+  "titulo": "Lomo de cerdo adobado",
+  "descripcion": "Lomo marinado 24 horas en ajo, pimentón y vino, cocido al horno o en filetes a la plancha.",
+  "categoria": "Carnes",
+  "tecnica": "horno",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": 180,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "carne de cerdo",
+    "nota": "lomo, en una pieza o en filetes",
+    "opcional": false
+   },
+   {
+    "cantidad": 6,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "pimentón",
+    "nota": "dulce, o una dulce y una picante",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "ml",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 50,
+    "unidad": "ml",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pisá los ajos con un poco de sal en un mortero hasta formar una pasta y mezclala con el pimentón, el orégano, la pimienta, el vino y el vinagre.",
+   "Si usás una pieza, pinchala con un cuchillo en varios lugares. Cubrila con el adobo, tapá y dejala en la heladera al menos 24 horas.",
+   "Pieza entera: horneala 50 minutos a 180 °C; los primeros 30 tapada con aluminio y los últimos 20 sin tapar, bañándola con el adobo.",
+   "Filetes: calentá aceite en una sartén o plancha bien caliente y cociná un par de minutos de cada lado, hasta que se doren sin secarse.",
+   "Servilo enseguida con papas, ensalada o morrones fritos."
+  ],
+  "consejo": "Cuanto más tiempo en el adobo, más sabor. Si usás filetes, fuego fuerte y poco tiempo.",
+  "etiquetas": [
+   "cerdo",
+   "adobo",
+   "marinado"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/lomo-adobado/44759",
+  "fecha_fuente": "2026-10-01",
+  "tiempo_coccion_texto": "50 minutos la pieza entera; 10 a 20 según el método",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/lomo-adobado/44759"
  }
 ]

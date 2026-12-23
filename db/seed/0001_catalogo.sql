@@ -651,4 +651,7 @@ insert into public.sinonimos values ('salvia fresca', '633e364e-abf3-5095-b11a-0
 insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('42329128-af08-519a-a577-a7c5a2fa8928', 'ciruelas pasas', 'frutas', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
 insert into public.sinonimos values ('ciruela pasa', '42329128-af08-519a-a577-a7c5a2fa8928') on conflict do nothing;
 insert into public.sinonimos values ('ciruelas secas', '42329128-af08-519a-a577-a7c5a2fa8928') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('769ff315-02b5-523c-b71a-2dac90f305a4', 'morcilla', 'carnes', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('morcilla vasca', '769ff315-02b5-523c-b71a-2dac90f305a4') on conflict do nothing;
+insert into public.sinonimos values ('chorizo negro', '769ff315-02b5-523c-b71a-2dac90f305a4') on conflict do nothing;
 commit;
