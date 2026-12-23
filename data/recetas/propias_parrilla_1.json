@@ -1,0 +1,1551 @@
+[
+ {
+  "slug": "pa-vacio-a-la-parrilla",
+  "titulo": "Vacío a la parrilla",
+  "descripcion": "Corte jugoso y de cocción pareja, que se hace a fuego medio y con la parte de la grasa hacia abajo al empezar.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 55,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1.5,
+    "unidad": "kg",
+    "nombre": "vacío",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "chimichurri seco",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Sacá la carne de la heladera media hora antes y secala con papel de cocina.",
+   "Prendé la parrilla y esperá a que las brasas estén cubiertas de ceniza clara. La parrilla tiene que estar limpia y caliente.",
+   "Poné el vacío con la grasa hacia abajo y dejalo unos 25 minutos sin moverlo.",
+   "Salalo con sal gruesa, dalo vuelta y cociná del otro lado otros 25 a 30 minutos.",
+   "Retirá, tapá con papel aluminio y dejá reposar 10 minutos. Cortalo en tiras, siempre en contra de la fibra."
+  ],
+  "consejo": "El tiempo depende del grosor y de la altura de la parrilla: pinchalo y, si el jugo sale rosado claro, está a punto.",
+  "etiquetas": [
+   "asado",
+   "vacío",
+   "carne"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-vacio-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-entrana-a-la-parrilla",
+  "titulo": "Entraña a la parrilla",
+  "descripcion": "Corte fino y sabroso que se cocina rápido a fuego fuerte y se sirve con limón.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "entraña",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "en gajos",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Limpiá la entraña de la membrana más gruesa y secala bien.",
+   "Con las brasas bien calientes, poné la carne en la parrilla sin salar.",
+   "Cociná 5 minutos de cada lado. Salá recién al darla vuelta.",
+   "Dejala reposar 5 minutos tapada con aluminio.",
+   "Cortala en porciones, a contrapelo, y servila con limón y pimienta."
+  ],
+  "consejo": "Es un corte que se pasa rápido: si la cocinás de más queda dura y seca.",
+  "etiquetas": [
+   "asado",
+   "entraña"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-entrana-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-tira-de-asado-clasica",
+  "titulo": "Tira de asado clásica",
+  "descripcion": "Costillar en tiras cocido lento, con el calor justo para que la grasa se derrita y la carne quede tierna.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 75,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "kg",
+    "nombre": "tira de asado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pedí la tira cortada en tiras de unos 3 cm de ancho. Sacala de la heladera una hora antes.",
+   "Armá un fuego bajo con brasas parejas y poné la parrilla a unos 20 cm del calor.",
+   "Colocá las tiras con el hueso hacia abajo y dejalas 40 minutos sin tocarlas.",
+   "Salalas, dalas vuelta y cociná otros 30 minutos, hasta que la carne se despegue un poco del hueso.",
+   "Subí las brasas o acercá la parrilla 5 minutos para dorar y servilas enseguida."
+  ],
+  "consejo": "Si la grasa gotea y hace llama, apartá la tira de esa zona: se quema y le pasa gusto amargo.",
+  "etiquetas": [
+   "asado",
+   "tira de asado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-tira-de-asado-clasica",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-bife-de-chorizo-con-manteca-de-hierbas",
+  "titulo": "Bife de chorizo con manteca de hierbas",
+  "descripcion": "Bife grueso sellado a fuego fuerte y terminado con una manteca perfumada con ajo y perejil.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "bife de chorizo",
+    "nota": "de 3 cm de grosor",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": "pomada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "tomillo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la manteca con el ajo, el perejil y el tomillo, formá un cilindro con film y guardalo en la heladera.",
+   "Sacá los bifes 30 minutos antes y secalos.",
+   "Cociná cada bife en parrilla muy caliente 4 minutos de cada lado para punto jugoso.",
+   "Salpimentá recién al retirarlos y dejalos reposar 5 minutos.",
+   "Servilos con una rodaja de manteca encima, que se funde con el calor."
+  ],
+  "consejo": "Para jugoso tiene que quedar rosado en el centro. Para punto medio, sumá 1 a 2 minutos por lado.",
+  "etiquetas": [
+   "bife",
+   "manteca de hierbas"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-bife-de-chorizo-con-manteca-de-hierbas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-ojo-de-bife-con-sal-y-romero",
+  "titulo": "Ojo de bife con sal y romero",
+  "descripcion": "Bife alto cocinado con ramitas de romero que perfuman la carne.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 2,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "bife ancho",
+    "nota": "de 4 cm de grosor",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "rama",
+    "nombre": "romero",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacá los bifes de la heladera 40 minutos antes, secalos y untalos con aceite.",
+   "Calentá bien la parrilla y poné los bifes con las ramas de romero abajo.",
+   "Cociná 5 minutos de cada lado, sin pincharlos.",
+   "Salalos y sacalos cuando estén a punto. Dejalos reposar 8 minutos.",
+   "Cortá en lonjas y servilos con unas hojas de romero y pimienta."
+  ],
+  "consejo": "Con un termómetro, sacalos a 52 °C para jugoso: con el reposo suben unos grados más.",
+  "etiquetas": [
+   "bife",
+   "romero"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-ojo-de-bife-con-sal-y-romero",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-matambre-a-la-parrilla",
+  "titulo": "Matambre a la parrilla",
+  "descripcion": "Corte fino y tierno que se cocina rápido, con un marinado de ajo, orégano y limón.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "matambre vacuno",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá ajo, orégano, jugo de limón, aceite y pimienta. Untá el matambre y dejalo 2 horas en la heladera.",
+   "Calentá la parrilla y cociná el matambre 12 minutos de un lado, hasta que se dore.",
+   "Dalo vuelta y cociná 10 minutos más. Recién salalo.",
+   "Dejalo reposar 5 minutos.",
+   "Cortalo en porciones en contra de la fibra."
+  ],
+  "consejo": "Se puede cocinar enrollado con vegetales, pero así, plano, es más rápido y no se pasa.",
+  "etiquetas": [
+   "matambre",
+   "marinado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-matambre-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-a-la-parrilla-abierto",
+  "titulo": "Pollo a la parrilla abierto",
+  "descripcion": "Pollo entero abierto como libro, cocido a fuego medio con piel crocante y carne tierna.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 60,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "de 1,8 kg, abierto por el lomo",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Abrí el pollo, aplastalo para que quede parejo y secalo con papel.",
+   "Mezclá aceite, pimentón, orégano, ajo, limón, sal y pimienta y untalo por todos lados.",
+   "Cocinalo con la piel hacia arriba a fuego medio, a unos 25 cm de las brasas, 30 minutos.",
+   "Dalo vuelta y cociná otros 30 minutos, hasta que el jugo salga claro.",
+   "Dejalo reposar 10 minutos antes de trozar."
+  ],
+  "consejo": "Un buen truco es poner un peso (una chapa con piedras) encima para que la piel quede pareja y crocante.",
+  "etiquetas": [
+   "pollo",
+   "parrilla"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-a-la-parrilla-abierto",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-muslos-de-pollo-a-la-parrilla-con-limon",
+  "titulo": "Muslos de pollo a la parrilla con limón",
+  "descripcion": "Muslos marinados en limón y ajo, ideales para cocinar a fuego medio.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 45,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "muslos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá el jugo de los limones con el ajo rallado, el aceite, el pimentón y el orégano.",
+   "Marinó los muslos 1 hora (o toda la noche).",
+   "Colocalos en la parrilla con la piel hacia abajo, a fuego medio, 20 minutos.",
+   "Dalos vuelta y cociná 20 a 25 minutos más.",
+   "Pinchá uno: si sale jugo transparente, están listos."
+  ],
+  "consejo": "Salalos recién al ponerlos en la parrilla para que no suelten agua en el marinado.",
+  "etiquetas": [
+   "pollo",
+   "muslos",
+   "limón"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-muslos-de-pollo-a-la-parrilla-con-limon",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-alitas-de-pollo-a-la-parrilla-con-barbacoa",
+  "titulo": "Alitas de pollo a la parrilla con barbacoa",
+  "descripcion": "Alitas cocidas primero a fuego lento y pinceladas con salsa barbacoa hacia el final.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 35,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "alitas de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ajo en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "salsa barbacoa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Secá las alitas y condimentalas con pimentón, ajo en polvo y sal.",
+   "Cocinalas 25 minutos a fuego medio, dándolas vuelta cada tanto.",
+   "Mezclá la barbacoa con la miel y pincelalas por los dos lados.",
+   "Cociná 5 minutos más de cada lado, hasta que la salsa se caramelice.",
+   "Servilas calientes con palitos de apio o zanahoria."
+  ],
+  "consejo": "No pongas la salsa antes de tiempo: el azúcar se quema y queda amarga.",
+  "etiquetas": [
+   "alitas",
+   "barbacoa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-alitas-de-pollo-a-la-parrilla-con-barbacoa",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-chorizo-a-la-parrilla",
+  "titulo": "Chorizo a la parrilla",
+  "descripcion": "Chorizos cocidos a fuego suave para que se cocinen por dentro sin que se revienten.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pan",
+    "nota": "para los choripanes",
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Poné los chorizos en la parrilla a unos 20 cm de las brasas, con fuego bajo.",
+   "Dalos vuelta con pinzas, sin pincharlos, cada 5 minutos.",
+   "Cocinalos 25 a 30 minutos, hasta que estén dorados y firmes.",
+   "Si querés, abrilos al medio (mariposa) y terminalos 3 minutos del lado abierto.",
+   "Servilos solos o en pan con chimichurri."
+  ],
+  "consejo": "Pincharlos hace que se escape la grasa y queden secos.",
+  "etiquetas": [
+   "chorizo",
+   "choripán"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-chorizo-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-choripan-con-chimichurri",
+  "titulo": "Choripán con chimichurri",
+  "descripcion": "El clásico: chorizo abierto en pan crocante con salsa de ajo y perejil.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "chorizo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "tipo pan francés",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "chimichurri seco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "agua",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hidratá el chimichurri con vinagre, agua, aceite y ajo picado. Dejalo reposar 30 minutos.",
+   "Cociná los chorizos en la parrilla 25 minutos a fuego medio.",
+   "Abrí los panes al medio y tostalos 1 minuto en la parrilla.",
+   "Armá cada choripán con un chorizo abierto al medio.",
+   "Cubrilo con chimichurri y comelo caliente."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "choripán",
+   "chorizo",
+   "chimichurri"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-choripan-con-chimichurri",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-morcilla-a-la-parrilla",
+  "titulo": "Morcilla a la parrilla",
+  "descripcion": "Morcilla cocida despacio hasta que la piel se tuesta y el interior queda cremoso.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "morcilla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Poné las morcillas en la parrilla con fuego bajo.",
+   "Dejalas 20 minutos dándolas vuelta cada tanto.",
+   "Cuando la piel se infle y se vea tostada, están listas.",
+   "Cortalas en rodajas y servilas sobre pan."
+  ],
+  "consejo": "Se cocinan solo con calor suave: a fuego fuerte se revientan.",
+  "etiquetas": [
+   "morcilla",
+   "achuras"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-morcilla-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-provoleta-a-la-parrilla",
+  "titulo": "Provoleta a la parrilla",
+  "descripcion": "Queso provolone que se ablanda sobre la parrilla y se come caliente con orégano.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 6,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "provoleta",
+    "nota": "de unos 200 g cada una",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ají molido",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Untá la provoleta con un poco de aceite para que no se pegue.",
+   "Ponela en una plancha de hierro o una sartén sobre la parrilla, a fuego medio.",
+   "Cociná 3 minutos, hasta que se dore y esté blanda.",
+   "Dala vuelta con cuidado y cociná 2 minutos más.",
+   "Servila con orégano, ají molido y pan."
+  ],
+  "consejo": "La plancha o sartén es clave: directo sobre las barras se escurre.",
+  "etiquetas": [
+   "provoleta",
+   "queso"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-provoleta-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-provoleta-con-tomate-y-albahaca",
+  "titulo": "Provoleta con tomate y albahaca",
+  "descripcion": "Provoleta cubierta con rodajas de tomate y hojas de albahaca antes de calentarse.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "provoleta",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 6,
+    "unidad": "hoja",
+    "nombre": "albahaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné la provoleta en la plancha sobre la parrilla.",
+   "Cubrila con rodajas finas de tomate y orégano.",
+   "Tapá con un bol grande de metal y cociná 6 minutos, hasta que se funda.",
+   "Servila con albahaca y un chorrito de aceite."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "provoleta",
+   "tomate"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-provoleta-con-tomate-y-albahaca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-morrones-asados",
+  "titulo": "Morrones asados",
+  "descripcion": "Morrones asados enteros hasta que la piel se ennegrece, pelados y aliñados con ajo y aceite.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Poné los morrones enteros sobre las brasas o la parrilla caliente.",
+   "Dalos vuelta hasta que la piel esté negra en todos los lados, unos 20 minutos.",
+   "Pasalos a un bol, tapalos y dejalos transpirar 10 minutos.",
+   "Pelalos, sacales las semillas y cortalos en tiras.",
+   "Condimentalos con ajo picado, aceite, vinagre, perejil y sal."
+  ],
+  "consejo": "Duran 5 días en la heladera cubiertos con aceite.",
+  "etiquetas": [
+   "morrón",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-morrones-asados",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-berenjenas-asadas-con-ajo-y-perejil",
+  "titulo": "Berenjenas asadas con ajo y perejil",
+  "descripcion": "Berenjenas cortadas al medio y asadas hasta que la pulpa queda cremosa.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 22,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "unidad",
+    "nombre": "berenjena",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las berenjenas al medio, hacé cortes en cruz en la pulpa y pincelalas con aceite.",
+   "Ponelas con la pulpa hacia abajo en la parrilla, a fuego medio.",
+   "Cociná 12 minutos y dalas vuelta, 10 minutos más, hasta que estén blandas.",
+   "Mezclá ajo, perejil, aceite restante y vinagre.",
+   "Salalas y servilas con la salsa por encima."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "berenjena",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-berenjenas-asadas-con-ajo-y-perejil",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-zucchini-a-la-parrilla",
+  "titulo": "Zucchini a la parrilla",
+  "descripcion": "Tiras de zucchini marcadas en la parrilla con hierbas y aceite.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "su jugo",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los zucchini a lo largo en láminas de 1 cm.",
+   "Pincelalos con aceite y condimentalos con orégano, sal y pimienta.",
+   "Cocinalos 3 a 4 minutos de cada lado en la parrilla caliente.",
+   "Servilos con jugo de limón."
+  ],
+  "consejo": "Cortalos del mismo grosor para que se cocinen parejo.",
+  "etiquetas": [
+   "zucchini",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-zucchini-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-choclo-a-la-parrilla-con-manteca",
+  "titulo": "Choclo a la parrilla con manteca",
+  "descripcion": "Choclos asados con su cáscara, que quedan jugosos y con un sabor ahumado.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "choclo",
+    "nota": "con cáscara",
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Sumergí los choclos con cáscara en agua fría 15 minutos.",
+   "Ponelos en la parrilla a fuego medio y cocinalos 20 a 25 minutos, dándolos vuelta.",
+   "Sacales la cáscara y las barbas.",
+   "Untalos con manteca derretida y pimentón.",
+   "Salalos y servilos con limón."
+  ],
+  "consejo": "La cáscara húmeda los cocina al vapor y evita que se resequen.",
+  "etiquetas": [
+   "choclo",
+   "guarnición"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-choclo-a-la-parrilla-con-manteca",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-papas-al-rescoldo",
+  "titulo": "Papas al rescoldo",
+  "descripcion": "Papas envueltas en aluminio y cocidas entre las brasas, que salen suaves por dentro.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "papa",
+    "nota": "medianas",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso fresco",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "ciboulette",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Lavá bien las papas y envolvelas en papel aluminio.",
+   "Enterralas entre las brasas, sin que queden sobre la llama directa.",
+   "Cociná 45 a 60 minutos, dándolas vuelta una vez.",
+   "Pinchá una: tiene que entrar el cuchillo sin resistencia.",
+   "Abrilas y servilas con manteca, sal gruesa y ciboulette."
+  ],
+  "consejo": "El tiempo depende del tamaño: las más chicas se cocinan en 40 minutos.",
+  "etiquetas": [
+   "papa",
+   "rescoldo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-papas-al-rescoldo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-batatas-asadas-con-miel",
+  "titulo": "Batatas asadas con miel",
+  "descripcion": "Batatas cocidas enteras en la parrilla y terminadas con miel y canela.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 45,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "batata",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Envolvé las batatas en aluminio y llevalas a la parrilla a fuego medio.",
+   "Cociná 40 a 50 minutos, hasta que estén blandas.",
+   "Abrilas al medio y pisalas apenas con un tenedor.",
+   "Agregá manteca, miel, canela y una pizca de sal."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "batata",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-batatas-asadas-con-miel",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-champinones-a-la-parrilla",
+  "titulo": "Champiñones a la parrilla",
+  "descripcion": "Champiñones enteros rellenos de ajo y perejil, cocidos hasta dorarse.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "champiñones",
+    "nota": "grandes",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacá el tallo a los champiñones y limpialos con un paño.",
+   "Mezclá aceite, ajo picado, perejil y soja.",
+   "Rellená los sombreros con la mezcla.",
+   "Cocinalos con el sombrero hacia arriba 10 minutos en la parrilla, a fuego medio.",
+   "Servilos calientes."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "champiñones",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-champinones-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-esparragos-a-la-parrilla",
+  "titulo": "Espárragos a la parrilla",
+  "descripcion": "Espárragos finos marcados en la parrilla con aceite de oliva y limón.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 7,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "espárragos",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 30,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la parte dura de los espárragos.",
+   "Aceitalos y condimentalos con sal y pimienta.",
+   "Cocinalos 5 a 6 minutos en la parrilla caliente, dándolos vuelta.",
+   "Servilos con jugo de limón y queso rallado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "espárragos",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-esparragos-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-cebollas-asadas",
+  "titulo": "Cebollas asadas",
+  "descripcion": "Cebollas enteras envueltas en aluminio, que se caramelizan con su propio azúcar.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "medianas",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la punta de las cebollas y envolvelas con su piel en aluminio.",
+   "Cocinalas 40 minutos sobre brasas medias, dándolas vuelta.",
+   "Sacales la piel y cortalas en cuartos.",
+   "Condimentalas con aceite, vinagre y sal."
+  ],
+  "consejo": "Acompañan muy bien carnes rojas.",
+  "etiquetas": [
+   "cebolla",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-cebollas-asadas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-anana-a-la-parrilla-con-canela",
+  "titulo": "Ananá a la parrilla con canela",
+  "descripcion": "Rodajas de ananá doradas en la parrilla, un postre simple y liviano.",
+  "categoria": "Postres",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "ananá",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "azúcar mascabo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "canela",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "helado",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Pelá el ananá y cortalo en rodajas de 1,5 cm.",
+   "Pincelalas con manteca derretida y espolvoreá azúcar y canela.",
+   "Cocinalas 4 minutos de cada lado, hasta que se marquen y caramelicen.",
+   "Servilas solas o con una bocha de helado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "ananá",
+   "postre"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-anana-a-la-parrilla-con-canela",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-bananas-asadas-con-dulce-de-leche",
+  "titulo": "Bananas asadas con dulce de leche",
+  "descripcion": "Bananas con cáscara cocidas en la parrilla y rellenas con dulce de leche.",
+  "categoria": "Postres",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "banana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "dulce de leche",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "maní",
+    "nota": "picado",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "coco rallado",
+    "nota": null,
+    "opcional": true
+   }
+  ],
+  "pasos": [
+   "Hacé un corte a lo largo en cada banana, sin sacarles la cáscara.",
+   "Ponelas en la parrilla a fuego medio, 8 a 10 minutos.",
+   "Cuando la cáscara se oscurezca, abrilas apenas.",
+   "Rellenalas con dulce de leche y maní picado."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "banana",
+   "dulce de leche"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-bananas-asadas-con-dulce-de-leche",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]

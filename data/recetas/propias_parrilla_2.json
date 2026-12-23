@@ -1,0 +1,1488 @@
+[
+ {
+  "slug": "pa-bondiola-a-la-parrilla-con-mostaza-y-miel",
+  "titulo": "Bondiola a la parrilla con mostaza y miel",
+  "descripcion": "Bondiola de cerdo cocida a fuego bajo y glaseada con mostaza y miel al final.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 100,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1.2,
+    "unidad": "kg",
+    "nombre": "bondiola de cerdo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "mostaza",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá mostaza, miel y pimentón. Reservá la mitad.",
+   "Untá la bondiola con la otra mitad y dejala 1 hora.",
+   "Cociná a fuego bajo, a 25 cm de las brasas, 1 hora y 30 minutos, dándola vuelta cada 20 minutos.",
+   "Pincelala con la mezcla reservada los últimos 10 minutos.",
+   "Dejala reposar 10 minutos y cortala en rodajas gruesas."
+  ],
+  "consejo": "Es un corte que aguanta la cocción lenta: no la apures con fuego fuerte.",
+  "etiquetas": [
+   "bondiola",
+   "cerdo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-bondiola-a-la-parrilla-con-mostaza-y-miel",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-costillitas-de-cerdo-a-la-parrilla-con-barbacoa",
+  "titulo": "Costillitas de cerdo a la parrilla con barbacoa",
+  "descripcion": "Costillitas cocidas lentamente y laqueadas con salsa barbacoa.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 65,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "kg",
+    "nombre": "costillitas de cerdo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ajo en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "salsa barbacoa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Condimentá las costillitas con pimentón, ajo en polvo y sal. Dejalas 30 minutos.",
+   "Cociná a fuego bajo con las costillas hacia abajo, 50 minutos, dándolas vuelta cada 15.",
+   "Mezclá la barbacoa con la miel y pincelalas.",
+   "Cociná 10 minutos más, pincelando dos veces, hasta que queden brillantes.",
+   "Cortá entre los huesos y servilas calientes."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "costillitas",
+   "barbacoa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-costillitas-de-cerdo-a-la-parrilla-con-barbacoa",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-carre-de-cerdo-a-la-parrilla-con-manzana",
+  "titulo": "Carré de cerdo a la parrilla con manzana",
+  "descripcion": "Carré de cerdo marcado en la parrilla y servido con manzana asada.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 45,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "carré de cerdo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "manzana",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "mostaza",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "romero",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Untá el carré con mostaza, aceite, romero, sal y pimienta.",
+   "Cocinalo a fuego medio, 25 minutos de un lado y 20 del otro.",
+   "Cortá las manzanas en gajos y asalas 4 minutos de cada lado.",
+   "Dejá reposar la carne 10 minutos.",
+   "Cortala en rodajas y servila con las manzanas."
+  ],
+  "consejo": "Está listo cuando el jugo sale claro; no hace falta que quede seco.",
+  "etiquetas": [
+   "cerdo",
+   "manzana"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-carre-de-cerdo-a-la-parrilla-con-manzana",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-lomo-a-la-parrilla-con-pimienta",
+  "titulo": "Lomo a la parrilla con pimienta",
+  "descripcion": "Lomo entero sellado a fuego fuerte y terminado con calor indirecto.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 30,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "lomo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "pimienta",
+    "nota": "en grano, molida gruesa",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Sacá el lomo de la heladera 40 minutos antes y secalo.",
+   "Untalo con aceite y cubrilo con pimienta.",
+   "Sellalo 3 minutos por cada lado sobre fuego fuerte.",
+   "Llevalo a una zona más fresca y cociná tapado 15 a 20 minutos.",
+   "Salalo, dejalo reposar 10 minutos y cortalo en medallones."
+  ],
+  "consejo": "Con un termómetro, retiralo a 52 °C para punto jugoso.",
+  "etiquetas": [
+   "lomo",
+   "gourmet"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-lomo-a-la-parrilla-con-pimienta",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-lomo-a-la-parrilla-relleno-de-espinaca-y-queso",
+  "titulo": "Lomo a la parrilla relleno de espinaca y queso",
+  "descripcion": "Lomo abierto, relleno con espinaca y queso fresco, atado y cocido a calor medio.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 40,
+  "temperatura_c": null,
+  "dificultad": "difícil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "lomo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "queso fresco",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Abrí el lomo como libro y aplastalo apenas.",
+   "Salteá la espinaca con el ajo y el aceite, escurrila y dejala enfriar.",
+   "Poné la espinaca y el queso en tiras sobre la carne, enrollá y atá con hilo.",
+   "Cocinalo a fuego medio 35 a 40 minutos, dándolo vuelta cada 10.",
+   "Dejalo reposar 10 minutos y cortalo en rodajas."
+  ],
+  "consejo": "Atá bien el rollo: si queda flojo, el queso se escapa.",
+  "etiquetas": [
+   "lomo",
+   "relleno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-lomo-a-la-parrilla-relleno-de-espinaca-y-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pechuga-de-pollo-a-la-parrilla-con-hierbas",
+  "titulo": "Pechuga de pollo a la parrilla con hierbas",
+  "descripcion": "Pechugas marinadas en aceite y hierbas, cocidas rápido para que queden jugosas.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "tomillo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Aplastá las pechugas para que tengan grosor parejo.",
+   "Marinalas con aceite, hierbas, limón, sal y pimienta durante 30 minutos.",
+   "Cocinalas 6 a 7 minutos de cada lado en la parrilla caliente.",
+   "Sacalas cuando el centro ya no esté rosado.",
+   "Dejalas 5 minutos antes de cortarlas."
+  ],
+  "consejo": "Si las pechugas son gruesas, cortalas al medio como un libro para que no se sequen.",
+  "etiquetas": [
+   "pollo",
+   "pechuga",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pechuga-de-pollo-a-la-parrilla-con-hierbas",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pinchos-de-pollo-y-morron",
+  "titulo": "Pinchos de pollo y morrón",
+  "descripcion": "Brochetas de pollo marinado con tacos de morrón y cebolla.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá el pollo, el morrón y la cebolla en cubos parejos.",
+   "Marinó el pollo con aceite, pimentón, orégano, sal y pimienta 30 minutos.",
+   "Armá los pinchos alternando pollo y verduras.",
+   "Cocinalos 12 a 15 minutos en la parrilla, dándolos vuelta.",
+   "Servilos con arroz o ensalada."
+  ],
+  "consejo": "Si usás palitos de madera, remojalos 20 minutos para que no se quemen.",
+  "etiquetas": [
+   "brochetas",
+   "pollo"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pinchos-de-pollo-y-morron",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pinchos-de-carne-con-cebolla-y-tomate",
+  "titulo": "Pinchos de carne con cebolla y tomate",
+  "descripcion": "Cubos de carne con cebolla y tomates en brochetas.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 14,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 700,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "cuadril o peceto, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 8,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "cherry",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Marinó los cubos de carne con aceite, orégano, sal y pimienta 1 hora.",
+   "Cortá la cebolla en gajos gruesos.",
+   "Armá las brochetas alternando carne, cebolla y tomate.",
+   "Cocinalas 12 minutos en parrilla caliente, dándolas vuelta.",
+   "Servilas enseguida."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "brochetas",
+   "carne"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pinchos-de-carne-con-cebolla-y-tomate",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-brochetas-de-cerdo-con-anana",
+  "titulo": "Brochetas de cerdo con ananá",
+  "descripcion": "Cubos de cerdo y ananá, con un glaseado agridulce de soja y miel.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 16,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne de cerdo",
+    "nota": "bondiola o carré, en cubos",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "ananá",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "miel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá soja, miel, jengibre y aceite.",
+   "Marinó el cerdo en esta mezcla 1 hora.",
+   "Cortá el ananá en cubos y armá los pinchos alternando.",
+   "Cocinalos 15 minutos, dándolos vuelta y pincelándolos con la marinada.",
+   "Servilos calientes."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "brochetas",
+   "cerdo",
+   "ananá"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-brochetas-de-cerdo-con-anana",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-salmon-a-la-parrilla-con-limon-y-eneldo",
+  "titulo": "Salmón a la parrilla con limón y eneldo",
+  "descripcion": "Filet de salmón cocido sobre papel aluminio, con una salsa simple de limón y eneldo.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "salmón",
+    "nota": "filetes con piel",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "eneldo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Secá los filetes y pincelalos con aceite.",
+   "Cocinalos con la piel hacia abajo en la parrilla caliente, 6 minutos.",
+   "Dalos vuelta con cuidado y cociná 3 minutos más.",
+   "Salpimentá y agregá el jugo de limón y el eneldo.",
+   "Servilos enseguida."
+  ],
+  "consejo": "Si se pega a la parrilla, usá una plancha de hierro o una hoja de aluminio aceitada.",
+  "etiquetas": [
+   "salmón",
+   "pescado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-salmon-a-la-parrilla-con-limon-y-eneldo",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-trucha-a-la-parrilla-con-almendras",
+  "titulo": "Trucha a la parrilla con almendras",
+  "descripcion": "Trucha entera abierta, cocida con ajo y limón y terminada con almendras tostadas.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 2,
+  "tiempo_coccion_min": 16,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "trucha",
+    "nota": "enteras, de 350 g",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 40,
+    "unidad": "g",
+    "nombre": "almendras",
+    "nota": "laminadas",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Limpiá las truchas y secalas. Rellenalas con rodajas de limón y ajo.",
+   "Untalas con aceite, sal y pimienta.",
+   "Cocinalas 8 minutos de cada lado en una parrilla aceitada.",
+   "Tostá las almendras en una sartén seca.",
+   "Servilas con las almendras por encima."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "trucha",
+   "pescado"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-trucha-a-la-parrilla-con-almendras",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-merluza-a-la-parrilla-en-papel-aluminio",
+  "titulo": "Merluza a la parrilla en papel aluminio",
+  "descripcion": "Filetes de merluza con verduras, cocidos en paquetes sobre la parrilla.",
+  "categoria": "Comidas fit",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 15,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "merluza",
+    "nota": "filetes",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá las verduras en rodajas finas.",
+   "Poné cada filete sobre una hoja de aluminio con las verduras, aceite, sal y pimienta.",
+   "Cerrá los paquetes bien.",
+   "Cocinalos sobre la parrilla 15 minutos a fuego medio.",
+   "Abrilos con cuidado y servilos con limón."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "merluza",
+   "pescado",
+   "fit"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-merluza-a-la-parrilla-en-papel-aluminio",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-calamares-a-la-parrilla-con-ajo-y-perejil",
+  "titulo": "Calamares a la parrilla con ajo y perejil",
+  "descripcion": "Calamares enteros cocidos muy rápido, para que no queden gomosos.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 6,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "calamar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Limpiá los calamares y secalos muy bien.",
+   "Aceitalos con sal y pimienta.",
+   "Cocinalos 2 a 3 minutos de cada lado en la parrilla muy caliente.",
+   "Mezclá ajo, perejil, aceite y jugo de limón.",
+   "Servilos con esa salsa por encima."
+  ],
+  "consejo": "Más de 5 minutos de cocción y se ponen duros.",
+  "etiquetas": [
+   "calamar",
+   "mariscos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-calamares-a-la-parrilla-con-ajo-y-perejil",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-mariscos-a-la-parrilla",
+  "titulo": "Mariscos a la parrilla",
+  "descripcion": "Variedad de mariscos cocidos con manteca de ajo.",
+  "categoria": "Gourmet",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "mariscos",
+    "nota": "mejillones, langostinos o vieiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 60,
+    "unidad": "g",
+    "nombre": "manteca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "perejil",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Limpiá los mariscos y secalos.",
+   "Derretí la manteca con el ajo picado y el perejil.",
+   "Cocinalos en la parrilla 3 a 4 minutos de cada lado hasta que cambien de color.",
+   "Pincelalos con la manteca.",
+   "Servilos con limón."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "mariscos"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-mariscos-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-cordero-a-la-parrilla-con-romero",
+  "titulo": "Cordero a la parrilla con romero",
+  "descripcion": "Costillar de cordero cocido lento con ajo y romero.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 6,
+  "tiempo_coccion_min": 95,
+  "temperatura_c": null,
+  "dificultad": "difícil",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "kg",
+    "nombre": "cordero",
+    "nota": "costillar",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "rama",
+    "nombre": "romero",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Pinchá la carne y metele láminas de ajo.",
+   "Untala con aceite y romero.",
+   "Cocinala a fuego muy bajo, con las costillas hacia abajo, 1 hora y 15 minutos.",
+   "Dala vuelta y cociná 20 minutos más.",
+   "Salala y dejala reposar 10 minutos."
+  ],
+  "consejo": "Es de cocción lenta: cuanto más bajo el fuego, más tierno sale.",
+  "etiquetas": [
+   "cordero"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-cordero-a-la-parrilla-con-romero",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pollo-a-la-parrilla-con-salsa-criolla",
+  "titulo": "Pollo a la parrilla con salsa criolla",
+  "descripcion": "Presas de pollo cocidas con su piel crocante, servidas con salsa criolla fresca.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 50,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "pollo",
+    "nota": "trozado en presas",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "pimentón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "salsa criolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Condimentá las presas con aceite, pimentón, orégano, sal y pimienta.",
+   "Cocinalas con la piel hacia abajo 25 minutos a fuego medio.",
+   "Dalas vuelta y cociná otros 25 minutos.",
+   "Servilas con salsa criolla."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "salsa criolla"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pollo-a-la-parrilla-con-salsa-criolla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-costillar-al-asador",
+  "titulo": "Costillar al asador",
+  "descripcion": "Costillar entero con sal gruesa, cocinado muy despacio.",
+  "categoria": "Carnes",
+  "tecnica": "parrilla",
+  "porciones": 8,
+  "tiempo_coccion_min": 130,
+  "temperatura_c": null,
+  "dificultad": "difícil",
+  "ingredientes": [
+   {
+    "cantidad": 3,
+    "unidad": "kg",
+    "nombre": "tira de asado",
+    "nota": "costillar entero",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal gruesa",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Armá un fuego bajo, con brasas a buena distancia.",
+   "Poné el costillar con los huesos hacia el fuego.",
+   "Cocinalo 1 hora y 30 minutos, tapándolo con aluminio si se dora muy rápido.",
+   "Dalo vuelta y cociná 40 minutos más.",
+   "Salalo y cortalo entre los huesos."
+  ],
+  "consejo": "Para un fuego de más de 2 horas conviene tener una segunda tanda de brasas lista.",
+  "etiquetas": [
+   "asado",
+   "costillar"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-costillar-al-asador",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-pamplona-de-pollo-a-la-parrilla",
+  "titulo": "Pamplona de pollo a la parrilla",
+  "descripcion": "Pechuga rellena de jamón y queso, enrollada y atada.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "pechuga de pollo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "jamón cocido",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Abrí las pechugas como libro y aplastalas.",
+   "Poné jamón y queso en cada una y enrollá.",
+   "Atalas con hilo y untalas con aceite, orégano, sal y pimienta.",
+   "Cocinalas 10 minutos de cada lado a fuego medio.",
+   "Dejalas reposar y cortalas en rodajas."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pollo",
+   "relleno"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-pamplona-de-pollo-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-hamburguesas-caseras-a-la-parrilla",
+  "titulo": "Hamburguesas caseras a la parrilla",
+  "descripcion": "Medallones jugosos hechos con carne picada, cocinados a la parrilla.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 600,
+    "unidad": "g",
+    "nombre": "carne picada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "ajo en polvo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": "de hamburguesa",
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "feta",
+    "nombre": "queso cheddar",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "hoja",
+    "nombre": "lechuga",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá la carne con el huevo, el pan rallado, el ajo en polvo, sal y pimienta.",
+   "Armá 4 medallones y apretalos al medio con el dedo.",
+   "Cocinalos 5 minutos de cada lado; poné el queso al final.",
+   "Tostá los panes y armá las hamburguesas con tomate y lechuga."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "hamburguesa"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-hamburguesas-caseras-a-la-parrilla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-panchos-a-la-parrilla-con-cebolla",
+  "titulo": "Panchos a la parrilla con cebolla",
+  "descripcion": "Salchichas asadas con cebolla caramelizada en pan de pancho.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 12,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "salchicha",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 6,
+    "unidad": "unidad",
+    "nombre": "pan de pancho",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "mostaza",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá la cebolla en rodajas y cocinala en una plancha con aceite hasta que se dore.",
+   "Cociná las salchichas en la parrilla 8 a 10 minutos, dándolas vuelta.",
+   "Tostá apenas los panes.",
+   "Armá los panchos con cebolla y mostaza."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "panchos",
+   "salchicha"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-panchos-a-la-parrilla-con-cebolla",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-sandwich-de-bondiola-desmenuzada",
+  "titulo": "Sándwich de bondiola desmenuzada",
+  "descripcion": "Bondiola cocida y desmenuzada en pan con salsa barbacoa.",
+  "categoria": "Snacks y picadas",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 130,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "kg",
+    "nombre": "bondiola de cerdo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "salsa barbacoa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "pan",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.25,
+    "unidad": "unidad",
+    "nombre": "repollo",
+    "nota": "en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "mayonesa",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cociná la bondiola a fuego bajo 2 horas, tapada con aluminio.",
+   "Desmenuzala con dos tenedores y mezclala con la salsa barbacoa.",
+   "Mezclá el repollo con la mayonesa.",
+   "Armá los sándwiches con la carne y el repollo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "bondiola",
+   "sándwich"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-sandwich-de-bondiola-desmenuzada",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ },
+ {
+  "slug": "pa-tomates-a-la-parrilla-con-queso",
+  "titulo": "Tomates a la parrilla con queso",
+  "descripcion": "Tomates cortados al medio, cubiertos de queso y orégano y gratinados en la parrilla.",
+  "categoria": "Verduras y guarniciones",
+  "tecnica": "parrilla",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "ingredientes": [
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Cortá los tomates al medio.",
+   "Cubrilos con queso, orégano, aceite, sal y pimienta.",
+   "Cocinalos con tapa 8 a 10 minutos, a fuego medio.",
+   "Servilos enseguida."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "tomate",
+   "vegetariano"
+  ],
+  "origen": "ia",
+  "origen_ref": "propia-pa-tomates-a-la-parrilla-con-queso",
+  "fuente_visible": "Receta clásica reescrita por Olleando"
+ }
+]
