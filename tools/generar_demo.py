@@ -35,6 +35,7 @@ def main():
         for n, f in sorted(cat.items())
     ]
     recetas = []
+    ALT = json.loads((RAIZ / "data/aparatos_alternativos.json").read_text(encoding="utf-8"))
     for f in sorted((RAIZ / "data/recetas").glob("*.json")):
         for r in json.loads(f.read_text(encoding="utf-8")):
             nut, estimada = nutricion_receta(r, cat, idx, nutri)
@@ -44,6 +45,7 @@ def main():
                 "descripcion": r["descripcion"],
                 "categoria": r.get("categoria"),
                 "tecnica": r.get("tecnica"),
+                "aparatosAlt": ALT.get(r["slug"], []),
                 "porciones": r.get("porciones"),
                 "minutos": r.get("tiempo_coccion_min"),
                 "temperatura": r.get("temperatura_c"),

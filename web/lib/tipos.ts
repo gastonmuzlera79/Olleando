@@ -27,6 +27,8 @@ export type RecetaResumen = {
 
 export type Receta = RecetaResumen & {
   tecnica: string | null;
+  /** Otros aparatos con los que también sale (los tiempos de la ficha son los del principal). */
+  aparatosAlt: string[];
   porciones: number | null;
   temperatura: number | null;
   consejo: string | null;

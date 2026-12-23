@@ -129,6 +129,7 @@ def main():
 
     out = ["-- Generado por tools/generar_seed.py. No editar a mano.", "begin;"]
     total, con_nutri = 0, 0
+    ALT = json.loads((RAIZ / "data/aparatos_alternativos.json").read_text(encoding="utf-8"))
     for f in sorted((RAIZ / "data/recetas").glob("*.json")):
         for r in json.loads(f.read_text(encoding="utf-8")):
             total += 1
@@ -140,11 +141,11 @@ def main():
             if nut["kcal"] is not None:
                 con_nutri += 1
             out.append(
-                "insert into public.recetas (id, slug, titulo, descripcion, categoria, tecnica, porciones, "
+                "insert into public.recetas (id, slug, titulo, descripcion, categoria, tecnica, aparatos_alt, porciones, "
                 "tiempo_coccion_min, temperatura_c, dificultad, consejo, etiquetas, estado, origen, origen_ref, "
                 "fuente_visible, kcal_porcion, proteinas_porcion, grasas_porcion, carbohidratos_porcion, nutricion_estimada) values ("
                 + ", ".join([lit(str(rid)), lit(r["slug"]), lit(r["titulo"]), lit(r["descripcion"]), lit(r.get("categoria")),
-                             lit(r.get("tecnica")), lit(r.get("porciones")), lit(r.get("tiempo_coccion_min")),
+                             lit(r.get("tecnica")), arr(ALT.get(r["slug"], [])), lit(r.get("porciones")), lit(r.get("tiempo_coccion_min")),
                              lit(r.get("temperatura_c")), lit(r["dificultad"]), lit(r.get("consejo")), arr(r.get("etiquetas", [])),
                              "'publicada'", lit(r.get("origen", "recetario")), lit(r["origen_ref"]), lit(r.get("fuente_visible")),
                              lit(nut["kcal"]), lit(nut["proteinas"]), lit(nut["grasas"]), lit(nut["carbohidratos"]),
@@ -156,6 +157,9 @@ def main():
                                         lit(cant), lit(unidad), lit(nota), lit(opc)]) + ") on conflict do nothing;")
             for orden, paso in enumerate(r["pasos"], 1):
                 out.append(f"insert into public.receta_pasos values ({lit(str(rid))}, {orden}, {lit(paso)}) on conflict do nothing;")
+    # Las recetas que ya estaban cargadas no se reinsertan (on conflict do nothing): se les actualiza el campo.
+    for slug_, apar in sorted(ALT.items()):
+        out.append(f"update public.recetas set aparatos_alt = {arr(apar)} where slug = {lit(slug_)};")
     out.append("commit;")
     (RAIZ / "db/seed/0002_recetario.sql").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"Catálogo: {len(cat)} ingredientes. Recetario: {total} recetas, {con_nutri} con nutrición.")
