@@ -2732,5 +2732,36 @@
   "sauce|chili",
   null,
   null
+ ],
+ "cebolla morada": [
+  "verduras",
+  0,
+  [
+   "cebolla colorada"
+  ],
+  "onions|red",
+  110,
+  null
+ ],
+ "ají amarillo": [
+  "condimentos y especias",
+  0,
+  [
+   "ají amarillo peruano",
+   "ají escabeche"
+  ],
+  "peppers|chili",
+  null,
+  null
+ ],
+ "salsa de ostras": [
+  "salsas y aderezos",
+  0,
+  [
+   "salsa ostra"
+  ],
+  "sauce|oyster",
+  null,
+  null
  ]
 }

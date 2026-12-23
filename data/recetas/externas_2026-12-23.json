@@ -2761,5 +2761,838 @@
   "fuente_visible": "Instagram · @ailutokman",
   "fuente_url": "https://www.instagram.com/p/DXDCdkeibl9/",
   "origen_ref": "https://www.instagram.com/p/DXDCdkeibl9/"
+ },
+ {
+  "slug": "pc-fideos-con-tuco",
+  "titulo": "Fideos con tuco y carne",
+  "descripcion": "Salsa de tomate con carne cocida despacio, para tallarines o fideos secos.",
+  "categoria": "Carnes",
+  "tecnica": "olla",
+  "porciones": 4,
+  "tiempo_coccion_min": 60,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "tallarines o secos",
+    "opcional": false
+   },
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "roast beef, osobuco o paleta, en trozos o picada",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "salsa de tomate",
+    "nota": "botella de tomates triturados",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "grande",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "vaso",
+    "nombre": "vino tinto",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "hoja",
+    "nombre": "laurel",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "queso rallado",
+    "nota": "para servir",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "En una olla grande dorá la carne con un poco de aceite a fuego fuerte y sacala.",
+   "En la misma olla, sin lavarla, rehogá la cebolla, el ajo y el morrón picados con una pizca de sal hasta que ablanden.",
+   "Devolvé la carne, volcá el vino y dejalo reducir.",
+   "Sumá el tomate, el laurel, sal y pimienta, tapá y cociná a fuego bajo como mínimo una hora. Apagá y dejá reposar.",
+   "Hervi los fideos al dente en agua con sal, mezclalos con el tuco y servilos con queso rallado."
+  ],
+  "consejo": "Se puede hacer el día anterior y mejora; congelado aguanta hasta 3 meses. No le pongas aceite al agua de los fideos.",
+  "etiquetas": [
+   "pasta",
+   "salsa",
+   "carne"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/fideos-con-tuco/41149",
+  "fecha_fuente": "2025-03-28",
+  "tiempo_coccion_texto": "1 hora como mínimo",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/fideos-con-tuco/41149"
+ },
+ {
+  "slug": "pc-lomo-saltado",
+  "titulo": "Lomo saltado",
+  "descripcion": "Tiras de lomo salteadas a fuego fuerte con cebolla, tomate y ají, con salsa de soja y papas fritas.",
+  "categoria": "Carnes",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "lomo o cuadril, en tiras gruesas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "morada grande, en gajos",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": "perita, en gajos",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "ají amarillo",
+    "nota": "sin semillas, en tiras",
+    "opcional": true
+   },
+   {
+    "cantidad": 4,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "vinagre",
+    "nota": "de vino tinto",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "salsa de ostras",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharadita",
+    "nombre": "jengibre",
+    "nota": "fresco, rallado",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "puñado",
+    "nombre": "cilantro",
+    "nota": "o perejil",
+    "opcional": false
+   },
+   {
+    "cantidad": 500,
+    "unidad": "g",
+    "nombre": "papa",
+    "nota": "fritas, para acompañar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "arroz",
+    "nota": "blanco, para acompañar",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Condimentá la carne con sal y pimienta.",
+   "Mezclá la soja, el vinagre, la salsa de ostras y el jengibre.",
+   "Calentá bien una sartén grande o un wok, agregá aceite y sellá la carne por tandas, 1 o 2 minutos de cada lado. Reservala.",
+   "En la misma sartén saltá la cebolla y el ají 2 o 3 minutos sin dejar de mover: tienen que quedar firmes.",
+   "Volvé a poner la carne, sumá el tomate y volcá la mezcla de soja por los bordes. Saltá 1 o 2 minutos más.",
+   "Apagá el fuego, agregá las papas fritas y el cilantro y serví enseguida con arroz."
+  ],
+  "consejo": "Si querés las papas crocantes, servilas al costado en vez de mezclarlas.",
+  "etiquetas": [
+   "carne",
+   "salteado",
+   "peruano"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/receta-de-lomo-saltado/42753",
+  "fecha_fuente": "2025-09-08",
+  "tiempo_coccion_texto": "unos 10 minutos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/receta-de-lomo-saltado/42753"
+ },
+ {
+  "slug": "pc-chuleta-de-cerdo-a-la-sarten",
+  "titulo": "Chuleta de cerdo a la sartén",
+  "descripcion": "Chuletas de 2 cm selladas en sartén con ajo y romero.",
+  "categoria": "Carnes",
+  "tecnica": "sartén",
+  "porciones": 2,
+  "tiempo_coccion_min": 8,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "carne de cerdo",
+    "nota": "chuletas de unos 2 cm de espesor",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": "aplastados",
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "rama",
+    "nombre": "romero",
+    "nota": "fresco",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Dejá que las chuletas pierdan el frío de la heladera unos 15 minutos y secalas con papel de cocina.",
+   "Pintalas con aceite y salpimentalas recién antes de cocinar.",
+   "Con la sartén bien caliente, ponelas sin moverlas de 3 a 4 minutos, hasta que se forme costra.",
+   "Dalas vuelta, sumá el ajo y el romero y cociná otros 3 o 4 minutos. En el último minuto incliná la sartén y bañalas con el aceite aromático.",
+   "Pasalas a un plato, tapalas apenas con aluminio y dejalas reposar de 3 a 5 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "cerdo",
+   "rápido",
+   "sartén"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/chuleta-de-cerdo/42998",
+  "fecha_fuente": "2025-09-28",
+  "tiempo_coccion_texto": "3 a 4 minutos por lado",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/chuleta-de-cerdo/42998"
+ },
+ {
+  "slug": "pc-hamburguesas-de-arroz-y-lentejas",
+  "titulo": "Hamburguesas de arroz y lentejas",
+  "descripcion": "Hamburguesas vegetarianas de arroz y lentejas cocidas, rebozadas en pan rallado.",
+  "categoria": "Comidas fit",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "cocido, bien blando",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "lentejas",
+    "nota": "cocidas",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "queso rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "un trozo",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "pan rallado",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Mezclá el arroz con las lentejas aplastándolos un poco.",
+   "Sumá la cebolla, el ajo y el morrón picados, sal y pimienta.",
+   "Agregá el huevo y el queso: la masa queda algo pastosa.",
+   "Formá unas 8 hamburguesas y pasalas rápido por pan rallado, sin apretar.",
+   "Cocinalas en una sartén con un poco de aceite hasta que se doren de los dos lados. Van en pan o solas, como una milanesa."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "vegetariano",
+   "lentejas",
+   "arroz"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/hamburguesas-de-arroz-y-lentejas/2486",
+  "fecha_fuente": "2014-06-16",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/hamburguesas-de-arroz-y-lentejas/2486"
+ },
+ {
+  "slug": "pc-arroz-con-atun",
+  "titulo": "Ensalada de arroz con atún",
+  "descripcion": "Arroz frío con atún, huevo duro, choclo, arvejas y morrón.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "olla",
+  "porciones": 2,
+  "tiempo_coccion_min": 10,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 1,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "cocido",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "lata",
+    "nombre": "atún",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "duros",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "choclo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "taza",
+    "nombre": "arvejas",
+    "nota": "cocidas",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "mayonesa",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "limón",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Si el arroz no está hecho, cocinalo en abundante agua salada hasta que quede blando y desgranado; escurrilo y esperá a que entibie.",
+   "Hervi los huevos 10 minutos, enfrialos, pelalos y picalos.",
+   "Mezclá el arroz con el atún escurrido y desmenuzado.",
+   "Incorporá suavemente el choclo, las arvejas, los huevos y el morrón en cubos.",
+   "Aderezá con mayonesa, o con aceite de oliva y limón, y salpimentá. Dejalo unos minutos en la heladera antes de servir."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "arroz",
+   "atún",
+   "ensalada",
+   "económico"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/arroz-con-atun/42189",
+  "fecha_fuente": "2025-06-19",
+  "tiempo_coccion_texto": "10 minutos los huevos",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/arroz-con-atun/42189"
+ },
+ {
+  "slug": "pc-ensalada-de-porotos-blancos",
+  "titulo": "Ensalada de porotos blancos",
+  "descripcion": "Porotos blancos con tomate, cebolla morada y morrones, aderezados con limón y aceite de oliva.",
+  "categoria": "Comidas fit",
+  "tecnica": "sin cocción",
+  "porciones": 4,
+  "tiempo_coccion_min": null,
+  "temperatura_c": null,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "porotos blancos",
+    "nota": "cocidos, secos o de lata",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "tomate",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "cebolla morada",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo",
+    "opcional": false
+   },
+   {
+    "cantidad": 0.5,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "verde",
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "perejil",
+    "nota": "o cilantro, picado",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "limón",
+    "nota": "jugo y ralladura",
+    "opcional": false
+   },
+   {
+    "cantidad": 3,
+    "unidad": "cucharada",
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Picá en cubitos el tomate, la cebolla y los dos morrones.",
+   "Mezclalos con los porotos en un bol grande.",
+   "Sumá el perejil, el jugo y la ralladura del limón y el aceite.",
+   "Salpimentá, revolvé y dejá 30 minutos en la heladera antes de servir."
+  ],
+  "consejo": "Aguanta bien en un tupper porque no se pone aguada como las ensaladas de hojas.",
+  "etiquetas": [
+   "ensalada",
+   "legumbres",
+   "vegetariano",
+   "tupper"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/ensalada-de-porotos-blancos/2230",
+  "fecha_fuente": "2025-04-08",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/ensalada-de-porotos-blancos/2230"
+ },
+ {
+  "slug": "pc-macarrones-con-chorizo",
+  "titulo": "Macarrones con chorizo y tomate",
+  "descripcion": "Pasta con salsa de tomate y chorizo, gratinada con mozzarella si querés.",
+  "categoria": "Almuerzos rápidos",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": 20,
+  "temperatura_c": 200,
+  "dificultad": "fácil",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "fideos",
+    "nota": "macarrones",
+    "opcional": false
+   },
+   {
+    "cantidad": 150,
+    "unidad": "g",
+    "nombre": "chorizo",
+    "nota": "fresco, en sarta",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "cebolla",
+    "nota": "mediana",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 400,
+    "unidad": "g",
+    "nombre": "salsa de tomate",
+    "nota": "tomate triturado",
+    "opcional": false
+   },
+   {
+    "cantidad": 100,
+    "unidad": "ml",
+    "nombre": "vino blanco",
+    "nota": null,
+    "opcional": true
+   },
+   {
+    "cantidad": 100,
+    "unidad": "g",
+    "nombre": "mozzarella",
+    "nota": "rallada, para gratinar",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "aceite de oliva",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "orégano",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Hervi el chorizo entero, después de pincharlo con un tenedor, entre 12 y 15 minutos para que largue grasa. Cortalo en rodajas.",
+   "Cociná los macarrones al dente en agua con sal y escurrilos.",
+   "En una sartén grande rehogá la cebolla y el ajo picados hasta que estén transparentes y agregá el chorizo.",
+   "Sumá el tomate y el vino y cociná a fuego medio de 15 a 20 minutos, hasta que espese. Condimentá con sal, pimienta y orégano.",
+   "Mezclá los macarrones con la salsa, con un poco de agua de cocción si queda seca.",
+   "Para gratinar, pasalo a una fuente, cubrí con mozzarella y horneá a 200 °C de 8 a 10 minutos."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "pasta",
+   "chorizo",
+   "tomate"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/macarrones-con-chorizo/41843",
+  "fecha_fuente": "2025-05-10",
+  "tiempo_coccion_texto": "15 a 20 minutos la salsa",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/macarrones-con-chorizo/41843"
+ },
+ {
+  "slug": "pc-bibimbap",
+  "titulo": "Bibimbap de carne y verduras",
+  "descripcion": "Bol coreano de arroz con carne salteada, verduras, huevo y gochujang.",
+  "categoria": "Gourmet",
+  "tecnica": "sartén",
+  "porciones": 4,
+  "tiempo_coccion_min": 25,
+  "temperatura_c": null,
+  "dificultad": "media",
+  "dificultad_estimada": true,
+  "ingredientes": [
+   {
+    "cantidad": 2,
+    "unidad": "taza",
+    "nombre": "arroz",
+    "nota": "de grano corto",
+    "opcional": false
+   },
+   {
+    "cantidad": 200,
+    "unidad": "g",
+    "nombre": "carne vacuna",
+    "nota": "en tiras",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zanahoria",
+    "nota": "en juliana",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "zucchini",
+    "nota": "en tiras finas",
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "unidad",
+    "nombre": "morrón",
+    "nota": "rojo, en tiras",
+    "opcional": true
+   },
+   {
+    "cantidad": 1,
+    "unidad": "atado",
+    "nombre": "espinaca",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 4,
+    "unidad": "unidad",
+    "nombre": "huevo",
+    "nota": "uno por persona",
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "aceite de sésamo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "salsa de soja",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 2,
+    "unidad": "cucharada",
+    "nombre": "gochujang",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": 1,
+    "unidad": "diente",
+    "nombre": "ajo",
+    "nota": null,
+    "opcional": false
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "semillas de sésamo",
+    "nota": "para decorar",
+    "opcional": true
+   },
+   {
+    "cantidad": null,
+    "unidad": null,
+    "nombre": "sal y pimienta",
+    "nota": null,
+    "opcional": false
+   }
+  ],
+  "pasos": [
+   "Enjuagá el arroz varias veces, hasta ver el agua transparente, y cocinalo con 1,2 tazas de agua por cada taza. Mantenelo caliente.",
+   "Cada verdura (zanahoria, zucchini, morrón, espinaca) va a la sartén por su cuenta, salándolas apenas y un chorrito de aceite de sésamo, durante 2 o 3 minutos: tienen que quedar tiernas pero crujientes.",
+   "Condimentá la carne con la soja, el ajo y 1 cucharada del aceite de sésamo, dejala reposar 10 minutos y después doralá en la sartén bien caliente durante 5 a 7.",
+   "Hacé los huevos fritos, con la yema líquida.",
+   "En cada bol poné arroz, las verduras, la carne y el huevo, con una cucharada de gochujang al centro.",
+   "Mezclá todo justo antes de comer y espolvoreá con sésamo."
+  ],
+  "consejo": null,
+  "etiquetas": [
+   "coreano",
+   "arroz",
+   "bowl"
+  ],
+  "fuente_visible": "Paulina Cocina (paulinacocina.net)",
+  "fuente_url": "https://www.paulinacocina.net/bibimbap/40075",
+  "fecha_fuente": "2025-02-01",
+  "tiempo_coccion_texto": "40 minutos en total",
+  "origen": "web",
+  "origen_ref": "https://www.paulinacocina.net/bibimbap/40075"
  }
 ]
