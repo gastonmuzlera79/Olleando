@@ -660,4 +660,11 @@ insert into public.sinonimos values ('harina para arepas', '15be669b-c22f-5b0a-b
 insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('2000404c-f5f6-51be-915d-eb6f2ab1be3f', 'gochujang', 'salsas y aderezos', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
 insert into public.sinonimos values ('pasta de aji coreano', '2000404c-f5f6-51be-915d-eb6f2ab1be3f') on conflict do nothing;
 insert into public.sinonimos values ('salsa gochujang', '2000404c-f5f6-51be-915d-eb6f2ab1be3f') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('b1a90b4e-128e-538f-969f-006f47000183', 'cebolla morada', 'verduras', false, 110, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('cebolla colorada', 'b1a90b4e-128e-538f-969f-006f47000183') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('6041cfb4-6fab-53ad-99f5-06c508099bf6', 'ají amarillo', 'condimentos y especias', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('aji amarillo peruano', '6041cfb4-6fab-53ad-99f5-06c508099bf6') on conflict do nothing;
+insert into public.sinonimos values ('aji escabeche', '6041cfb4-6fab-53ad-99f5-06c508099bf6') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('5778bffb-b2eb-538f-9c85-5cab2127fa05', 'salsa de ostras', 'salsas y aderezos', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('salsa ostra', '5778bffb-b2eb-538f-9c85-5cab2127fa05') on conflict do nothing;
 commit;
