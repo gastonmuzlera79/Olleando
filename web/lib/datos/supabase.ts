@@ -50,23 +50,33 @@ export async function categorias(): Promise<string[]> {
   return [...new Set((data ?? []).map((d) => d.categoria as string))].sort();
 }
 
+/** Slugs de las recetas publicadas que se cocinan con ese aparato (son unas pocas centenas como mucho). */
+async function slugsConTecnica(sb: Awaited<ReturnType<typeof supabaseServidor>>, tecnica: string): Promise<Set<string>> {
+  const { data, error } = await sb.from("recetas").select("slug").eq("estado", "publicada").eq("tecnica", tecnica).range(0, 4999);
+  if (error) throw error;
+  return new Set((data ?? []).map((d) => d.slug as string));
+}
+
 export async function buscarRecetas(
   texto: string,
   categoria: string | null,
   pagina: number,
   orden: Orden = "mezcla",
+  tecnica: string | null = null,
 ): Promise<PaginaRecetas> {
   const sb = await supabaseServidor();
   const desde = (pagina - 1) * POR_PAGINA;
+  const deTecnica = tecnica ? await slugsConTecnica(sb, tecnica) : null;
   if (texto.trim()) {
     // buscar_recetas devuelve una página; pedimos una de más para saber si hay otra.
     const { data, error } = await sb.rpc("buscar_recetas", { p_texto: texto, p_limite: 100, p_desde: 0 });
     if (error) throw error;
-    const lista = ((data ?? []) as FilaReceta[]).filter((r) => !categoria || r.categoria === categoria);
+    const lista = ((data ?? []) as FilaReceta[]).filter((r) => (!categoria || r.categoria === categoria) && (!deTecnica || deTecnica.has(r.slug)));
     return { recetas: lista.slice(desde, desde + POR_PAGINA).map(resumen), total: lista.length };
   }
   let consulta = sb.from("recetas").select(CAMPOS_RESUMEN, { count: "exact" }).eq("estado", "publicada");
   if (categoria) consulta = consulta.eq("categoria", categoria);
+  if (tecnica) consulta = consulta.eq("tecnica", tecnica);
   // "mezcla" ordena por id: es un uuid al azar, así que el orden queda mezclado pero fijo.
   if (orden === "rapidas") consulta = consulta.order("minutos", { ascending: true, nullsFirst: false }).order("titulo");
   else if (orden === "az") consulta = consulta.order("titulo");
@@ -138,11 +148,13 @@ export async function queCocino(nombres: string[], filtros: FiltrosCocina = {}):
   const sb = await supabaseServidor();
   const ids = await idsIngredientes(nombres);
   if (!ids.length) return [];
+  // La función de la base no filtra por aparato: se pide una lista más larga y se filtra acá.
+  const deTecnica = filtros.tecnica ? await slugsConTecnica(sb, filtros.tecnica) : null;
   const { data, error } = await sb.rpc("que_cocino", {
     p_ingredientes: ids,
     p_max_minutos: filtros.maxMinutos ?? null,
     p_categoria: filtros.categoria ?? null,
-    p_limite: 30,
+    p_limite: deTecnica ? 100 : 30, // la función de la base no devuelve más de 100
   });
   if (error) throw error;
   const filas = (data ?? []) as {
@@ -155,6 +167,7 @@ export async function queCocino(nombres: string[], filtros: FiltrosCocina = {}):
     necesito: number;
     faltantes: { ingrediente: string; reemplazos: string[] }[];
   }[];
+  if (deTecnica) filas.splice(0, filas.length, ...filas.filter((f) => deTecnica.has(f.slug)).slice(0, 30));
   // La base ya ordena (ingrediente principal primero, después coincidencia). Sin tocar ese orden,
   // dentro de cada grupo seguido de recetas empatadas mezclamos con un orden fijo y evitamos dos fotos iguales juntas.
   const grupo = (f: (typeof filas)[number]) => `${f.coincidencia}-${f.tengo}`;

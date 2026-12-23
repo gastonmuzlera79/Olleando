@@ -9,6 +9,7 @@ import { conBase } from "@/lib/rutas";
 import Cargando from "@/componentes/Cargando";
 import { CLAVE_CANTIDADES, CLAVE_DESPENSA } from "@/lib/despensaLocal";
 import { FRASES_BUSQUEDA } from "@/lib/frases";
+import { EQUIPOS } from "@/lib/plan";
 import { minutosTexto, normalizar, slugCategoria } from "@/lib/texto";
 import type { Coincidencia, Ingrediente } from "@/lib/tipos";
 
@@ -30,6 +31,7 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
   const [activo, setActivo] = useState(0);
   const [maxMinutos, setMaxMinutos] = useState("");
   const [categoria, setCategoria] = useState("");
+  const [aparato, setAparato] = useState("");
   const [resultados, setResultados] = useState<Coincidencia[] | null>(null);
   const [mensaje, setMensaje] = useState<{ texto: string; error?: boolean } | null>(null);
   const [buscando, empezarBusqueda] = useTransition();
@@ -129,6 +131,7 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
         const r = await buscarConDespensa(elegidos, {
           maxMinutos: maxMinutos ? Number(maxMinutos) : null,
           categoria: categoria || null,
+          tecnica: aparato || null,
         });
         setResultados(r);
       } catch {
@@ -234,11 +237,11 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
             </p>
           )}
         </div>
-        {sinElegidos && (
+        {RAPIDOS.some((n) => !elegidos.includes(n)) && (
           <div className="pila" style={{ gap: 8 }}>
-            <p className="apagado chico">Para empezar rápido:</p>
+            <p className="apagado chico">{sinElegidos ? "Para empezar rápido:" : "Sumar rápido:"}</p>
             <div className="chips">
-              {RAPIDOS.map((n) => (
+              {RAPIDOS.filter((n) => !elegidos.includes(n)).map((n) => (
                 <button key={n} type="button" className="chip sugerido" onClick={() => agregar(n)}>
                   + {n}
                 </button>
@@ -258,6 +261,17 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
               <option value="20">Hasta 20 min</option>
               <option value="30">Hasta 30 min</option>
               <option value="45">Hasta 45 min</option>
+            </select>
+          </div>
+          <div style={{ flex: "1 1 160px" }}>
+            <label htmlFor="aparato">Cocinar con</label>
+            <select id="aparato" className="campo" value={aparato} onChange={(e) => setAparato(e.target.value)}>
+              <option value="">Cualquier aparato</option>
+              {EQUIPOS.map((e) => (
+                <option key={e} value={e}>
+                  {e[0].toUpperCase() + e.slice(1)}
+                </option>
+              ))}
             </select>
           </div>
         </div>

@@ -17,8 +17,9 @@ export async function buscarRecetas(
   categoria: string | null,
   pagina: number,
   orden: Orden = "mezcla",
+  tecnica: string | null = null,
 ): Promise<PaginaRecetas> {
-  return modoDemo ? demo.buscarRecetas(texto, categoria, pagina, orden) : sb.buscarRecetas(texto, categoria, pagina, orden);
+  return modoDemo ? demo.buscarRecetas(texto, categoria, pagina, orden, tecnica) : sb.buscarRecetas(texto, categoria, pagina, orden, tecnica);
 }
 
 export async function obtenerReceta(slug: string): Promise<Receta | null> {

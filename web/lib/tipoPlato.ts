@@ -105,6 +105,8 @@ const VERDURA = "berenjenas?|zucchinis?|lentejas|garbanzos?|calabaza|espinaca|br
 const REGLAS: [TipoPlato, RegExp][] = [
   // Casos puntuales que las reglas generales clasifican mal.
   ["croquetas", /^croquetas de pavo/u],
+  ["cerdo", /^lomo de cerdo/u],
+  ["pescado", /^tortilla de bacalao/u],
   ["legumbres", /^alubias/u],
   ["arroz", /^bibimbap/u],
   ["tortas", /^(?:bud[ií]n de pan|avena horneada)/u],
@@ -157,7 +159,7 @@ const REGLAS: [TipoPlato, RegExp][] = [
   ["pavo", palabras("pavo", "pavita", "pavitas")],
   ["pollo", palabras("pollo", "alitas?", "supremas?", "pechugas?", "patitas? de pollo", "muslos?")],
   ["mariscos", palabras("camarones", "langostinos?", "calamar(?:es)?", "rabas", "mariscos", "cangrejos?", "mejillones", "pulpo", "almejas", "vieiras", "kanikama", "kani")],
-  ["pescado", palabras("salm[oó]n", "at[uú]n", "pescados?", "merluza", "trucha", "abadejo", "bacalao", "sardinas?", "pejerrey", "filet(?:es)? de", "br[oó]tola", "corvina", "lenguado")],
+  ["pescado", palabras("salm[oó]n", "at[uú]n", "pescados?", "merluza", "trucha", "abadejo", "bacalao", "sardinas?", "pejerrey", "filet(?:es)? de (?!pollo|cerdo|carne|pavo|ternera)", "br[oó]tola", "corvina", "lenguado")],
   ["huevos", palabras("huevos?", "omelett?es?", "frittatas?", "frittatitas?", "tortillas?(?= )(?! de ma[ií]z| de trigo| mexicanas?)", "tortilla$", "revueltos?", "shakshuka")],
   ["croquetas", /^(?:croquet(?:as?|itas?)|bastones|bastoncitos|bocad(?:os|itos)|bolitas|nuggets?|alb[oó]ndiguitas|teque[nñ]os|bu[nñ]uelos|aros de cebolla|palitos)(?![\p{L}])(?!.*(?: de (?:cerdo|carne|cordero|ternera)|manzanas?|bananas?|coco|dulce|caramelo|canela))/u],
   ["cerdo", palabras("cerdo", "bondiola", "carr[eé]", "solomillo", "matambrito", "pechito", "lech[oó]n", "salchichas?", "costillitas?", "costillas(?! de (?:asado|ternera|vaca|res))")],
@@ -187,10 +189,18 @@ function normalizar(t: string) {
   return t.toLowerCase().replace(/(?<![\p{L}])sin [\p{L}]+/gu, " ").replace(/\s+/g, " ").trim();
 }
 
+/**
+ * Gana la regla que coincide más cerca del principio del título: el plato suele nombrarse primero
+ * ("Croquetas de pollo" es croquetas, no pollo). A igual posición, gana la que va antes en REGLAS.
+ */
 function buscar(texto: string): TipoPlato | null {
   const t = normalizar(texto);
-  for (const [tipo, re] of REGLAS) if (re.test(t)) return tipo;
-  return null;
+  let mejor: { tipo: TipoPlato; pos: number } | null = null;
+  for (const [tipo, re] of REGLAS) {
+    const m = re.exec(t);
+    if (m && (!mejor || m.index < mejor.pos)) mejor = { tipo, pos: m.index };
+  }
+  return mejor?.tipo ?? null;
 }
 
 export function tipoPlato(r: { titulo: string; descripcion?: string | null; categoria?: string | null }): TipoPlato {
@@ -209,6 +219,8 @@ export function tipoPlato(r: { titulo: string; descripcion?: string | null; cate
  */
 const VARIANTES: Partial<Record<TipoPlato, [string, RegExp][]>> = {
   tortas: [
+    ["alfajores", /alfajor/],
+    ["cupcakes", /cupcake/],
     ["muffins", /muffins?|cupcakes?|magdalenas?|budincitos?/],
     ["chocolate", /brownie|volc[aá]n|chocolate|cacao|fondant|rogel|marmol/],
   ],
@@ -241,19 +253,33 @@ const VARIANTES: Partial<Record<TipoPlato, [string, RegExp][]>> = {
     ["cheesecake", /cheesecake|lemon pie|pavlova/],
     ["copas", /mousse|tiramis|vasito|copa|parfait|crema|gelatina|helado|panna|chaj/],
   ],
-  tartas: [["dulce", /manzana|pera|frutilla|frutos|lim[oó]n|miel|mandarina|chocolate|brownie|yogur|lima|pastafrola|galette/]],
+  tartas: [
+    ["dulce", /manzana|pera|frutilla|frutos|lim[oó]n|miel|mandarina|chocolate|brownie|yogur|lima|pastafrola|galette/],
+    ["masa", /pascualina|pie\b|tarta de (?:pollo|jam[oó]n|carne|cebolla)/],
+  ],
   frutas: [
     ["crumble", /crumble|galette/],
     ["bananas", /banana/],
   ],
   papas: [["batatas", /batata/]],
-  cerdo: [["bondiola", /bondiola/]],
+  cerdo: [
+    ["costillas", /costilla/],
+    ["bondiola", /bondiola/],
+  ],
+  pastas: [
+    ["lasana", /lasa[nñ]a|canelones|cannelloni/],
+    ["nioquis", /[nñ]oquis|gnocchi/],
+    ["ravioles", /ravioles|sorrentinos|ravioli|capeletis/],
+  ],
+  sopas: [["guisos", /guiso|estofado|locro|carbonada|puchero|cazuela/]],
+  wraps: [["tacos", /tacos?\b/]],
   rellenas: [
     ["hongos", /champi|portobello|hongos/],
     ["papas", /^(?:papas|batatas)/],
   ],
   panqueques: [
     ["waffles", /waffles?|chaffle/],
+    ["rellenos", /salad|espinaca/],
     ["crepes", /cr[eê]pes?|finos|con dulce|suzette|torrejas|tostadas francesas/],
   ],
 };

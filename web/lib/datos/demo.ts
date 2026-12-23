@@ -50,10 +50,16 @@ function comparar(orden: Orden) {
   };
 }
 
-export function buscarRecetas(texto: string, categoria: string | null, pagina: number, orden: Orden = "mezcla"): PaginaRecetas {
+export function buscarRecetas(
+  texto: string,
+  categoria: string | null,
+  pagina: number,
+  orden: Orden = "mezcla",
+  tecnica: string | null = null,
+): PaginaRecetas {
   const q = normalizar(texto);
   const palabras = q.split(" ").filter(Boolean);
-  let lista = recetas.filter((r) => !categoria || r.categoria === categoria);
+  let lista = recetas.filter((r) => (!categoria || r.categoria === categoria) && (!tecnica || r.tecnica === tecnica));
   if (palabras.length) {
     lista = lista
       .map((r) => {
@@ -98,6 +104,7 @@ export function queCocino(nombres: string[], filtros: FiltrosCocina = {}, limite
   for (const r of recetas) {
     if (filtros.categoria && r.categoria !== filtros.categoria) continue;
     if (filtros.maxMinutos && (r.minutos ?? 0) > filtros.maxMinutos) continue;
+    if (filtros.tecnica && r.tecnica !== filtros.tecnica) continue;
     const requeridos = r.ingredientes.filter((i) => i.ingrediente && !i.opcional && !esBasico.get(i.ingrediente));
     const tengo = requeridos.filter((i) => mios.has(i.ingrediente!)).length;
     if (tengo === 0) continue;
