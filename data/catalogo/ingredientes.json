@@ -2688,5 +2688,16 @@
   "spices|sage|ground",
   null,
   null
+ ],
+ "ciruelas pasas": [
+  "frutas",
+  0,
+  [
+   "ciruela pasa",
+   "ciruelas secas"
+  ],
+  "plums|dried|uncooked",
+  null,
+  null
  ]
 }

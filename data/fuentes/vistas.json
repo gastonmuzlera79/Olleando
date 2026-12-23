@@ -90,6 +90,51 @@
    "url": "https://www.diariouno.com.ar/recetas/receta-salsa-alfredo-casera-15-minutos-queda-bien-cremosa-y-grumos-n1623722",
    "archivo": "data/recetas/externas_2026-12-22.json",
    "corrida": "2026-12-22"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-colita-cuadril-rellena-corte-economico-y-queda-como-manteca-n1626570",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-lomo-cerdo-salsa-ciruelas-paso-paso-un-toque-agridulce-las-fiestas-n1625893",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-arrollado-pollo-casero-navidad-paso-paso-del-plato-estrella-las-fiestas-n1627165",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-pollo-relleno-al-estilo-maru-botana-navidad-y-ano-nuevo-n1626423",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-bondiola-cerdo-braseada-cerveza-negra-se-desarma-el-tenedor-y-es-ideal-las-fiestas-n1628332",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/recetas/asado-de-cerdo-a-la-naranja-la-receta-con-salsa-agridulce-especial-para-la-navidad-2026-nid01122026/",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.lmneuquen.com/el-comedor/rabas-crocantes-casa-la-receta-el-verano-n1261444",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/receta-lasana-berenjena-economica-deliciosa-y-harina-n1624205",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariouno.com.ar/recetas/scones-limon-la-receta-ideal-y-economica-la-merienda-y-el-mate-n1623825",
+   "archivo": "data/recetas/externas_2026-12-23.json",
+   "corrida": "2026-12-23"
   }
  ],
  "descartadas": [

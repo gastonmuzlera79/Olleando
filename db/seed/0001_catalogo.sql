@@ -648,4 +648,7 @@ insert into public.sinonimos values ('haba', 'e3f5d38c-0ad3-5325-9de6-dcf9336763
 insert into public.sinonimos values ('habas frescas', 'e3f5d38c-0ad3-5325-9de6-dcf933676370') on conflict do nothing;
 insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('633e364e-abf3-5095-b11a-004a65144f94', 'salvia', 'condimentos y especias', true, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
 insert into public.sinonimos values ('salvia fresca', '633e364e-abf3-5095-b11a-004a65144f94') on conflict do nothing;
+insert into public.ingredientes (id, nombre, categoria, es_basico, gramos_por_unidad, gramos_por_taza, kcal_100g, proteinas_100g, grasas_100g, carbohidratos_100g, fibra_100g, fuente_nutricion) values ('42329128-af08-519a-a577-a7c5a2fa8928', 'ciruelas pasas', 'frutas', false, null, null, null, null, null, null, null, null) on conflict (nombre) do nothing;
+insert into public.sinonimos values ('ciruela pasa', '42329128-af08-519a-a577-a7c5a2fa8928') on conflict do nothing;
+insert into public.sinonimos values ('ciruelas secas', '42329128-af08-519a-a577-a7c5a2fa8928') on conflict do nothing;
 commit;
