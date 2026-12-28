@@ -16,6 +16,8 @@ export type RecetaPlan = {
   etiquetas: string[];
   /** Cómo se cocina: "horno", "sartén", "freidora de aire", "sin cocción", etc. */
   tecnica?: string | null;
+  /** Aparatos alternativos declarados para la receta. */
+  aparatosAlt?: string[] | null;
   ingredientes: IngredientePlan[];
 };
 
@@ -74,7 +76,8 @@ const cumpleDieta = (r: RecetaPlan, d: Dieta) =>
 export const EQUIPOS = ["freidora de aire", "horno", "sartén", "olla", "parrilla", "microondas"];
 
 const sePuedeHacer = (r: RecetaPlan, tecnicas?: string[]) =>
-  !tecnicas || !r.tecnica || r.tecnica === "sin cocción" || tecnicas.includes(r.tecnica);
+  !tecnicas || !r.tecnica || r.tecnica === "sin cocción" || tecnicas.includes(r.tecnica) ||
+  (r.aparatosAlt ?? []).some((aparato) => tecnicas.includes(aparato));
 
 /**
  * `despensa` va de ingrediente a gramos que hay en casa. Con `null` se sabe que lo tenés pero no cuánto:

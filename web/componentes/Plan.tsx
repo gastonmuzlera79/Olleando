@@ -125,7 +125,7 @@ export default function Plan() {
               </label>
             ))}
           </div>
-          <p className="apagado chico">Las recetas sin cocción entran siempre. Hoy casi todo el recetario es de freidora de aire: si la desmarcás, hay pocas opciones.</p>
+          <p className="apagado chico">Las recetas sin cocción entran siempre. Los tiempos de cada receta son para su aparato principal: si usás otro, ajustalos.</p>
         </fieldset>
         <div className="pila" style={{ gap: 6, maxWidth: 320 }}>
           <label htmlFor="presupuesto">Presupuesto para la compra, en pesos (opcional)</label>
