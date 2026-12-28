@@ -75,7 +75,10 @@ export type Plan = {
   avisos: string[];
 };
 
-/** Categorías del recetario que sirven como plato principal. El resto (postres, snacks, desayunos) no entra. */
+/**
+ * Categorías del recetario de las que salen los platos principales. Algunas mezclan postres y snacks: los que
+ * tienen la etiqueta "postres" se descartan acá y el resto está en datos/excluidas-plan.json.
+ */
 export const PRINCIPALES = ["Almuerzos rápidos", "Carnes", "Comidas fit", "Gourmet"];
 
 const cumpleDieta = (r: RecetaPlan, d: Dieta) =>
@@ -108,7 +111,7 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
     });
 
   const pool = datos.recetas.filter(
-    (r) => r.categoria && PRINCIPALES.includes(r.categoria) && cumpleDieta(r, p.dieta) && sePuedeHacer(r, p.tecnicas) && !contieneExcluido(r),
+    (r) => r.categoria && PRINCIPALES.includes(r.categoria) && !r.etiquetas.includes("postres") && cumpleDieta(r, p.dieta) && sePuedeHacer(r, p.tecnicas) && !contieneExcluido(r),
   );
   const huecos = p.dias * p.comidas;
   if (!pool.length) return { dias: [], compras: [], total: 0, sinPrecio: 0, preciosDe: null, avisos: ["No hay recetas principales con esas condiciones. Probá sacar alguna restricción."] };

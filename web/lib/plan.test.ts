@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { armarPlan, type Datos, type Preferencias, type RecetaPlan } from "./plan.ts";
 
@@ -131,4 +132,17 @@ test("el menú indica a qué aparato adaptar solo si falta el principal", () => 
   assert.deepEqual(adaptar(["sartén", "horno"]), { de: "freidora de aire", a: ["horno", "sartén"] });
   assert.equal(adaptar(["horno", "freidora de aire"]), null);
   assert.equal(adaptar(undefined), null);
+});
+
+test("un postre no entra como plato principal aunque su categoría sí", () => {
+  const p = armarPlan(datos([receta("flan", ["postres"], [ing("huevo", 100)]), receta("guiso", [], [ing("arroz", 100)])]), { ...base, dias: 2 }, new Map());
+  assert.deepEqual([...new Set(p.dias.flatMap((d) => d.comidas.map((c) => c.slug)))], ["guiso"]);
+});
+
+test("las excluidas del plan existen en el recetario y no se repiten", () => {
+  const leer = (ruta: string) => JSON.parse(readFileSync(new URL(ruta, import.meta.url), "utf8"));
+  const slugs = new Set((leer("../datos/demo.json").recetas as { slug: string }[]).map((r) => r.slug));
+  const excluidas = Object.values(leer("../datos/excluidas-plan.json") as Record<string, string[]>).flat();
+  assert.deepEqual(excluidas.filter((s) => !slugs.has(s)), []);
+  assert.equal(new Set(excluidas).size, excluidas.length);
 });
