@@ -125,7 +125,7 @@ export default function Plan() {
               </label>
             ))}
           </div>
-          <p className="apagado chico">Las recetas sin cocción entran siempre. Hoy casi todo el recetario es de freidora de aire: si la desmarcás, hay pocas opciones.</p>
+          <p className="apagado chico">Las recetas sin cocción entran siempre. Los tiempos de cada receta son para su aparato principal: si usás otro, ajustalos.</p>
         </fieldset>
         <div className="pila" style={{ gap: 6, maxWidth: 320 }}>
           <label htmlFor="presupuesto">Presupuesto para la compra, en pesos (opcional)</label>
@@ -155,7 +155,13 @@ export default function Plan() {
                       {d.comidas.map((c, i) => (
                         <li key={`${c.slug}-${i}`}>
                           <Link href={`/recetas/${c.slug}`}>{c.titulo}</Link>
-                          {c.minutos ? <span className="apagado"> · {minutosTexto(c.minutos)}</span> : null}
+                          {c.minutos ? (
+                            <span className="apagado">
+                              {" "}· {minutosTexto(c.minutos)}
+                              {c.adaptar && ` en ${c.adaptar.de}`}
+                            </span>
+                          ) : null}
+                          {c.adaptar && <strong className="chico"> · Adaptar a {c.adaptar.a.join(" o ")}</strong>}
                         </li>
                       ))}
                     </ul>
