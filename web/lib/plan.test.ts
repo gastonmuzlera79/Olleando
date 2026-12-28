@@ -124,3 +124,11 @@ test("un aparato alternativo declarado alcanza para que la receta entre", () => 
   assert.deepEqual(hechas(["freidora de aire"]), ["con-alt", "nulo", "sin-campo", "vacio"]);
   assert.deepEqual(hechas(undefined), ["con-alt", "nulo", "sin-campo", "vacio"]);
 });
+
+test("el menú indica a qué aparato adaptar solo si falta el principal", () => {
+  const r = { ...receta("a", [], [ing("pollo", 100)]), tecnica: "freidora de aire", aparatosAlt: ["horno", "sartén", "olla"] };
+  const adaptar = (tecnicas?: string[]) => armarPlan(datos([r]), { ...base, tecnicas }, new Map()).dias[0].comidas[0].adaptar;
+  assert.deepEqual(adaptar(["sartén", "horno"]), { de: "freidora de aire", a: ["horno", "sartén"] });
+  assert.equal(adaptar(["horno", "freidora de aire"]), null);
+  assert.equal(adaptar(undefined), null);
+});

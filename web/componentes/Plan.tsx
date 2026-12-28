@@ -155,7 +155,13 @@ export default function Plan() {
                       {d.comidas.map((c, i) => (
                         <li key={`${c.slug}-${i}`}>
                           <Link href={`/recetas/${c.slug}`}>{c.titulo}</Link>
-                          {c.minutos ? <span className="apagado"> · {minutosTexto(c.minutos)}</span> : null}
+                          {c.minutos ? (
+                            <span className="apagado">
+                              {" "}· {minutosTexto(c.minutos)}
+                              {c.adaptar && ` en ${c.adaptar.de}`}
+                            </span>
+                          ) : null}
+                          {c.adaptar && <strong className="chico"> · Adaptar a {c.adaptar.a.join(" o ")}</strong>}
                         </li>
                       ))}
                     </ul>

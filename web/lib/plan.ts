@@ -56,8 +56,17 @@ export type Compra = {
   precio: number | null;
 };
 
+export type Comida = {
+  slug: string;
+  titulo: string;
+  /** Tiempo para el aparato principal de la receta. */
+  minutos: number | null;
+  /** Solo si falta el aparato principal: cuál es y en cuáles de los elegidos se puede hacer. */
+  adaptar: { de: string; a: string[] } | null;
+};
+
 export type Plan = {
-  dias: { dia: number; comidas: { slug: string; titulo: string; minutos: number | null }[] }[];
+  dias: { dia: number; comidas: Comida[] }[];
   compras: Compra[];
   /** Suma de los renglones que tienen precio. Es parcial si `sinPrecio` > 0. */
   total: number;
@@ -78,6 +87,11 @@ export const EQUIPOS = ["freidora de aire", "horno", "sartén", "olla", "parrill
 const sePuedeHacer = (r: RecetaPlan, tecnicas?: string[]) =>
   !tecnicas || !r.tecnica || r.tecnica === "sin cocción" || tecnicas.includes(r.tecnica) ||
   (r.aparatosAlt ?? []).some((aparato) => tecnicas.includes(aparato));
+
+const adaptacion = (r: RecetaPlan, tecnicas?: string[]): Comida["adaptar"] =>
+  !tecnicas || !r.tecnica || r.tecnica === "sin cocción" || tecnicas.includes(r.tecnica)
+    ? null
+    : { de: r.tecnica, a: (r.aparatosAlt ?? []).filter((aparato) => tecnicas.includes(aparato)) };
 
 /**
  * `despensa` va de ingrediente a gramos que hay en casa. Con `null` se sabe que lo tenés pero no cuánto:
@@ -158,7 +172,9 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
 
   const dias = Array.from({ length: p.dias }, (_, d) => ({
     dia: d + 1,
-    comidas: elegidas.slice(d * p.comidas, (d + 1) * p.comidas).map(({ slug, titulo, minutos }) => ({ slug, titulo, minutos })),
+    comidas: elegidas
+      .slice(d * p.comidas, (d + 1) * p.comidas)
+      .map((r) => ({ slug: r.slug, titulo: r.titulo, minutos: r.minutos, adaptar: adaptacion(r, p.tecnicas) })),
   }));
   const total = compras.reduce((t, c) => t + (c.precio ?? 0), 0);
   return { dias, compras, total, sinPrecio: compras.filter((c) => c.precio == null).length, preciosDe: datos.preciosDe ?? null, avisos };
