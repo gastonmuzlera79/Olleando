@@ -1,4 +1,5 @@
 import datos from "@/datos/demo.json";
+import excluidas from "@/datos/excluidas-plan.json";
 import { armarPlan, type Plan, type Preferencias, type RecetaPlan } from "@/lib/plan";
 import { huella, intercalar, normalizar, POR_PAGINA } from "@/lib/texto";
 import { fotoPlato } from "@/lib/tipoPlato";
@@ -140,8 +141,10 @@ export function metricasDemo() {
 }
 
 const catalogo = new Map(ingredientes.map((i) => [i.nombre, { categoria: i.categoria, basico: i.basico, precioKg: i.precioKg }]));
+/** Están en categorías de plato principal pero no lo son (snacks, guarniciones, salsas, dulces sin etiqueta). */
+const noSonPlato = new Set(Object.values(excluidas).flat());
 /** Mezcladas con la huella de cada slug: el desempate del plan no favorece a las primeras de la lista. */
-const recetasParaPlan = [...recetas].sort((a, b) => huella(a.slug) - huella(b.slug)) as RecetaPlan[];
+const recetasParaPlan = recetas.filter((r) => !noSonPlato.has(r.slug)).sort((a, b) => huella(a.slug) - huella(b.slug)) as RecetaPlan[];
 
 export function planificar(prefs: Preferencias, despensa: { nombre: string; gramos: number | null }[]): Plan {
   const mios = new Map<string, number | null>();

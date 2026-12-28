@@ -1,0 +1,42 @@
+{
+  "dulces": [
+    "muffins-de-almendra-y-naranja",
+    "galletitas-de-mani-y-cacao",
+    "cafe-batido-estilo-dalgona",
+    "pan-de-banana-y-nueces",
+    "budin-de-ricota-y-limon",
+    "waffles-de-claras-y-banana",
+    "pancakes-de-claras-y-avena"
+  ],
+  "salsas y caldos": [
+    "po-salsa-fileto-casera",
+    "po-salsa-blanca-o-besamel",
+    "po-caldo-de-pollo-casero"
+  ],
+  "snacks, panes y aperitivos": [
+    "chips-de-zucchini",
+    "chips-de-zucchini-con-queso",
+    "chips-de-pepino-al-pimenton",
+    "chips-de-zanahoria-y-zucchini",
+    "chips-de-batata-al-romero",
+    "panecillos-de-queso-y-avena",
+    "pancito-de-claras-y-avena",
+    "pancitos-de-queso-sin-almidon",
+    "pancito-keto-de-almendras",
+    "bollitos-keto-de-queso",
+    "muffins-de-claras-y-queso",
+    "muffins-de-zanahoria-y-oregano",
+    "ln-vitel-tone-finger-food",
+    "bruschettas-de-queso-de-cabra-y-cherry-confitados",
+    "bruschettas-de-berenjena"
+  ],
+  "guarniciones y entradas": [
+    "papas-con-aceite-de-trufa",
+    "papas-al-romero-con-ajo-confitado",
+    "papas-fondant",
+    "papas-en-gajos-al-romero",
+    "verduras-asadas-surtidas",
+    "provoleta-con-hierbas-y-aceto",
+    "pa-pera-asada-con-queso-azul"
+  ]
+}
