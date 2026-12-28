@@ -4,6 +4,7 @@
  * gana la primera que coincide, así "Pochoclos de pollo" es pollo y no snack.
  */
 import { huella } from "@/lib/texto";
+import fotosPropias from "@/datos/fotos.json";
 
 export const TIPOS_PLATO = [
   "bebidas",
@@ -299,8 +300,20 @@ const ALTERNATIVAS: Partial<Record<TipoPlato, string[]>> = {
   albondigas: ["b", "c"],
 };
 
+/** Recetas que tienen su propia imagen (generada con IA), en public/fotos/<slug>.webp. La lista la mantiene tools/fotos.py. */
+const CON_FOTO = new Set<string>(fotosPropias as string[]);
+
+export function fotoPropia(slug: string): string {
+  return `/fotos/${slug}.webp`;
+}
+
+export function tieneFotoPropia(slug: string): boolean {
+  return CON_FOTO.has(slug);
+}
+
 /** Ruta de la foto de referencia de una receta: una variante si el título la pide; si no, la base o una alternativa. */
-export function fotoPlato(r: { titulo: string; descripcion?: string | null; categoria?: string | null }): string {
+export function fotoPlato(r: { slug?: string; titulo: string; descripcion?: string | null; categoria?: string | null }): string {
+  if (r.slug && CON_FOTO.has(r.slug)) return fotoPropia(r.slug);
   const tipo = tipoPlato(r);
   const t = normalizar(r.titulo);
   for (const [variante, re] of VARIANTES[tipo] ?? []) if (re.test(t)) return `/platos/${tipo}-${variante}.webp`;

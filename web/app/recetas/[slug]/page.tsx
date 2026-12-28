@@ -8,7 +8,7 @@ import Comentarios from "@/componentes/Comentarios";
 import Ilustracion from "@/componentes/Ilustracion";
 import { minutosTexto } from "@/lib/texto";
 import videos from "@/datos/videos.json";
-import { fotoPlato, NOMBRE_TIPO, tipoPlato } from "@/lib/tipoPlato";
+import { fotoPlato, NOMBRE_TIPO, tieneFotoPropia, tipoPlato } from "@/lib/tipoPlato";
 
 export const dynamic = "force-dynamic";
 
@@ -66,7 +66,11 @@ export default async function FichaReceta({ params }: { params: Params }) {
         )}
         <figure className="ficha-img">
           <Ilustracion src={fotoPlato(r)} />
-          <figcaption>Imagen ilustrativa ({NOMBRE_TIPO[tipoPlato(r)].toLowerCase()}), no es una foto de esta receta</figcaption>
+          <figcaption>
+            {tieneFotoPropia(r.slug)
+              ? "Imagen generada con IA a partir de esta receta. Es ilustrativa: el plato real puede verse distinto."
+              : `Imagen ilustrativa (${NOMBRE_TIPO[tipoPlato(r)].toLowerCase()}), no es una foto de esta receta`}
+          </figcaption>
         </figure>
       </header>
 
