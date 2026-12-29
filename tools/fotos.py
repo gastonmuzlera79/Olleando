@@ -1,6 +1,6 @@
 """Fotos propias por receta (imágenes generadas con IA).
 
-  python3 tools/fotos.py pendientes N        # las próximas N recetas sin foto, con el prompt de cada una (JSON)
+  python3 tools/fotos.py pendientes N        # las próximas N recetas sin foto (máximo 25), con el prompt de cada una (JSON)
   python3 tools/fotos.py registrar SLUG ARCH # convierte ARCH (jpg/png) a web/public/fotos/SLUG.webp y lo anota en web/datos/fotos.json
   python3 tools/fotos.py estado              # cuántas hay y cuántas faltan
 
@@ -15,6 +15,7 @@ LISTA = RAIZ / "web/datos/fotos.json"
 CARPETA = RAIZ / "web/public/fotos"
 ESTILO = ("Fotografía de comida, vista cenital a 45 grados, luz natural suave, mesa de madera clara. "
           "Solo el plato principal, sin guarniciones ni otros platos, sin texto ni manos.")
+LOTE_MAX = 25  # tope por corrida: es lo que rinden los créditos gratuitos diarios de Figma
 BASICOS = {"sal", "pimienta", "sal y pimienta", "agua", "aceite", "aceite de oliva", "azúcar", "sal gruesa"}
 
 
@@ -37,7 +38,7 @@ def hechas():
 def main(args):
     cmd = args[0] if args else "estado"
     if cmd == "pendientes":
-        n, h = int(args[1]), hechas()
+        n, h = min(int(args[1]), LOTE_MAX), hechas()
         pend = [r for r in recetas() if r["slug"] not in h]
         print(json.dumps([{"slug": r["slug"], "prompt": prompt(r)} for r in pend[:n]], ensure_ascii=False, indent=1))
     elif cmd == "registrar":
