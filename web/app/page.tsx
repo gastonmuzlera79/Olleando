@@ -26,7 +26,10 @@ export default async function Inicio() {
   ]);
   // Al navegador van posiciones del catálogo en lugar de nombres, para que pese menos.
   const posicion = new Map(ingredientes.map((i, n) => [i.nombre, n]));
-  const recetasRapidas = porReceta.map((r) => r.flatMap((nombre) => posicion.get(nombre) ?? []));
+  const recetasRapidas = porReceta.map((r) => ({
+    categoria: r.categoria,
+    ingredientes: r.ingredientes.flatMap((nombre) => posicion.get(nombre) ?? []),
+  }));
   return (
     <div className="pila-grande">
       <section className="portada">

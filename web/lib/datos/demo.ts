@@ -3,7 +3,7 @@ import excluidas from "@/datos/excluidas-plan.json";
 import { armarPlan, type Plan, type Preferencias, type RecetaPlan } from "@/lib/plan";
 import { huella, intercalar, normalizar, POR_PAGINA } from "@/lib/texto";
 import { fotoPlato } from "@/lib/tipoPlato";
-import type { Coincidencia, FiltrosCocina, Ingrediente, Orden, PaginaRecetas, Receta, RecetaResumen } from "@/lib/tipos";
+import type { Coincidencia, FiltrosCocina, Ingrediente, Orden, PaginaRecetas, Receta, RecetaIngredientes, RecetaResumen } from "@/lib/tipos";
 
 type RecetaDemo = Omit<Receta, "ingredientes" | "temperatura"> & {
   temperatura: number | null;
@@ -40,10 +40,13 @@ export function listarIngredientes(): Ingrediente[] {
 }
 
 /** Por receta, los ingredientes que cuentan para cocinarla (misma regla que queCocino). */
-export function ingredientesPorReceta(): string[][] {
-  return recetas.map((r) => [
-    ...new Set(r.ingredientes.flatMap((i) => (i.ingrediente && !i.opcional && !esBasico.get(i.ingrediente) ? [i.ingrediente] : []))),
-  ]);
+export function ingredientesPorReceta(): RecetaIngredientes[] {
+  return recetas.map((r) => ({
+    categoria: r.categoria,
+    ingredientes: [
+      ...new Set(r.ingredientes.flatMap((i) => (i.ingrediente && !i.opcional && !esBasico.get(i.ingrediente) ? [i.ingrediente] : []))),
+    ],
+  }));
 }
 
 export function categorias(): string[] {

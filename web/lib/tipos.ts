@@ -59,3 +59,6 @@ export type PaginaRecetas = { recetas: RecetaResumen[]; total: number };
 
 /** Orden del recetario: mezclado (fijo por receta, para que no queden juntas las parecidas), más rápidas o alfabético. */
 export type Orden = "mezcla" | "rapidas" | "az";
+
+/** Lo que usa "sumar rápido": por receta, su tipo y los ingredientes que cuentan para cocinarla. */
+export type RecetaIngredientes = { categoria: string | null; ingredientes: string[] };
