@@ -1,7 +1,7 @@
 import { conBase } from "@/lib/rutas";
 import QueCocino from "@/componentes/QueCocino";
 import { modoDemo } from "@/lib/config";
-import { categorias, listarIngredientes } from "@/lib/datos";
+import { categorias, ingredientesPorReceta, listarIngredientes } from "@/lib/datos";
 import { sesionActual } from "@/lib/sesion";
 import { supabaseServidor } from "@/lib/supabase/servidor";
 
@@ -17,11 +17,16 @@ async function despensaGuardada(usuarioId: string): Promise<string[]> {
 
 export default async function Inicio() {
   const sesion = await sesionActual();
-  const [ingredientes, cats, inicial] = await Promise.all([
+  const [ingredientes, cats, inicial, porReceta] = await Promise.all([
     listarIngredientes(),
     categorias(),
     sesion ? despensaGuardada(sesion.id) : Promise.resolve([]),
+    // Si falla, los botones de "sumar rápido" usan la lista fija.
+    ingredientesPorReceta().catch(() => []),
   ]);
+  // Al navegador van posiciones del catálogo en lugar de nombres, para que pese menos.
+  const posicion = new Map(ingredientes.map((i, n) => [i.nombre, n]));
+  const recetasRapidas = porReceta.map((r) => r.flatMap((nombre) => posicion.get(nombre) ?? []));
   return (
     <div className="pila-grande">
       <section className="portada">
@@ -38,6 +43,7 @@ export default async function Inicio() {
       <QueCocino
         ingredientes={ingredientes}
         categorias={cats}
+        recetas={recetasRapidas}
         inicial={inicial}
         demo={modoDemo}
         conCuenta={!!sesion}

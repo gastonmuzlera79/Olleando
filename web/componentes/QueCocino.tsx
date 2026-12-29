@@ -10,21 +10,24 @@ import Cargando from "@/componentes/Cargando";
 import { CLAVE_CANTIDADES, CLAVE_DESPENSA } from "@/lib/despensaLocal";
 import { FRASES_BUSQUEDA } from "@/lib/frases";
 import { EQUIPOS } from "@/lib/plan";
+import { sugerirRapidos, type IngredientesPorReceta } from "@/lib/rapidos";
 import { minutosTexto, normalizar, slugCategoria } from "@/lib/texto";
 import type { Coincidencia, Ingrediente } from "@/lib/tipos";
 
 const RAPIDOS = ["huevo", "papa", "cebolla", "tomate", "pollo", "queso rallado", "arroz", "zanahoria", "harina", "leche"];
 const COMUNES = new Set(RAPIDOS);
+const CUANTOS_RAPIDOS = 8;
 
 type Props = {
   ingredientes: Ingrediente[];
   categorias: string[];
+  recetas: IngredientesPorReceta;
   inicial: string[];
   demo: boolean;
   conCuenta: boolean;
 };
 
-export default function QueCocino({ ingredientes, categorias, inicial, demo, conCuenta }: Props) {
+export default function QueCocino({ ingredientes, categorias, recetas, inicial, demo, conCuenta }: Props) {
   const [elegidos, setElegidos] = useState<string[]>(inicial);
   const [cantidades, setCantidades] = useState<Record<string, number>>({});
   const [texto, setTexto] = useState("");
@@ -88,6 +91,12 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
       )
       .slice(0, 8);
   }, [texto, indice, elegidos]);
+
+  const rapidos = useMemo(() => {
+    const nombres = ingredientes.map((i) => i.nombre);
+    const calculados = sugerirRapidos(recetas, nombres, elegidos, CUANTOS_RAPIDOS);
+    return calculados.length ? calculados : RAPIDOS.filter((n) => !elegidos.includes(n));
+  }, [recetas, ingredientes, elegidos]);
 
   function agregar(nombre: string) {
     setElegidos((e) => (e.includes(nombre) ? e : [...e, nombre]));
@@ -237,11 +246,11 @@ export default function QueCocino({ ingredientes, categorias, inicial, demo, con
             </p>
           )}
         </div>
-        {RAPIDOS.some((n) => !elegidos.includes(n)) && (
+        {rapidos.length > 0 && (
           <div className="pila" style={{ gap: 8 }}>
             <p className="apagado chico">{sinElegidos ? "Para empezar rápido:" : "Sumar rápido:"}</p>
             <div className="chips">
-              {RAPIDOS.filter((n) => !elegidos.includes(n)).map((n) => (
+              {rapidos.map((n) => (
                 <button key={n} type="button" className="chip sugerido" onClick={() => agregar(n)}>
                   + {n}
                 </button>
