@@ -4,7 +4,7 @@ Cada receta puede tener su imagen en `web/public/fotos/<slug>.webp` (960×640, g
 
 Herramienta: `python3 tools/fotos.py`
 
-- `pendientes N`: las próximas N recetas sin foto (máximo 25, `LOTE_MAX`), con el prompt de cada una (sale del título, la descripción y los ingredientes).
+- `pendientes N`: las próximas N recetas sin foto (máximo 25, `LOTE_MAX`), con el prompt de cada una (sale del título, la descripción y los ingredientes). Las recetas de `EXCLUIDAS` no se piden: su foto salió mal y se quedan con la imagen del tipo de plato.
 - `registrar SLUG ARCHIVO`: convierte la imagen a webp en `web/public/fotos` y suma el slug a `fotos.json`.
 - `estado`: cuántas hay y cuántas faltan.
 
