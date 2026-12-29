@@ -87,8 +87,21 @@ export async function ingresar(_: unknown, datos: FormData): Promise<{ mensaje: 
     email,
     options: { emailRedirectTo: `${sitioUrl}/auth/callback` },
   });
-  if (error) return { ok: false, mensaje: "No pudimos mandar el enlace. Esperá un minuto y probá otra vez." };
-  return { ok: true, mensaje: `Te mandamos un enlace a ${email}. Abrilo desde este mismo dispositivo.` };
+  if (error) {
+    console.error("No se pudo mandar el enlace de ingreso:", error.status, error.code);
+    return { ok: false, mensaje: "No pudimos mandar el enlace. Probá de nuevo en unos minutos; si sigue igual, la falla es nuestra." };
+  }
+  return { ok: true, mensaje: `Te mandamos un enlace a ${email}. Si no lo ves, revisá el correo no deseado.` };
+}
+
+/** Canjea el código del mail por una sesión. Sirve aunque el enlace se abra en otro dispositivo. */
+export async function confirmarIngreso(datos: FormData) {
+  if (modoDemo) redirect("/ingresar");
+  const sb = await supabaseServidor();
+  const { error } = await sb.auth.verifyOtp({ type: "email", token_hash: String(datos.get("token_hash") ?? "") });
+  if (error) redirect("/ingresar?error=enlace");
+  revalidatePath("/", "layout");
+  redirect("/");
 }
 
 export async function salir() {
