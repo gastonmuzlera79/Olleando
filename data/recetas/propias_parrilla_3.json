@@ -55,10 +55,10 @@
   ],
   "pasos": [
    "Cortá el pollo en cubos y el verdeo en trozos de 3 cm.",
-   "Hacé hervir la soja con la miel y el jengibre 5 minutos hasta que espese un poco.",
+   "Hacé hervir la soja con la miel y el jengibre 5 minutos hasta que espese un poco. Separá un tercio en un bowl para servir.",
    "Armá los pinchos alternando pollo y verdeo.",
-   "Cocinalos 10 a 12 minutos, pincelando la salsa en cada vuelta.",
-   "Servilos con un poco más de salsa."
+   "Cocinalos 10 a 12 minutos, pincelando la salsa en cada vuelta, hasta que el pollo esté blanco en el centro (74 °C con termómetro). Dejá de pincelar 2 minutos antes del final.",
+   "Servilos con la salsa que separaste, no con la que usaste para pincelar."
   ],
   "consejo": null,
   "etiquetas": [
@@ -509,10 +509,10 @@
    }
   ],
   "pasos": [
-   "Mezclá chimichurri, vinagre, aceite y ajo.",
-   "Marinó el pollo 1 hora.",
-   "Cocinalo 45 minutos en parrilla a fuego medio, dándolo vuelta.",
-   "Servilo con el resto de la salsa."
+   "Mezclá chimichurri, vinagre, aceite y ajo. Separá un tercio en un frasco aparte: es la salsa para servir.",
+   "Mariná el pollo con el resto 1 hora en la heladera.",
+   "Cocinalo 45 minutos en parrilla a fuego medio, dándolo vuelta, hasta que el jugo salga transparente y no quede nada rosado junto al hueso (74 °C con termómetro).",
+   "Servilo con la salsa que separaste al principio. La marinada donde estuvo el pollo crudo se tira."
   ],
   "consejo": null,
   "etiquetas": [
@@ -607,7 +607,7 @@
   "categoria": "Carnes",
   "tecnica": "parrilla",
   "porciones": 8,
-  "tiempo_coccion_min": 65,
+  "tiempo_coccion_min": 110,
   "temperatura_c": null,
   "dificultad": "difícil",
   "ingredientes": [
@@ -665,10 +665,10 @@
    "Abrí el matambre y condimentalo con sal, pimienta, ajo y perejil.",
    "Poné encima zanahoria en tiras, el morrón y el huevo duro.",
    "Enrollalo y atalo con hilo de cocina.",
-   "Cocinalo a fuego bajo 1 hora, dándolo vuelta cada 15 minutos.",
+   "Cocinalo a fuego bajo 1 hora y media a 2 horas, dándolo vuelta cada 15 minutos, hasta que el centro del rollo llegue a 70 °C con termómetro.",
    "Dejalo reposar y cortalo en rodajas."
   ],
-  "consejo": null,
+  "consejo": "Al enrollarla, la superficie de la carne queda adentro: por eso el centro tiene que llegar a 70 °C. Si se dora muy rápido, alejalo de las brasas.",
   "etiquetas": [
    "matambre",
    "relleno"

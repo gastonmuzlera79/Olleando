@@ -316,10 +316,10 @@
    "Abrí el lomo como libro y aplastalo apenas.",
    "Salteá la espinaca con el ajo y el aceite, escurrila y dejala enfriar.",
    "Poné la espinaca y el queso en tiras sobre la carne, enrollá y atá con hilo.",
-   "Cocinalo a fuego medio 35 a 40 minutos, dándolo vuelta cada 10.",
+   "Cocinalo a fuego medio 35 a 40 minutos, dándolo vuelta cada 10, hasta que el centro del rollo llegue a 70 °C con termómetro.",
    "Dejalo reposar 10 minutos y cortalo en rodajas."
   ],
-  "consejo": "Atá bien el rollo: si queda flojo, el queso se escapa.",
+  "consejo": "Atá bien el rollo: si queda flojo, el queso se escapa. Al enrollarla, la superficie de la carne queda adentro: por eso el centro tiene que llegar a 70 °C aunque el lomo suela comerse jugoso.",
   "etiquetas": [
    "lomo",
    "relleno"
@@ -601,11 +601,11 @@
    }
   ],
   "pasos": [
-   "Mezclá soja, miel, jengibre y aceite.",
-   "Marinó el cerdo en esta mezcla 1 hora.",
+   "Mezclá soja, miel, jengibre y aceite. Separá 2 cucharadas en un bowl para pincelar al final.",
+   "Mariná el cerdo con el resto de la mezcla 1 hora en la heladera.",
    "Cortá el ananá en cubos y armá los pinchos alternando.",
-   "Cocinalos 15 minutos, dándolos vuelta y pincelándolos con la marinada.",
-   "Servilos calientes."
+   "Cocinalos 15 minutos, dándolos vuelta, hasta que el centro de los cubos ya no esté rosado (63 °C con termómetro). Pincelalos con la mezcla que separaste en los últimos 3 minutos.",
+   "Servilos calientes. La marinada donde estuvo la carne cruda se tira."
   ],
   "consejo": null,
   "etiquetas": [
@@ -946,9 +946,9 @@
    }
   ],
   "pasos": [
-   "Limpiá los mariscos y secalos.",
+   "Limpiá los mariscos y secalos. Descartá los mejillones con la valva rota o los que estén abiertos y no se cierren al tocarlos.",
    "Derretí la manteca con el ajo picado y el perejil.",
-   "Cocinalos en la parrilla 3 a 4 minutos de cada lado hasta que cambien de color.",
+   "Cocinalos en la parrilla 3 a 4 minutos de cada lado hasta que cambien de color. Los mejillones están listos cuando se abren: descartá los que sigan cerrados.",
    "Pincelalos con la manteca.",
    "Servilos con limón."
   ],
@@ -1191,7 +1191,7 @@
    "Abrí las pechugas como libro y aplastalas.",
    "Poné jamón y queso en cada una y enrollá.",
    "Atalas con hilo y untalas con aceite, orégano, sal y pimienta.",
-   "Cocinalas 10 minutos de cada lado a fuego medio.",
+   "Cocinalas 10 minutos de cada lado a fuego medio, hasta que el centro del rollo llegue a 74 °C con termómetro o, al cortar una, el pollo esté blanco y no quede nada rosado.",
    "Dejalas reposar y cortalas en rodajas."
   ],
   "consejo": null,
@@ -1281,10 +1281,10 @@
   "pasos": [
    "Mezclá la carne con el huevo, el pan rallado, el ajo en polvo, sal y pimienta.",
    "Armá 4 medallones y apretalos al medio con el dedo.",
-   "Cocinalos 5 minutos de cada lado; poné el queso al final.",
+   "Cocinalos 5 minutos de cada lado, hasta que el centro ya no esté rosado (71 °C con termómetro); poné el queso al final.",
    "Tostá los panes y armá las hamburguesas con tomate y lechuga."
   ],
-  "consejo": null,
+  "consejo": "La carne picada se cocina siempre bien hecha: al picarla, lo que estaba en la superficie queda repartido por dentro.",
   "etiquetas": [
    "hamburguesa"
   ],
