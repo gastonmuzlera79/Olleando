@@ -39,6 +39,13 @@ export function listarIngredientes(): Ingrediente[] {
   return ingredientes;
 }
 
+/** Por receta, los ingredientes que cuentan para cocinarla (misma regla que queCocino). */
+export function ingredientesPorReceta(): string[][] {
+  return recetas.map((r) => [
+    ...new Set(r.ingredientes.flatMap((i) => (i.ingrediente && !i.opcional && !esBasico.get(i.ingrediente) ? [i.ingrediente] : []))),
+  ]);
+}
+
 export function categorias(): string[] {
   return [...new Set(recetas.map((r) => r.categoria).filter((c): c is string => !!c))].sort();
 }

@@ -8,6 +8,10 @@ export async function listarIngredientes(): Promise<Ingrediente[]> {
   return modoDemo ? demo.listarIngredientes() : sb.listarIngredientes();
 }
 
+export async function ingredientesPorReceta(): Promise<string[][]> {
+  return modoDemo ? demo.ingredientesPorReceta() : sb.ingredientesPorReceta();
+}
+
 export async function categorias(): Promise<string[]> {
   return modoDemo ? demo.categorias() : sb.categorias();
 }
