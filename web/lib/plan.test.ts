@@ -13,9 +13,11 @@ const datos = (recetas: RecetaPlan[]): Datos => ({
   normalizar,
   preciosDe: { fecha: "2026-12-19", fuente: "prueba", zona: "todo el país" },
   catalogo: new Map([
-    ["pollo", { categoria: "carnes", basico: false, precioKg: 5000 }],
+    ["pollo", { categoria: "pollo", basico: false, precioKg: 5000 }],
     ["arroz", { categoria: "almacén", basico: false }],
     ["huevo", { categoria: "huevos", basico: false }],
+    ["carne vacuna", { categoria: "carnes", basico: false }],
+    ["merluza", { categoria: "pescados y mariscos", basico: false }],
     ["sal", { categoria: "almacén", basico: true }],
   ]),
 });
@@ -52,10 +54,10 @@ test("no repite recetas mientras haya otras; si no alcanzan, avisa", () => {
   assert.equal(armarPlan(datos(rs), { ...base, dias: 3 }, new Map()).avisos.length, 1);
 });
 
-test("prefiere la receta que reutiliza lo ya comprado", () => {
+test("a igual proteína, prefiere la receta que reutiliza lo ya comprado", () => {
   const rs = [
     receta("a", [], [ing("pollo", 1)]),
-    receta("b", [], [ing("arroz", 1), ing("huevo", 1)]),
+    receta("b", [], [ing("pollo", 1), ing("arroz", 1), ing("huevo", 1)]),
     receta("c", [], [ing("pollo", 1), ing("arroz", 1)]),
   ];
   const p = armarPlan(datos(rs), { ...base, dias: 2 }, new Map());
@@ -145,4 +147,26 @@ test("las excluidas del plan existen en el recetario y no se repiten", () => {
   const excluidas = Object.values(leer("../datos/excluidas-plan.json") as Record<string, string[]>).flat();
   assert.deepEqual(excluidas.filter((s) => !slugs.has(s)), []);
   assert.equal(new Set(excluidas).size, excluidas.length);
+});
+
+test("alterna la proteína aunque eso sume ingredientes a la compra", () => {
+  const rs = [
+    receta("carne1", [], [ing("carne vacuna", 400)]),
+    receta("carne2", [], [ing("carne vacuna", 400)]),
+    receta("carne3", [], [ing("carne vacuna", 400)]),
+    receta("pollo", [], [ing("pollo", 400), ing("arroz", 100)]),
+    receta("pescado", [], [ing("merluza", 400), ing("arroz", 100), ing("huevo", 50)]),
+  ];
+  const p = armarPlan(datos(rs), { ...base, dias: 5 }, new Map());
+  assert.deepEqual(p.dias.map((d) => d.comidas[0].slug), ["carne1", "pollo", "pescado", "carne2", "carne3"]);
+});
+
+test("la proteína de un plato es la que más pesa", () => {
+  const rs = [
+    receta("a", [], [ing("carne vacuna", 400)]),
+    receta("envuelto", [], [ing("carne vacuna", 50), ing("pollo", 400)]),
+    receta("c", [], [ing("carne vacuna", 400), ing("arroz", 100)]),
+  ];
+  const p = armarPlan(datos(rs), { ...base, dias: 3 }, new Map());
+  assert.deepEqual(p.dias.map((d) => d.comidas[0].slug), ["a", "envuelto", "c"]);
 });

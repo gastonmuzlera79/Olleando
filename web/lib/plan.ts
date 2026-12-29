@@ -96,6 +96,20 @@ const adaptacion = (r: RecetaPlan, tecnicas?: string[]): Comida["adaptar"] =>
     ? null
     : { de: r.tecnica, a: (r.aparatosAlt ?? []).filter((aparato) => tecnicas.includes(aparato)) };
 
+/** Categorías del catálogo que definen la proteína de un plato. */
+const PROTEINAS = ["carnes", "pollo", "pescados y mariscos", "legumbres"];
+
+/** La del ingrediente obligatorio de esas categorías que más pesa; "otra" si no lleva ninguno. */
+function proteina(r: RecetaPlan, catalogo: Datos["catalogo"]): string {
+  let mayor: { categoria: string; gramos: number } | null = null;
+  for (const i of r.ingredientes) {
+    const categoria = i.ingrediente ? catalogo.get(i.ingrediente)?.categoria : undefined;
+    if (i.opcional || !categoria || !PROTEINAS.includes(categoria)) continue;
+    if (!mayor || (i.gramos ?? 0) > mayor.gramos) mayor = { categoria, gramos: i.gramos ?? 0 };
+  }
+  return mayor?.categoria ?? "otra";
+}
+
 /**
  * `despensa` va de ingrediente a gramos que hay en casa. Con `null` se sabe que lo tenés pero no cuánto:
  * se da por hecho que alcanza. Con un número, se resta de lo que pide el plan.
@@ -129,13 +143,22 @@ export function armarPlan(datos: Datos, p: Preferencias, despensa: Map<string, n
   const usos = new Map<string, number>();
   const aComprar = new Set<string>();
   const elegidas: RecetaPlan[] = [];
+  const proteinas = new Map(pool.map((r) => [r.slug, proteina(r, catalogo)]));
   for (let h = 0; h < huecos; h++) {
-    // Primero variedad (la que menos se usó); después la que suma menos ingredientes nuevos a la compra.
-    let mejor: { r: RecetaPlan; usada: number; nuevos: number } | null = null;
+    // Primero la que menos se usó; después la que no repite la proteína de las dos comidas anteriores (la
+    // inmediata pesa más); recién ahí, la que suma menos ingredientes nuevos a la compra.
+    const [antepenultima, ultima] = [elegidas[h - 2], elegidas[h - 1]].map((e) => e && proteinas.get(e.slug));
+    let mejor: { r: RecetaPlan; usada: number; choque: number; nuevos: number } | null = null;
     for (const r of pool) {
       const usada = usos.get(r.slug) ?? 0;
       const nuevos = new Set(necesarios(r).map((i) => i.ingrediente).filter((c) => !aComprar.has(c))).size;
-      if (!mejor || usada < mejor.usada || (usada === mejor.usada && nuevos < mejor.nuevos)) mejor = { r, usada, nuevos };
+      const g = proteinas.get(r.slug);
+      const choque = g === ultima ? 2 : g === antepenultima ? 1 : 0;
+      const gana =
+        !mejor ||
+        usada < mejor.usada ||
+        (usada === mejor.usada && (choque < mejor.choque || (choque === mejor.choque && nuevos < mejor.nuevos)));
+      if (gana) mejor = { r, usada, choque, nuevos };
     }
     const r = mejor!.r;
     usos.set(r.slug, (usos.get(r.slug) ?? 0) + 1);
