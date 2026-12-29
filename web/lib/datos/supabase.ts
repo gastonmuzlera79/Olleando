@@ -1,7 +1,7 @@
 import { supabaseServidor } from "@/lib/supabase/servidor";
 import { POR_PAGINA, huella, intercalar } from "@/lib/texto";
 import { fotoPlato } from "@/lib/tipoPlato";
-import type { Coincidencia, FiltrosCocina, Ingrediente, PaginaRecetas, Receta, RecetaResumen, Orden } from "@/lib/tipos";
+import type { Coincidencia, FiltrosCocina, Ingrediente, PaginaRecetas, Receta, RecetaIngredientes, RecetaResumen, Orden } from "@/lib/tipos";
 
 const CAMPOS_RESUMEN = "slug,titulo,descripcion,categoria,tiempo_preparacion_min,tiempo_coccion_min,dificultad";
 
@@ -45,18 +45,18 @@ export async function listarIngredientes(): Promise<Ingrediente[]> {
 }
 
 // Cambia poco y son miles de filas: se guarda un rato en memoria para no releerlo en cada visita.
-let porReceta: { datos: string[][]; vence: number } | null = null;
+let porReceta: { datos: RecetaIngredientes[]; vence: number } | null = null;
 
 /** Por receta publicada, los ingredientes que cuentan para cocinarla (sin básicos ni opcionales). */
-export async function ingredientesPorReceta(): Promise<string[][]> {
+export async function ingredientesPorReceta(): Promise<RecetaIngredientes[]> {
   if (porReceta && porReceta.vence > Date.now()) return porReceta.datos;
   const sb = await supabaseServidor();
-  const recetas = new Map<string, Set<string>>();
+  const recetas = new Map<string, { categoria: string | null; ingredientes: Set<string> }>();
   const PAGINA = 1000; // tope de filas por consulta de Supabase
   for (let desde = 0; ; desde += PAGINA) {
     const { data, error } = await sb
       .from("receta_ingredientes")
-      .select("receta_id,ingredientes!inner(nombre,es_basico),recetas!inner(estado)")
+      .select("receta_id,ingredientes!inner(nombre,es_basico),recetas!inner(estado,categoria)")
       .eq("recetas.estado", "publicada")
       .eq("ingredientes.es_basico", false)
       .eq("opcional", false)
@@ -66,12 +66,14 @@ export async function ingredientesPorReceta(): Promise<string[][]> {
     if (error) throw error;
     for (const f of data ?? []) {
       const { nombre } = f.ingredientes as unknown as { nombre: string };
-      const actual = recetas.get(f.receta_id) ?? new Set<string>();
-      recetas.set(f.receta_id, actual.add(nombre));
+      const { categoria } = f.recetas as unknown as { categoria: string | null };
+      const actual = recetas.get(f.receta_id) ?? { categoria, ingredientes: new Set<string>() };
+      actual.ingredientes.add(nombre);
+      recetas.set(f.receta_id, actual);
     }
     if ((data?.length ?? 0) < PAGINA) break;
   }
-  porReceta = { datos: [...recetas.values()].map((s) => [...s]), vence: Date.now() + 10 * 60_000 };
+  porReceta = { datos: [...recetas.values()].map((r) => ({ categoria: r.categoria, ingredientes: [...r.ingredientes] })), vence: Date.now() + 10 * 60_000 };
   return porReceta.datos;
 }
 

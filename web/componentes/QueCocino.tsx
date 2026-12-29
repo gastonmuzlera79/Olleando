@@ -94,9 +94,10 @@ export default function QueCocino({ ingredientes, categorias, recetas, inicial, 
 
   const rapidos = useMemo(() => {
     const nombres = ingredientes.map((i) => i.nombre);
-    const calculados = sugerirRapidos(recetas, nombres, elegidos, CUANTOS_RAPIDOS);
-    return calculados.length ? calculados : RAPIDOS.filter((n) => !elegidos.includes(n));
-  }, [recetas, ingredientes, elegidos]);
+    // La lista fija queda solo para cuando no se pudieron leer las recetas.
+    if (!recetas.length) return RAPIDOS.filter((n) => !elegidos.includes(n));
+    return sugerirRapidos(recetas, nombres, elegidos, CUANTOS_RAPIDOS, categoria);
+  }, [recetas, ingredientes, elegidos, categoria]);
 
   function agregar(nombre: string) {
     setElegidos((e) => (e.includes(nombre) ? e : [...e, nombre]));
@@ -248,7 +249,8 @@ export default function QueCocino({ ingredientes, categorias, recetas, inicial, 
         </div>
         {rapidos.length > 0 && (
           <div className="pila" style={{ gap: 8 }}>
-            <p className="apagado chico">{sinElegidos ? "Para empezar rápido:" : "Sumar rápido:"}</p>
+            <p className="apagado chico">{sinElegidos ? "Para empezar rápido" : "Sumar rápido"}
+              {categoria && ` (${categoria})`}:</p>
             <div className="chips">
               {rapidos.map((n) => (
                 <button key={n} type="button" className="chip sugerido" onClick={() => agregar(n)}>

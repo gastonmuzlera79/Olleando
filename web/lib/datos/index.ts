@@ -1,14 +1,14 @@
 import { modoDemo } from "@/lib/config";
 import * as demo from "@/lib/datos/demo";
 import * as sb from "@/lib/datos/supabase";
-import type { Coincidencia, FiltrosCocina, Ingrediente, PaginaRecetas, Receta, Orden } from "@/lib/tipos";
+import type { Coincidencia, FiltrosCocina, Ingrediente, PaginaRecetas, Receta, RecetaIngredientes, Orden } from "@/lib/tipos";
 
 /** Punto único de acceso a los datos: Supabase si está configurado, datos/demo.json si no. */
 export async function listarIngredientes(): Promise<Ingrediente[]> {
   return modoDemo ? demo.listarIngredientes() : sb.listarIngredientes();
 }
 
-export async function ingredientesPorReceta(): Promise<string[][]> {
+export async function ingredientesPorReceta(): Promise<RecetaIngredientes[]> {
   return modoDemo ? demo.ingredientesPorReceta() : sb.ingredientesPorReceta();
 }
 
