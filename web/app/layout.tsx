@@ -59,7 +59,8 @@ export default async function Plantilla({ children }: { children: React.ReactNod
         <main className="contenedor">{children}</main>
         <footer className="pie">
           <div className="contenedor">
-            Olleando · {LEMA}. Las recetas de recetarios se publican reescritas y con su fuente.
+            Olleando · {LEMA}. Las recetas de recetarios se publican reescritas y con su fuente.{" "}
+            {!estatico && <Link href="/privacidad">Privacidad</Link>}
           </div>
         </footer>
       </body>

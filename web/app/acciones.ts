@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { modoDemo, sitioUrl } from "@/lib/config";
 import { queCocino } from "@/lib/datos";
 import { huellaIp } from "@/lib/ip";
+import { VERSION_PRIVACIDAD } from "@/lib/legal";
 import { planificar } from "@/lib/datos/demo";
 import { idsIngredientes } from "@/lib/datos/supabase";
 import { EQUIPOS, type Dieta, type Plan } from "@/lib/plan";
@@ -100,6 +101,21 @@ export async function confirmarIngreso(datos: FormData) {
   const sb = await supabaseServidor();
   const { error } = await sb.auth.verifyOtp({ type: "email", token_hash: String(datos.get("token_hash") ?? "") });
   if (error) redirect("/ingresar?error=enlace");
+  revalidatePath("/", "layout");
+  redirect("/");
+}
+
+export async function aceptarPrivacidad(datos: FormData) {
+  if (modoDemo) redirect("/");
+  const sb = await supabaseServidor();
+  const {
+    data: { user },
+  } = await sb.auth.getUser();
+  if (!user) redirect("/ingresar");
+  if (datos.get("acepto") !== "on") redirect("/consentimiento?error=1");
+  const { error } = await sb.from("consentimientos").insert({ usuario_id: user.id, version: VERSION_PRIVACIDAD });
+  // 23505: ya estaba registrado (doble envío).
+  if (error && error.code !== "23505") redirect("/consentimiento?error=1");
   revalidatePath("/", "layout");
   redirect("/");
 }

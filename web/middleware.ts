@@ -1,5 +1,9 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { VERSION_PRIVACIDAD } from "@/lib/legal";
+
+/** Lo que se puede ver sin haber aceptado la política. */
+const SIN_CONSENTIMIENTO = ["/consentimiento", "/privacidad", "/ingresar", "/auth"];
 
 /** Renueva la sesión de Supabase en cada pedido. En modo demo no hace nada. */
 export async function middleware(request: NextRequest) {
@@ -18,8 +22,24 @@ export async function middleware(request: NextRequest) {
       },
     },
   });
-  await sb.auth.getUser();
-  return respuesta;
+  const {
+    data: { user },
+  } = await sb.auth.getUser();
+  const ruta = request.nextUrl.pathname;
+  if (!user || request.method !== "GET" || SIN_CONSENTIMIENTO.some((r) => ruta === r || ruta.startsWith(`${r}/`))) {
+    return respuesta;
+  }
+  const { data, error } = await sb
+    .from("consentimientos")
+    .select("version")
+    .eq("usuario_id", user.id)
+    .eq("version", VERSION_PRIVACIDAD)
+    .maybeSingle();
+  // Si la consulta falla no se bloquea el sitio.
+  if (error || data) return respuesta;
+  const destino = NextResponse.redirect(new URL("/consentimiento", request.url));
+  for (const cookie of respuesta.cookies.getAll()) destino.cookies.set(cookie);
+  return destino;
 }
 
 export const config = {
