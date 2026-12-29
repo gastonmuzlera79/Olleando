@@ -2,14 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { aceptarPrivacidad } from "@/app/acciones";
+import { VERSION_PRIVACIDAD } from "@/lib/legal";
 import { sesionActual } from "@/lib/sesion";
+import { supabaseServidor } from "@/lib/supabase/servidor";
 
 export const metadata: Metadata = { title: "Tus datos" };
 
 type Params = Promise<{ error?: string }>;
 
 export default async function Consentimiento({ searchParams }: { searchParams: Params }) {
-  if (!(await sesionActual())) redirect("/ingresar");
+  const sesion = await sesionActual();
+  if (!sesion) redirect("/ingresar");
+  const sb = await supabaseServidor();
+  const { data } = await sb
+    .from("consentimientos")
+    .select("version")
+    .eq("usuario_id", sesion.id)
+    .eq("version", VERSION_PRIVACIDAD)
+    .maybeSingle();
+  if (data) redirect("/");
   const { error } = await searchParams;
   return (
     <div className="pila" style={{ maxWidth: 460 }}>

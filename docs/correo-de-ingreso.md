@@ -37,24 +37,28 @@ No pegarla en chats, mails ni en el repositorio.
 
 <https://supabase.com/dashboard/project/swobmmjjmcshpyhvtnrd/auth/templates>
 
-Cambiar las dos: **Confirm signup** (primer ingreso) y **Magic Link** (los siguientes).
-
-Asunto:
-
-```
-Tu enlace para entrar a Olleando
-```
-
-Cuerpo:
+**Confirm signup**, asunto `Confirmá tu cuenta de Olleando`:
 
 ```html
-<h2>Entrá a Olleando</h2>
-<p><a href="https://olleando.vercel.app/auth/confirm?token_hash={{ .TokenHash }}">Entrar a Olleando</a></p>
+<h2>Confirmá tu cuenta</h2>
+<p><a href="https://olleando.vercel.app/auth/confirm?token_hash={{ .TokenHash }}">Confirmar mi cuenta</a></p>
+<p>El enlace vence y sirve una sola vez. Si no creaste una cuenta, ignorá este mail.</p>
+```
+
+**Reset Password**, asunto `Tu contraseña de Olleando`:
+
+```html
+<h2>Elegí tu contraseña</h2>
+<p><a href="https://olleando.vercel.app/auth/confirm?token_hash={{ .TokenHash }}&type=recovery">Elegir contraseña</a></p>
 <p>El enlace vence y sirve una sola vez. Si no lo pediste, ignorá este mail.</p>
 ```
 
+La plantilla **Magic Link** ya no se usa.
+
+En <https://supabase.com/dashboard/project/swobmmjjmcshpyhvtnrd/auth/providers>, proveedor Email: dejar activado **Confirm email** y poner 8 como largo mínimo de contraseña.
+
 ## 5. Prueba
 
-Con un mail que no sea miembro de la organización en Supabase: pedir el enlace en la computadora y abrirlo en el teléfono.
+Con un mail que no sea miembro de la organización en Supabase: crear la cuenta, confirmar desde el teléfono, salir, volver a entrar con la contraseña y probar “Olvidé mi contraseña”.
 
 Cuando haya dominio propio, reemplazar Gmail por un proveedor de envío y actualizar la dirección de la plantilla.

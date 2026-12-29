@@ -17,7 +17,7 @@ export default function Privacidad() {
 
       <h2>Qué datos tratamos y para qué</h2>
       <ul>
-        <li>Mail: crear tu cuenta y mandarte el enlace de ingreso. Es obligatorio para tener cuenta.</li>
+        <li>Mail y contraseña: crear tu cuenta e ingresar. La contraseña se guarda cifrada y no la podemos ver. Son obligatorios para tener cuenta.</li>
         <li>Nombre de usuario y nombre visible: identificarte en recetas y comentarios. El visible puede ser un apodo.</li>
         <li>Despensa: sugerirte recetas. Es opcional.</li>
         <li>Recetas, comentarios, puntajes y reportes que cargues: mostrarlos y moderarlos. Son opcionales.</li>
@@ -30,7 +30,7 @@ export default function Privacidad() {
       <ul>
         <li>Supabase: base de datos e ingreso. Los datos se guardan en São Paulo, Brasil.</li>
         <li>Vercel: alojamiento del sitio, en Estados Unidos y otros países.</li>
-        <li>Google (Gmail): envío del enlace de ingreso y respuesta a tus mails.</li>
+        <li>Google (Gmail): envío de los mails de la cuenta y respuesta a tus mails.</li>
       </ul>
       <p>
         También podemos comunicar datos por orden de una autoridad competente. Estados Unidos, entre otros países, no

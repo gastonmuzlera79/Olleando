@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { modoDemo, sitioUrl } from "@/lib/config";
+import { modoDemo } from "@/lib/config";
 import { queCocino } from "@/lib/datos";
 import { huellaIp } from "@/lib/ip";
 import { VERSION_PRIVACIDAD } from "@/lib/legal";
@@ -79,30 +79,79 @@ export async function armarPlanDeComidas(
   return { ok: true, plan };
 }
 
-export async function ingresar(_: unknown, datos: FormData): Promise<{ mensaje: string; ok: boolean }> {
-  if (modoDemo) return { ok: false, mensaje: "La demo no tiene cuentas. El ingreso se activa al conectar la base." };
+const MAIL_VALIDO = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+const LARGO_CLAVE = 8;
+type Respuesta = { mensaje: string; ok: boolean };
+
+const falla = (mensaje: string): Respuesta => ({ ok: false, mensaje });
+
+function fallaDeAuth(accion: string, error: { status?: number; code?: string }): Respuesta {
+  console.error(`Falló ${accion}:`, error.status, error.code);
+  if (error.code === "weak_password") return falla("Esa contraseña es muy fácil de adivinar. Probá con otra.");
+  return falla("No pudimos completar el pedido. Probá de nuevo en unos minutos; si sigue igual, la falla es nuestra.");
+}
+
+/** Ingresar o crear la cuenta, según el botón apretado. */
+export async function ingresar(_: unknown, datos: FormData): Promise<Respuesta> {
+  if (modoDemo) return falla("La demo no tiene cuentas. El ingreso se activa al conectar la base.");
   const email = String(datos.get("email") ?? "").trim();
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return { ok: false, mensaje: "Revisá el mail: parece incompleto." };
+  const password = String(datos.get("clave") ?? "");
+  if (!MAIL_VALIDO.test(email)) return falla("Revisá el mail: parece incompleto.");
   const sb = await supabaseServidor();
-  const { error } = await sb.auth.signInWithOtp({
-    email,
-    options: { emailRedirectTo: `${sitioUrl}/auth/callback` },
-  });
-  if (error) {
-    console.error("No se pudo mandar el enlace de ingreso:", error.status, error.code);
-    return { ok: false, mensaje: "No pudimos mandar el enlace. Probá de nuevo en unos minutos; si sigue igual, la falla es nuestra." };
+
+  if (datos.get("modo") === "crear") {
+    if (password.length < LARGO_CLAVE) return falla(`La contraseña tiene que tener al menos ${LARGO_CLAVE} caracteres.`);
+    const { error } = await sb.auth.signUp({ email, password });
+    if (error) return fallaDeAuth("el registro", error);
+    // Supabase responde igual si el mail ya tenía cuenta, para no revelar quién está registrado.
+    return {
+      ok: true,
+      mensaje: `Te mandamos un mail a ${email} para confirmar la cuenta. Si no llega y ya tenías una, usá “Olvidé mi contraseña”.`,
+    };
   }
-  return { ok: true, mensaje: `Te mandamos un enlace a ${email}. Si no lo ves, revisá el correo no deseado.` };
+
+  const { error } = await sb.auth.signInWithPassword({ email, password });
+  if (error?.code === "invalid_credentials") return falla("El mail o la contraseña no coinciden.");
+  if (error?.code === "email_not_confirmed") return falla("Falta confirmar la cuenta: abrí el mail que te mandamos.");
+  if (error) return fallaDeAuth("el ingreso", error);
+  revalidatePath("/", "layout");
+  // El redirect de una acción no pasa por el middleware; /consentimiento sigue de largo si ya aceptó.
+  redirect("/consentimiento");
+}
+
+export async function recuperarClave(_: unknown, datos: FormData): Promise<Respuesta> {
+  if (modoDemo) return falla("La demo no tiene cuentas.");
+  const email = String(datos.get("email") ?? "").trim();
+  if (!MAIL_VALIDO.test(email)) return falla("Revisá el mail: parece incompleto.");
+  const sb = await supabaseServidor();
+  const { error } = await sb.auth.resetPasswordForEmail(email);
+  if (error) return fallaDeAuth("el pedido de contraseña", error);
+  return { ok: true, mensaje: `Si ${email} tiene cuenta, le mandamos un enlace para elegir la contraseña.` };
+}
+
+export async function cambiarClave(_: unknown, datos: FormData): Promise<Respuesta> {
+  if (modoDemo) return falla("La demo no tiene cuentas.");
+  const password = String(datos.get("clave") ?? "");
+  if (password.length < LARGO_CLAVE) return falla(`La contraseña tiene que tener al menos ${LARGO_CLAVE} caracteres.`);
+  const sb = await supabaseServidor();
+  const { error } = await sb.auth.updateUser({ password });
+  if (error?.code === "same_password") return falla("Tiene que ser distinta de la anterior.");
+  if (error) return fallaDeAuth("el cambio de contraseña", error);
+  redirect("/consentimiento");
 }
 
 /** Canjea el código del mail por una sesión. Sirve aunque el enlace se abra en otro dispositivo. */
 export async function confirmarIngreso(datos: FormData) {
   if (modoDemo) redirect("/ingresar");
   const sb = await supabaseServidor();
-  const { error } = await sb.auth.verifyOtp({ type: "email", token_hash: String(datos.get("token_hash") ?? "") });
+  const recuperacion = datos.get("type") === "recovery";
+  const { error } = await sb.auth.verifyOtp({
+    type: recuperacion ? "recovery" : "email",
+    token_hash: String(datos.get("token_hash") ?? ""),
+  });
   if (error) redirect("/ingresar?error=enlace");
   revalidatePath("/", "layout");
-  redirect("/");
+  redirect(recuperacion ? "/clave" : "/consentimiento");
 }
 
 export async function aceptarPrivacidad(datos: FormData) {

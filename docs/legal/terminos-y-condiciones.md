@@ -20,7 +20,7 @@ Al crear una cuenta o usar el servicio aceptás estos términos y la [Política 
 
 ## 3. Cuentas
 
-- Para usar funciones como guardar la despensa, comentar o subir recetas necesitás una cuenta. Ingresás con un enlace que te mandamos por mail, sin contraseña.
+- Para usar funciones como guardar la despensa, comentar o subir recetas necesitás una cuenta. Ingresás con tu mail y una contraseña.
 - Olleando está pensado para personas de 16 años o más. La membresía paga solo puede contratarla una persona mayor de 18 años.
 - Sos responsable de lo que se haga desde tu cuenta. Si creés que alguien entró sin permiso, avisanos a {{MAIL_CONTACTO}}.
 - Podés cerrar tu cuenta cuando quieras desde tu perfil o escribiéndonos. Al cerrarla borramos tus datos según la Política de privacidad.

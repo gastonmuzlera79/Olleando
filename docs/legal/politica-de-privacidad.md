@@ -20,7 +20,7 @@ La base de datos de usuarios de Olleando está inscripta en el Registro Nacional
 
 | Datos | Para qué | ¿Son obligatorios? |
 |---|---|---|
-| Mail | Crear tu cuenta, enviarte el enlace de ingreso y avisos del servicio | Sí, para tener cuenta |
+| Mail | Crear tu cuenta, confirmarla, recuperar la contraseña y enviar avisos del servicio | Sí, para tener cuenta |
 | Nombre de usuario y nombre visible | Identificarte en la comunidad (recetas y comentarios) | Sí; el nombre visible puede ser un apodo |
 | Despensa (ingredientes que cargás) | Sugerirte recetas | No |
 | Recetas, fotos, comentarios, puntajes y colecciones | Mostrarlos según lo que elijas (privado o publicado) | No |
@@ -80,7 +80,7 @@ LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de C
 
 ## 7. Seguridad
 
-Usamos conexiones cifradas, permisos por persona y por rol en la base de datos, acceso restringido al panel de administración y registro de cambios (auditoría). Las contraseñas no existen: se ingresa con un enlace de un solo uso. Si ocurre un incidente que afecte tus datos, te avisamos y tomamos las medidas para contenerlo.
+Usamos conexiones cifradas, permisos por persona y por rol en la base de datos, acceso restringido al panel de administración y registro de cambios (auditoría). Las contraseñas se guardan cifradas y no podemos verlas. Si ocurre un incidente que afecte tus datos, te avisamos y tomamos las medidas para contenerlo.
 
 ✎ La AAIP publica medidas de seguridad recomendadas para bases de datos. Revisarlas y dejar constancia de cuáles se aplican.
 

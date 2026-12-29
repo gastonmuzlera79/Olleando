@@ -12,10 +12,7 @@ export default async function Ingresar({ searchParams }: { searchParams: Params 
   return (
     <div className="pila" style={{ maxWidth: 460 }}>
       <h1>Ingresar</h1>
-      <p className="apagado">
-        Escribí tu mail y te mandamos un enlace para entrar. No hace falta contraseña. Si es la primera vez, la cuenta
-        se crea sola.
-      </p>
+      <p className="apagado">Entrá con tu mail y contraseña. Si es la primera vez, completalos y tocá “Crear cuenta”.</p>
       {error === "enlace" && (
         <p className="mensaje error" role="alert">
           El enlace venció o ya se usó. Pedí uno nuevo.

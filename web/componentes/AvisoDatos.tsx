@@ -6,8 +6,8 @@ export default function AvisoDatos() {
   return (
     <div className="apagado chico pila">
       <p>
-        Responsable: {RESPONSABLE.nombre}, {RESPONSABLE.domicilio}. Usamos tu mail para crear la cuenta y mandarte el
-        enlace; sin él no se puede ingresar. Lo tratan Supabase, Vercel y Google, también fuera de Argentina. Podés
+        Responsable: {RESPONSABLE.nombre}, {RESPONSABLE.domicilio}. Usamos tu mail para crear la cuenta y para que
+        ingreses; sin él no se puede tener cuenta. Lo tratan Supabase, Vercel y Google, también fuera de Argentina. Podés
         acceder, corregir y borrar tus datos escribiendo a {RESPONSABLE.mail}. Más detalle en la{" "}
         <Link href="/privacidad">política de privacidad</Link>.
       </p>

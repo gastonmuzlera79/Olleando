@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { VERSION_PRIVACIDAD } from "@/lib/legal";
 
 /** Lo que se puede ver sin haber aceptado la política. */
-const SIN_CONSENTIMIENTO = ["/consentimiento", "/privacidad", "/ingresar", "/auth"];
+const SIN_CONSENTIMIENTO = ["/consentimiento", "/privacidad", "/ingresar", "/clave", "/auth"];
 
 /** Renueva la sesión de Supabase en cada pedido. En modo demo no hace nada. */
 export async function middleware(request: NextRequest) {
