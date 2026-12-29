@@ -16,6 +16,8 @@ CARPETA = RAIZ / "web/public/fotos"
 ESTILO = ("Fotografía de comida, vista cenital a 45 grados, luz natural suave, mesa de madera clara. "
           "Solo el plato principal, sin guarniciones ni otros platos, sin texto ni manos.")
 LOTE_MAX = 25  # tope por corrida: es lo que rinden los créditos gratuitos diarios de Figma
+# Recetas cuya foto generada no coincide con el plato: se quedan con la imagen genérica y no se vuelven a pedir.
+EXCLUIDAS = {"a101-bocaditos-de-verduras-al-estilo-tailandes"}  # salió como ensalada cruda
 BASICOS = {"sal", "pimienta", "sal y pimienta", "agua", "aceite", "aceite de oliva", "azúcar", "sal gruesa"}
 
 
@@ -39,7 +41,7 @@ def main(args):
     cmd = args[0] if args else "estado"
     if cmd == "pendientes":
         n, h = min(int(args[1]), LOTE_MAX), hechas()
-        pend = [r for r in recetas() if r["slug"] not in h]
+        pend = [r for r in recetas() if r["slug"] not in h and r["slug"] not in EXCLUIDAS]
         print(json.dumps([{"slug": r["slug"], "prompt": prompt(r)} for r in pend[:n]], ensure_ascii=False, indent=1))
     elif cmd == "registrar":
         from PIL import Image
