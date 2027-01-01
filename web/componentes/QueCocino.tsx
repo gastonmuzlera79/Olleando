@@ -247,6 +247,24 @@ export default function QueCocino({ ingredientes, categorias, recetas, inicial, 
             </p>
           )}
         </div>
+        <fieldset className="selector-categorias">
+          <legend>Tipo de receta</legend>
+          <div className="categorias" role="radiogroup" aria-label="Tipo de receta">
+            {[{ valor: "", nombre: "Todas", foto: conBase("/platos/general.webp") }, ...categorias.map((c) => ({ valor: c, nombre: c, foto: conBase(`/categorias/${slugCategoria(c)}.webp`) }))].map((o) => (
+              <button
+                key={o.nombre}
+                type="button"
+                role="radio"
+                aria-checked={categoria === o.valor}
+                onClick={() => setCategoria(o.valor)}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={o.foto} alt="" width={720} height={480} loading="lazy" />
+                <span>{o.nombre}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
         {rapidos.length > 0 && (
           <div className="pila" style={{ gap: 8 }}>
             <p className="apagado chico">{sinElegidos ? "Para empezar rápido" : "Sumar rápido"}
@@ -286,24 +304,6 @@ export default function QueCocino({ ingredientes, categorias, recetas, inicial, 
             </select>
           </div>
         </div>
-        <fieldset className="selector-categorias">
-          <legend>Tipo de receta</legend>
-          <div className="categorias" role="radiogroup" aria-label="Tipo de receta">
-            {[{ valor: "", nombre: "Todas", foto: conBase("/platos/general.webp") }, ...categorias.map((c) => ({ valor: c, nombre: c, foto: conBase(`/categorias/${slugCategoria(c)}.webp`) }))].map((o) => (
-              <button
-                key={o.nombre}
-                type="button"
-                role="radio"
-                aria-checked={categoria === o.valor}
-                onClick={() => setCategoria(o.valor)}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={o.foto} alt="" width={720} height={480} loading="lazy" />
-                <span>{o.nombre}</span>
-              </button>
-            ))}
-          </div>
-        </fieldset>
         <div className="fila">
           <button type="button" className="boton" onClick={buscar} disabled={sinElegidos || buscando}>
             {buscando ? "Buscando…" : "Ver qué puedo cocinar"}
