@@ -315,7 +315,7 @@ async function Comentarios() {
   const sb = await supabaseServidor();
   const { data } = await sb
     .from("comentarios")
-    .select("id,texto,creado_en,visible,perfiles(nombre_visible,nombre_usuario),recetas(slug,titulo)")
+    .select("id,texto,creado_en,visible,perfiles!comentarios_usuario_id_fkey(nombre_visible,nombre_usuario),recetas(slug,titulo)")
     .order("creado_en", { ascending: false })
     .limit(100);
   const filas = (data ?? []) as unknown as {

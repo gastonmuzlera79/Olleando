@@ -27,7 +27,7 @@ export default async function Comentarios({ slug }: { slug: string }) {
     sesionActual(),
     sb
       .from("comentarios")
-      .select("id,texto,creado_en,perfiles(nombre_visible,nombre_usuario),recetas!inner(slug)")
+      .select("id,texto,creado_en,perfiles!comentarios_usuario_id_fkey(nombre_visible,nombre_usuario),recetas!inner(slug)")
       .eq("recetas.slug", slug)
       .order("creado_en", { ascending: false })
       .limit(50),
